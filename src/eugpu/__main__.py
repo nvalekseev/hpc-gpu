@@ -14,6 +14,7 @@ from eugpu.calendar import build_calendar
 from eugpu.links import CAL_END, CAL_START, FEED_URL, calendar_block
 from eugpu.render import MarkerError, check_readme, current_block, replace_between_markers, update_readme
 from eugpu.routes import RoutesError, load_routes, route_warnings
+from eugpu.awards.orgs import OrgTypesError
 from eugpu.sources import SourcesError, load_sources
 
 
@@ -36,6 +37,10 @@ def build_parser() -> argparse.ArgumentParser:
     check.add_argument("--report", type=Path, help="write a JSON report to this path")
     check.add_argument("--pause", type=float, default=3.0, help=argparse.SUPPRESS)
     common(check)
+
+    awards = sub.add_parser("awards", help="update data/awards.csv from the EuroHPC awarded projects")
+    awards.add_argument("--root", type=Path, default=Path("."), help="repository root (default: .)")
+    awards.add_argument("--pause", type=float, default=3.0, help=argparse.SUPPRESS)
 
     issues = sub.add_parser("issues", help="open or comment on GitHub issues from a check report")
     issues.add_argument("--report", type=Path, required=True, help="JSON report written by `check`")
@@ -97,6 +102,34 @@ def cmd_check(root: Path, report: Path | None, pause: float) -> int:
     return 0
 
 
+def cmd_awards(root: Path, pause: float) -> int:
+    from collections import Counter
+
+    from eugpu.awards.dataset import crawl, merge, read_rows, write_rows
+    from eugpu.awards.orgs import load_overrides
+    from eugpu.awards.parse import FEED_URL, parse_feed
+
+    csv_path = root / "data" / "awards.csv"
+    overrides = load_overrides(root / "data" / "org_types.csv")
+    existing = read_rows(csv_path)
+    new_rows = crawl(checker.fetch_url, {r["url"] for r in existing}, pause=pause)
+    try:
+        feed = parse_feed(checker.fetch_url(FEED_URL))
+    except Exception as exc:  # noqa: BLE001 - the feed only enriches; the crawl still counts
+        print(f"warning: could not read the feed: {exc}", file=sys.stderr)
+        feed = {}
+    rows = merge(existing, new_rows, feed, overrides)
+    write_rows(csv_path, rows)
+    print(f"{len(new_rows)} new project(s); {len(rows)} in data/awards.csv")
+
+    unknown = Counter(r["organisation"] for r in rows if r["org_type"] == "unknown" and r["organisation"])
+    if unknown:
+        print("unclassified organisations (add them to data/org_types.csv):")
+        for org, count in unknown.most_common(25):
+            print(f"  {count:3}  {org}")
+    return 0
+
+
 def cmd_issues(report: Path) -> int:
     data = json.loads(read_text(report))
     actions = issuer.issue_actions(data, issuer.open_source_issues())
@@ -113,9 +146,11 @@ def main(argv: list[str] | None = None) -> int:
             return cmd_build(args.root, today, args.check)
         if args.command == "check":
             return cmd_check(args.root, args.report, args.pause)
+        if args.command == "awards":
+            return cmd_awards(args.root, args.pause)
         if args.command == "issues":
             return cmd_issues(args.report)
-    except (RoutesError, SourcesError, MarkerError) as exc:
+    except (RoutesError, SourcesError, MarkerError, OrgTypesError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
     return 2

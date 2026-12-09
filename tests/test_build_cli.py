@@ -111,3 +111,43 @@ def test_issues_command_uses_report(tmp_path, monkeypatch):
     monkeypatch.setattr(issuer, "run_actions", done.extend)
     assert main(["issues", "--report", str(report)]) == 0
     assert [(a.kind, a.number) for a in done] == [("comment", 3)]
+
+
+def test_awards_command_builds_csv(tmp_path, monkeypatch, fixtures_dir, capsys):
+    from eugpu import check as checker
+    from eugpu.awards.dataset import read_rows
+    from eugpu.awards.parse import FEED_URL
+    from test_awards_dataset import fake_site
+
+    site = fake_site()
+    feed = (fixtures_dir / "awards" / "feed.xml").read_bytes()
+    monkeypatch.setattr(checker, "fetch_url", lambda url: feed if url == FEED_URL else site(url))
+    (tmp_path / "data").mkdir()
+    assert main(["awards", "--root", str(tmp_path), "--pause", "0"]) == 0
+    rows = read_rows(tmp_path / "data" / "awards.csv")
+    assert len(rows) == 3
+    out = capsys.readouterr().out
+    assert "3 new project(s)" in out
+    assert "New Mind AI" in out  # listed as unclassified
+
+    # second run: nothing new to fetch
+    assert main(["awards", "--root", str(tmp_path), "--pause", "0"]) == 0
+    assert "0 new project(s)" in capsys.readouterr().out
+
+
+def test_awards_command_survives_feed_failure(tmp_path, monkeypatch, capsys):
+    from eugpu import check as checker
+    from eugpu.awards.parse import FEED_URL
+    from test_awards_dataset import fake_site
+
+    site = fake_site()
+
+    def fetch(url):
+        if url == FEED_URL:
+            raise OSError("feed down")
+        return site(url)
+
+    monkeypatch.setattr(checker, "fetch_url", fetch)
+    (tmp_path / "data").mkdir()
+    assert main(["awards", "--root", str(tmp_path), "--pause", "0"]) == 0
+    assert "feed down" in capsys.readouterr().err

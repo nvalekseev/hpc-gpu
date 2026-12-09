@@ -1,0 +1,113 @@
+from pathlib import Path
+
+import pytest
+
+from eugpu.awards.parse import (
+    BASE_URL,
+    normalize_country,
+    normalize_partition,
+    parse_amount,
+    parse_feed,
+    parse_listing,
+    parse_project,
+    slug,
+)
+
+F = Path(__file__).parent / "fixtures" / "awards"
+
+
+def read(name: str) -> bytes:
+    return (F / name).read_bytes()
+
+
+def test_parse_listing():
+    items, last_page = parse_listing(read("listing_page0.html"))
+    assert last_page == 49
+    assert [i.title for i in items] == [
+        "DIVA: Discrete Verifier-Guided Search for Unified Multimodal Diffusion",
+        "DOLOMITE – Dns Of fLow Over sMall roughness In The fully rough regimE",
+        "[EVITUBLE] ElastoVIscoplastic TUrbulence - Effect of bubBLEs and surfactant",
+    ]
+    assert items[0].url == BASE_URL + "/diva-discrete-verifier-guided-search-unified-multimodal-diffusion_en"
+    assert items[2].url.startswith(BASE_URL + "/results/awarded-projects/")
+
+
+def test_parse_listing_without_pager():
+    items, last_page = parse_listing("<main><p>No results</p></main>")
+    assert items == [] and last_page is None
+
+
+def test_project_academic():
+    p = parse_project(read("project_academic_node_hours.html"))
+    assert (p.resources, p.resource_unit) == (80000, "node hours")
+    assert p.partition == "MareNostrum 5 ACC"
+    assert p.allocation_period == "December 2025 - June 2026"
+    assert (p.pi, p.organisation, p.country) == ("Cees G.M. Snoek", "University of Amsterdam", "Netherlands")
+    assert p.other_organisations == []
+
+
+def test_project_team_without_pi():
+    p = parse_project(read("project_team_core_hours.html"))
+    assert (p.resources, p.resource_unit) == (13_000_000, "core hours")
+    assert p.partition == "Karolina CPU"
+    assert p.allocation_period == "1 July 2022 - 30 June 2023"
+    assert (p.pi, p.organisation, p.country) == (None, "Aarhus University", "Denmark")
+
+
+def test_project_company_country_normalised():
+    p = parse_project(read("project_company_gpu_hours.html"))
+    assert (p.resources, p.resource_unit) == (100_000, "GPU hours")
+    assert p.allocation_period == "August 2026 - 12 months"
+    assert (p.pi, p.organisation, p.country) == ("Mehmet Emin Buldur", "New Mind AI", "Turkey")
+
+
+def test_project_several_institutions():
+    html = """<main>
+      <div class="ecl-fact-figures__value">1,500 <span class="ecl-fact-figures__title">Awarded Resources (in GPU hours)</span></div>
+      <details class="ecl-accordion__item"><summary>Country and Research Team Institutions</summary>
+        <p>Politecnico di Milano , Italy</p><p>Università di Bologna, Dipartimento di Fisica , Italy</p></details>
+    </main>"""
+    p = parse_project(html)
+    assert p.organisation == "Politecnico di Milano"
+    assert p.other_organisations == ["Università di Bologna, Dipartimento di Fisica"]
+    assert p.partition is None and p.allocation_period is None
+
+
+def test_project_without_facts():
+    p = parse_project("<main><p>Nothing here</p></main>")
+    assert p.resources is None and p.organisation is None
+
+
+@pytest.mark.parametrize(
+    "text, value",
+    [("80000", 80000), ("100 000", 100000), ("13,000,000", 13000000), ("1.500", 1500), ("1 500 000", 1500000), ("n/a", None)],
+)
+def test_parse_amount(text, value):
+    assert parse_amount(text) == value
+
+
+def test_normalisers():
+    assert normalize_partition("MareNostrum5 ACC") == "MareNostrum 5 ACC"
+    assert normalize_partition("LUMI-G") == "LUMI-G"
+    assert normalize_country("Türkiye") == "Turkey"
+    assert normalize_country("Czechia") == "Czech Republic"
+    assert normalize_country("Italy") == "Italy"
+
+
+def test_parse_feed():
+    feed = parse_feed(read("feed.xml"))
+    assert len(feed) == 3
+    entry = feed["scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en"]
+    assert entry.access_mode == "AI Large Scale Access"
+    assert entry.call_cut_off == "August 2026"
+    assert entry.country == "Italy"
+    assert entry.partition == "MareNostrum 5 ACC"
+    assert entry.domain == "Engineering, Mathematics and Computer Sciences"
+    assert entry.sectors == ["Language"]
+    lawtech = feed["ontology-grounded-environments-reliable-traceable-agentic-ai-turkish-legal-and-enterprise-work_en"]
+    assert lawtech.sectors == ["Language", "Lawtech"]
+
+
+def test_slug():
+    assert slug(BASE_URL + "/results/awarded-projects/abc_en") == "abc_en"
+    assert slug("https://eurohpc-ju.europa.eu/abc_en") == "abc_en"

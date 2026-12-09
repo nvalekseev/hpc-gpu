@@ -1,0 +1,111 @@
+from pathlib import Path
+
+from eugpu.awards.dataset import COLUMNS, crawl, merge, read_rows, write_rows
+from eugpu.awards.parse import BASE_URL, FEED_URL, LISTING_URL, parse_feed
+
+F = Path(__file__).parent / "fixtures" / "awards"
+
+DIVA = BASE_URL + "/diva-discrete-verifier-guided-search-unified-multimodal-diffusion_en"
+DOLOMITE = BASE_URL + "/dolomite-dns-flow-over-small-roughness-fully-rough-regime_en"
+EVITUBLE = BASE_URL + "/results/awarded-projects/evituble-elastoviscoplastic-turbulence-effect-bubbles-and-surfactant_en"
+
+
+def page(name):
+    return (F / name).read_bytes()
+
+
+def fake_site(last_page_html=None):
+    """Listing page 0 (with a pager to 49) is the only listing page we serve; others are empty."""
+    pages = {
+        LISTING_URL + "?page=0": page("listing_page0.html"),
+        DIVA: page("project_academic_node_hours.html"),
+        DOLOMITE: page("project_team_core_hours.html"),
+        EVITUBLE: page("project_company_gpu_hours.html"),
+    }
+    fetched = []
+
+    def fetch(url):
+        fetched.append(url)
+        if url in pages:
+            return pages[url]
+        if url.startswith(LISTING_URL + "?page="):
+            return b"<main><p>no items</p></main>"
+        raise OSError(f"404 {url}")
+
+    fetch.fetched = fetched
+    return fetch
+
+
+def test_crawl_fetches_listing_and_new_projects():
+    fetch = fake_site()
+    rows = crawl(fetch, known_urls=set(), pause=0)
+    assert [r["url"] for r in rows] == [DIVA, DOLOMITE, EVITUBLE]
+    diva = rows[0]
+    assert diva["title"].startswith("DIVA:")
+    assert diva["resources"] == "80000" and diva["resource_unit"] == "node hours"
+    assert diva["organisation"] == "University of Amsterdam"
+    # all 50 listing pages were visited
+    assert sum(u.startswith(LISTING_URL) for u in fetch.fetched) == 50
+
+
+def test_crawl_skips_known_projects():
+    fetch = fake_site()
+    rows = crawl(fetch, known_urls={DIVA, DOLOMITE}, pause=0)
+    assert [r["url"] for r in rows] == [EVITUBLE]
+    assert DIVA not in fetch.fetched
+
+
+def test_crawl_survives_a_failing_project_page(capsys):
+    fetch = fake_site()
+
+    def flaky(url):
+        if url == DOLOMITE:
+            raise OSError("boom")
+        return fetch(url)
+
+    rows = crawl(flaky, known_urls=set(), pause=0)
+    assert [r["url"] for r in rows] == [DIVA, EVITUBLE]
+    assert "boom" in capsys.readouterr().err
+
+
+def test_merge_keeps_existing_and_fills_from_feed():
+    existing = [{**dict.fromkeys(COLUMNS, ""), "url": "https://www.eurohpc-ju.europa.eu/scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en",
+                 "title": "Scaling", "organisation": "Domyn S.p.A.", "country": "Italy", "access_mode": ""}]
+    new = [{**dict.fromkeys(COLUMNS, ""), "url": DIVA, "title": "DIVA", "organisation": "University of Amsterdam"}]
+    feed = parse_feed(page("feed.xml"))
+    rows = merge(existing, new, feed, overrides={})
+    assert [r["url"] for r in rows] == sorted([existing[0]["url"], DIVA])
+    scaling = next(r for r in rows if "scaling" in r["url"])
+    assert scaling["access_mode"] == "AI Large Scale Access"
+    assert scaling["call_cut_off"] == "August 2026"
+    assert scaling["sectors"] == "Language"
+    assert scaling["org_type"] == "company"
+    diva = next(r for r in rows if r["url"] == DIVA)
+    assert diva["access_mode"] == "" and diva["org_type"] == "university"
+
+
+def test_merge_does_not_overwrite_known_values():
+    url = "https://www.eurohpc-ju.europa.eu/scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en"
+    existing = [{**dict.fromkeys(COLUMNS, ""), "url": url, "access_mode": "Regular Access"}]
+    rows = merge(existing, [], parse_feed(page("feed.xml")), overrides={})
+    assert rows[0]["access_mode"] == "Regular Access"
+
+
+def test_write_and_read_round_trip(tmp_path):
+    rows = merge([], crawl(fake_site(), known_urls=set(), pause=0), {}, overrides={})
+    path = tmp_path / "awards.csv"
+    write_rows(path, rows)
+    raw = path.read_bytes()
+    assert b"\r" not in raw
+    assert raw.startswith(",".join(COLUMNS).encode())
+    assert read_rows(path) == rows
+    write_rows(tmp_path / "again.csv", read_rows(path))
+    assert (tmp_path / "again.csv").read_bytes() == raw
+
+
+def test_read_rows_missing_file(tmp_path):
+    assert read_rows(tmp_path / "none.csv") == []
+
+
+def test_feed_url_constant():
+    assert FEED_URL == BASE_URL + "/node/350/rss_en"
