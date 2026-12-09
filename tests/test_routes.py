@@ -22,6 +22,7 @@ def test_load_valid_routes(fixtures_dir):
     assert first.cutoffs == [date(2026, 11, 1), date(2026, 12, 15), date(2027, 1, 4)]
     assert first.cutoff_time == "17:00 CET"
     assert first.machines == ["Machine A", "Machine B"]
+    assert first.eligibility == "Industry only; free for SMEs and startups"
 
 
 def test_optional_fields_default(fixtures_dir):
@@ -31,6 +32,7 @@ def test_optional_fields_default(fixtures_dir):
     assert second.machines == []
     assert second.time_to_access is None
     assert second.cutoff_time is None
+    assert second.eligibility is None
 
 
 def test_utf8_round_trip(fixtures_dir):

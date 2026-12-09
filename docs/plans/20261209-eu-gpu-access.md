@@ -275,12 +275,18 @@ sources:
 - Create: `data/sources.yaml`
 - Create: `tests/test_data.py`
 
-- [ ] write `tests/test_data.py`: the real `data/routes.yaml` and `data/sources.yaml` load without errors, every route has a `url`, every route appears in at least one source
-- [ ] re-check each fact on the EuroHPC, AI Factory, LUMI and national pages on the day of writing; enter AI Factories Playground, Fast Lane, Large Scale, AI for Science and other open EuroHPC calls, with exact cut-off dates and times copied from the pages (no guessed dates); set each row's `verified`
-- [ ] add national schemes found (start with Portugal InovIA; add others only with an official page to cite); add a "not yet covered" note listing countries checked with no scheme found
-- [ ] create `data/sources.yaml` with one entry per watched page and a narrow CSS selector for each, checked against the live page
-- [ ] set `last_reviewed` to the review date
-- [ ] run tests - must pass before task 4
+- [x] write `tests/test_data.py`: the real `data/routes.yaml` and `data/sources.yaml` load without errors, every route has a `url`, every route appears in at least one source
+- [x] re-check each fact on the EuroHPC, AI Factory, LUMI and national pages on the day of writing; enter AI Factories Playground, Fast Lane, Large Scale, AI for Science and other open EuroHPC calls, with exact cut-off dates and times copied from the pages (no guessed dates); set each row's `verified`
+- [x] add national schemes found (start with Portugal InovIA; add others only with an official page to cite); add a "not yet covered" note listing countries checked with no scheme found
+- [x] create `data/sources.yaml` with one entry per watched page and a narrow CSS selector for each, checked against the live page
+- [x] set `last_reviewed` to the review date
+- [x] ➕ added optional `eligibility` field (free text shown in "Who can apply") for conditions the audience enum cannot express
+- [x] ➕ added routes beyond the original list: EuroHPC Development, Benchmark, Regular, Extreme Scale; Italy IT4LIA and ISCRA
+- ⚠️ 9 Dec 2026 check: the official Playground and Fast Lane pages and the EuroHPC portal show both as **Open** (with several GPU systems unavailable due to demand), not "temporarily closed" as in the original brief; the table follows the official pages
+- ⚠️ Large Scale: the page now says Leonardo Booster **and LUMI-G** are unavailable for new allocations
+- ⚠️ Development/Benchmark pages list cut-offs only to 1 Dec 2026 while the portal shows a later one; no date was guessed
+- ⚠️ the EuroHPC user portal is a JavaScript app and cannot be watched with plain HTTP; the checker watches the static call pages
+- [x] run tests - must pass before task 4
 
 ### Task 4: README table generator
 

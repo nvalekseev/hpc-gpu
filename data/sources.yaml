@@ -1,0 +1,62 @@
+# Pages the weekly checker watches. `selector` picks the part of the page that matters;
+# keep it narrow so footers and news lists do not raise false alarms.
+sources:
+  - id: eurohpc-aif-calls
+    url: https://eurohpc-ju.europa.eu/ai-factories/ai-factories-access-calls_en
+    selector: "main"
+    routes: [eurohpc-aif-playground, eurohpc-aif-fast-lane, eurohpc-aif-large-scale, eurohpc-ai-for-science]
+
+  - id: eurohpc-aif-playground
+    url: https://eurohpc-ju.europa.eu/playground-access-ai-factories_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-aif-playground]
+
+  - id: eurohpc-aif-fast-lane
+    url: https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-aif-fast-lane]
+
+  - id: eurohpc-aif-large-scale
+    url: https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-aif-large-scale]
+
+  - id: eurohpc-ai-for-science
+    url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-ai-for-science]
+
+  - id: eurohpc-development
+    url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-development]
+
+  - id: eurohpc-benchmark
+    url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-benchmark]
+
+  - id: eurohpc-regular
+    url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-regular]
+
+  - id: eurohpc-extreme-scale
+    url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-extreme-scale-access-mode_en
+    selector: ".oe-theme-content-region"
+    routes: [eurohpc-extreme-scale]
+
+  - id: it4lia-access
+    url: https://it4lia-aifactory.eu/access-to-hpc-power/
+    selector: "main"
+    routes: [it-it4lia]
+
+  - id: cineca-iscra-calendar
+    url: https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/
+    selector: "#main-content section.white-bg"
+    routes: [it-iscra]
+
+  - id: fct-inovia
+    url: https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/
+    selector: ".single-program__content"
+    routes: [pt-inovia]

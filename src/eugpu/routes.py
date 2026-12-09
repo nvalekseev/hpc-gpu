@@ -38,6 +38,7 @@ class Route(BaseModel):
     provider: str
     scope: str
     audience: list[Audience] = Field(min_length=1)
+    eligibility: str | None = None
     gpu_hours: str
     duration: str
     time_to_access: str | None = None

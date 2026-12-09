@@ -6,6 +6,7 @@ routes:
     provider: Test JU
     scope: EU
     audience: [startup, sme]
+    eligibility: "Industry only; free for SMEs and startups"
     gpu_hours: "up to 10,000"
     duration: "up to 3 months"
     time_to_access: "within two weeks"
