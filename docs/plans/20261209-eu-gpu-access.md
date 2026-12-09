@@ -241,12 +241,12 @@ sources:
 - Create: `tests/test_cli.py`
 - Create: `.github/workflows/ci.yml`
 
-- [ ] write `tests/test_cli.py`: `python -m eugpu --help` exits 0 and lists `build` and `check`; unknown subcommand exits non-zero
-- [ ] create `pyproject.toml` (Python ≥3.11, deps: pyyaml, pydantic, icalendar, beautifulsoup4; dev extra: pytest, pytest-cov)
-- [ ] create `.gitattributes` with `* text=auto eol=lf` and `*.ics -text`
-- [ ] create `src/eugpu/__main__.py` with an argparse CLI with `build` and `check` stubs
-- [ ] create `.github/workflows/ci.yml`: on push/PR, `ubuntu-latest`, install with `pip install -e .[dev]`, run `pytest --cov=eugpu`
-- [ ] run tests - must pass before task 2
+- [x] write `tests/test_cli.py`: `python -m eugpu --help` exits 0 and lists `build` and `check`; unknown subcommand exits non-zero
+- [x] create `pyproject.toml` (Python ≥3.11, deps: pyyaml, pydantic, icalendar, beautifulsoup4; dev extra: pytest, pytest-cov)
+- [x] create `.gitattributes` with `* text=auto eol=lf` and `*.ics -text`
+- [x] create `src/eugpu/__main__.py` with an argparse CLI with `build` and `check` stubs
+- [x] create `.github/workflows/ci.yml`: on push/PR, `ubuntu-latest`, install with `pip install -e .[dev]`, run `pytest --cov=eugpu`
+- [x] run tests - must pass before task 2
 
 ### Task 2: Routes and sources schemas
 
