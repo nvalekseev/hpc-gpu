@@ -53,8 +53,19 @@ def slug(url: str) -> str:
 
 
 def parse_amount(text: str) -> int | None:
-    digits = re.sub(r"[\s,.  ]", "", text)
-    return int(digits) if digits.isdigit() else None
+    match = re.match(r"\s*(\d[\d\s,.  ]*)", text)
+    if not match:
+        return None
+    digits = re.sub(r"\D", "", match.group(1))
+    return int(digits) if digits else None
+
+
+def normalize_unit(unit: str) -> str:
+    unit = " ".join(unit.replace("-", " ").split())
+    for prefix, name in (("gpu", "GPU hours"), ("node", "node hours"), ("core", "core hours")):
+        if unit.lower().startswith(prefix):
+            return name
+    return unit
 
 
 def normalize_partition(name: str) -> str:
@@ -62,7 +73,7 @@ def normalize_partition(name: str) -> str:
 
 
 def normalize_country(name: str) -> str:
-    name = " ".join(name.split())
+    name = " ".join(name.split()).strip(";.,: ")
     return COUNTRY_NAMES.get(name, name)
 
 
@@ -82,7 +93,12 @@ def parse_listing(html: bytes | str) -> tuple[list[ListingItem], int | None]:
 
 
 def _split_org_line(line: str, has_pi: bool) -> tuple[str | None, str | None, str | None]:
-    parts = [p.strip() for p in line.split(",")]
+    line = line.strip(" ;")
+    if " - " in line:  # "Name, Organisation - Country"
+        head, tail = line.rsplit(" - ", 1)
+        if 0 < len(tail.split()) <= 3:
+            line = f"{head}, {tail}"
+    parts = [p.strip(" ;") for p in line.split(",")]
     parts = [p for p in parts if p]
     if not parts:
         return None, None, None
@@ -108,7 +124,7 @@ def parse_project(html: bytes | str) -> ProjectFacts:
         if label.startswith("Awarded Resources"):
             facts.resources = parse_amount(value)
             unit = re.search(r"\(in ([^)]+)\)", label)
-            facts.resource_unit = unit.group(1).strip() if unit else None
+            facts.resource_unit = normalize_unit(unit.group(1)) if unit else None
         elif label == "System Partition":
             facts.partition = normalize_partition(value)
         elif label == "Allocation Period":
@@ -125,7 +141,8 @@ def parse_project(html: bytes | str) -> ProjectFacts:
                 summary.extract()
             lines = [_text(item)]
         has_pi = "Investigator" in label
-        parsed = [_split_org_line(line, has_pi) for line in lines if line]
+        entries = [part for line in lines for part in line.split(";") if part.strip()]
+        parsed = [_split_org_line(entry, has_pi and i == 0) for i, entry in enumerate(entries)]
         parsed = [p for p in parsed if p[1]]
         if parsed:
             facts.pi, facts.organisation, facts.country = parsed[0]

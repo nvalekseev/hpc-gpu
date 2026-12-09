@@ -68,6 +68,18 @@ python -m eugpu awards            # fetch new awarded projects (polite: 6 s betw
 python -m eugpu awards --analyse  # rewrite analyses/ from data/awards.csv
 ```
 
+## Ask Claude which route fits your project
+
+This repository includes a [Claude Code](https://claude.com/claude-code) skill,
+[`eu-gpu-access`](.claude/skills/eu-gpu-access/SKILL.md). Describe your project and it tells you which
+routes fit and why, the eligibility rules, the next cut-offs, and drafts an application outline. It reads
+`data/routes.yaml`, so it is as current as the table.
+
+- Clone this repository and run `claude` in it, then ask, for example: "We are a 6-person Italian startup
+  fine-tuning a 7B model for legal documents. Where can we get GPU hours?"
+- Or copy `.claude/skills/eu-gpu-access/` into `~/.claude/skills/` to use it anywhere (it then needs this
+  repository's `data/routes.yaml` alongside).
+
 ## Contributing a route or a correction
 
 1. Edit [`data/routes.yaml`](data/routes.yaml). Copy facts from the official page and set `verified` to

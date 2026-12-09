@@ -142,3 +142,25 @@ def test_crawl_stops_after_consecutive_failures(capsys):
 def test_crawl_max_projects():
     rows = crawl(fake_site(), known_urls=set(), pause=0, max_projects=2)
     assert [r["url"] for r in rows] == [DIVA, DOLOMITE]
+
+
+def test_clean_row_repairs_old_parses():
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), "organisation": "Paulo Silva", "country": "University of Coimbra - Portugal",
+         "resource_unit": "GPU-hours", "other_organisations": "University of Calabria; Gran Sasso Science Institute ;"}
+    clean_row(r)
+    assert (r["pi"], r["organisation"], r["country"]) == ("Paulo Silva", "University of Coimbra", "Portugal")
+    assert r["resource_unit"] == "GPU hours"
+    assert r["other_organisations"] == "University of Calabria; Gran Sasso Science Institute"
+    before = dict(r)
+    clean_row(r)
+    assert r == before  # idempotent
+
+
+def test_clean_row_country_punctuation():
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), "organisation": "University of Genoa", "country": "Italy."}
+    clean_row(r)
+    assert r["country"] == "Italy" and r["pi"] == ""

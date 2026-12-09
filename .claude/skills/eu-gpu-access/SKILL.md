@@ -1,0 +1,80 @@
+---
+name: eu-gpu-access
+description: Find which public GPU compute routes in Europe fit a project (EuroHPC AI Factories Playground, Fast Lane, Large Scale, AI for Science, Development, Benchmark, Regular, Extreme Scale, and national schemes such as IT4LIA, ISCRA and InovIA), explain their eligibility rules and next cut-offs, and draft an application outline. Use when someone asks how to get free or public GPU hours, supercomputer time or AI Factory access in Europe, or wants help preparing an application.
+---
+
+# EU GPU access
+
+Help a founder, researcher or public body find the public GPU compute they can apply for, and get an
+application started. Everything factual comes from this repository's data, which is checked against the
+official pages; never answer from memory about statuses, hours or dates.
+
+## 1. Learn about the project
+
+Ask only what you need, at most five questions in one message, and skip anything already said:
+
+1. **Who is applying?** Startup, SME, larger company, university or research institute, public body.
+   Which country is the organisation (and, for researchers, the PI's institution) in?
+2. **What is the work?** Training or fine-tuning a model, inference, an AI method for science,
+   simulation, porting or scaling code. Commercial product, pre-commercial innovation, or open research?
+   Is it part of an EU-funded project (Horizon Europe, Digital Europe)?
+3. **How much compute?** Rough GPU hours, or the run shape: GPUs per run × hours per run × number of runs.
+4. **When?** When must the work start, and for how long?
+5. **Experience?** Have they run on a supercomputer (Slurm, multi-node) before?
+
+## 2. Read the data
+
+Read `data/routes.yaml`. For each route use `status`, `status_note`, `cutoffs`, `cutoff_time`,
+`call_closes`, `gpu_hours`, `duration`, `time_to_access`, `eligibility`, `audience`, `url` and `verified`.
+
+- Work out the next cut-off from today's date: the first date in `cutoffs` on or after today, else
+  `call_closes` if still ahead. If `call_closes` has passed, the route is closed whatever `status` says.
+- If a route's `verified` date is more than 30 days old, say so and tell them to check the page first.
+- `status_note` often lists GPU systems that are unavailable because of demand: pass that on, because it
+  changes which system to request.
+
+## 3. Match
+
+Sort every route into **Fits**, **Might fit** (one condition to check) or **Does not fit**, with a one-line
+reason each. General rules, always confirmed against the route's `eligibility` text:
+
+- **Companies with an AI project** look at the AI Factories industrial modes:
+  `eurohpc-aif-playground` (entry level, small, fast), `eurohpc-aif-fast-lane` (up to 50,000 GPU hours,
+  short projects, HPC experience expected), `eurohpc-aif-large-scale` (over 50,000 GPU hours, peer reviewed,
+  cut-offs). These are free of charge for AI SMEs and startups for innovation; for larger companies, tell
+  them to check the call page for the commercial terms.
+- **Researchers and public bodies** look at `eurohpc-ai-for-science` for AI work, and at
+  `eurohpc-regular` / `eurohpc-extreme-scale` for very large allocations. `eurohpc-development` and
+  `eurohpc-benchmark` are for porting, optimising and scaling tests before a big proposal.
+- **A company inside an EU-funded R&I project** may use `eurohpc-ai-for-science`.
+- **National schemes** only apply to organisations in that country: in Italy `it-it4lia` (companies) and
+  `it-iscra` (PI at an Italian research institution); in Portugal `pt-inovia` (pre-commercial, non-profit
+  purposes only).
+- Size: compare their GPU hours with `gpu_hours`. Over 50,000 GPU hours rules out Fast Lane; a first test
+  of a few thousand hours points to Playground or a national scheme.
+- Timing: if they need to start within days, prefer routes with fast `time_to_access` or "Any time"; for
+  cut-off routes, give the next cut-off and how long after it access starts.
+
+## 4. Answer
+
+Reply with:
+
+1. **Best options**, ranked, each with: why it fits, GPU hours and duration, next cut-off (date and time)
+   or "apply any time", how fast access starts, system notes, and the link (`url`).
+2. **Also possible / not a fit**, one line each.
+3. **What to do this week**: the first concrete step (e.g. "read the Fast Lane template, then estimate
+   GPU hours per run").
+4. Always end with: "Data last checked on <verified date>. Confirm on the official page before applying."
+
+## 5. Draft an application outline (when asked)
+
+Use `.claude/skills/eu-gpu-access/application-outline.md` for the route type. Fill in what the user told
+you; leave everything else as a clearly marked placeholder such as `[GPU hours per run: ?]`. Never invent
+numbers, results, team members, partners or benchmarks. Remind them that the official template on the call
+page takes precedence over this outline.
+
+## Background
+
+- Data and statuses: `data/routes.yaml` (the README table is generated from it).
+- Who got hours before (useful for "is my project the kind they fund?"): `data/awards.csv` and the
+  summaries in `analyses/` when present; these cover peer-reviewed modes only.

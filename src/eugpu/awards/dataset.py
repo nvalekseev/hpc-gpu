@@ -9,7 +9,15 @@ from pathlib import Path
 from typing import Callable
 
 from eugpu.awards.orgs import classify_org
-from eugpu.awards.parse import LISTING_URL, FeedFacts, parse_listing, parse_project, slug
+from eugpu.awards.parse import (
+    LISTING_URL,
+    FeedFacts,
+    normalize_country,
+    normalize_unit,
+    parse_listing,
+    parse_project,
+    slug,
+)
 
 COLUMNS = [
     "url", "title", "access_mode", "call_cut_off", "allocation_period", "partition",
@@ -111,6 +119,22 @@ def crawl(
     return rows
 
 
+def clean_row(row: dict[str, str]) -> dict[str, str]:
+    """Repair rows parsed by earlier versions; idempotent."""
+    if " - " in row["country"]:
+        organisation, country = row["country"].rsplit(" - ", 1)
+        if not row["pi"]:
+            row["pi"] = row["organisation"]
+        row["organisation"], row["country"] = organisation.strip(), country
+    row["country"] = normalize_country(row["country"])
+    row["organisation"] = row["organisation"].strip(" ;")
+    if row["resource_unit"]:
+        row["resource_unit"] = normalize_unit(row["resource_unit"])
+    others = [o.strip() for o in row["other_organisations"].split(";")]
+    row["other_organisations"] = "; ".join(o for o in others if o)
+    return row
+
+
 def merge(
     existing: list[dict[str, str]],
     new_rows: list[dict[str, str]],
@@ -122,6 +146,7 @@ def merge(
         by_url.setdefault(row["url"], {**_blank(), **row})
 
     for row in by_url.values():
+        clean_row(row)
         facts = feed.get(slug(row["url"]))
         if facts:
             for name in FEED_FIELDS:

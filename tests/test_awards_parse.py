@@ -111,3 +111,35 @@ def test_parse_feed():
 def test_slug():
     assert slug(BASE_URL + "/results/awarded-projects/abc_en") == "abc_en"
     assert slug("https://eurohpc-ju.europa.eu/abc_en") == "abc_en"
+
+
+def test_country_punctuation_stripped():
+    assert normalize_country("Italy;") == "Italy"
+    assert normalize_country(" Italy. ") == "Italy"
+
+
+def test_amount_with_unit_text():
+    assert parse_amount("120 000 node hours") == 120000
+
+
+def test_unit_normalised():
+    from eugpu.awards.parse import normalize_unit
+
+    assert normalize_unit("GPU-hours") == "GPU hours"
+    assert normalize_unit("node-hours") == "node hours"
+    assert normalize_unit("core hours") == "core hours"
+
+
+def test_project_pi_org_dash_country():
+    html = """<main><details class="ecl-accordion__item"><summary>Principal Investigator, Company and Country</summary>
+      <p>Roberto Acerbis, WebRatio S.r.l. - Italy</p></details></main>"""
+    p = parse_project(html)
+    assert (p.pi, p.organisation, p.country) == ("Roberto Acerbis", "WebRatio S.r.l.", "Italy")
+
+
+def test_project_semicolon_separated_institutions():
+    html = """<main><details class="ecl-accordion__item"><summary>Country and Research Team Institutions</summary>
+      <p>National Research Council, Italy; University of Calabria, Italy; Gran Sasso Science Institute, Italy</p></details></main>"""
+    p = parse_project(html)
+    assert (p.organisation, p.country) == ("National Research Council", "Italy")
+    assert p.other_organisations == ["University of Calabria", "Gran Sasso Science Institute"]

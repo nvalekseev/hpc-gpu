@@ -18,6 +18,7 @@ _UNIVERSITY = re.compile(
     r"institute of technology|\beth\b|\bepfl\b|\bkth\b",
     re.IGNORECASE,
 )
+_UNIVERSITY_ABBREV = re.compile(r"\b(?:TU|KU|INSA|UPC|UPM|KIT|DTU|NTNU|UCL)\b")
 _RESEARCH = re.compile(
     r"consiglio nazionale|\bcnr\b|\bcnrs\b|\binria\b|\bcea\b|max[ -]planck|fraunhofer|helmholtz|"
     r"forschungszentrum|\binfn\b|istituto|institut|institute|\bcent(?:re|er|ro|rum)\b|laborator|"
@@ -53,7 +54,7 @@ def classify_org(name: str, overrides: dict[str, str]) -> str:
         return "unknown"
     if _COMPANY.search(name):
         return "company"
-    if _UNIVERSITY.search(name):
+    if _UNIVERSITY.search(name) or _UNIVERSITY_ABBREV.search(name):
         return "university"
     if _RESEARCH.search(name):
         return "research-centre"
