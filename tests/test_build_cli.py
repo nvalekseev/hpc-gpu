@@ -1,0 +1,50 @@
+import shutil
+
+import pytest
+
+from eugpu.__main__ import main
+from eugpu.render import END, START
+
+
+@pytest.fixture
+def repo(tmp_path, fixtures_dir):
+    (tmp_path / "data").mkdir()
+    shutil.copy(fixtures_dir / "routes_valid.yaml", tmp_path / "data" / "routes.yaml")
+    shutil.copy(fixtures_dir / "sources_valid.yaml", tmp_path / "data" / "sources.yaml")
+    (tmp_path / "README.md").write_text(f"# T\n\n{START}\n{END}\n", encoding="utf-8", newline="\n")
+    return tmp_path
+
+
+def build(repo, *extra, today="2026-12-09"):
+    return main(["build", "--root", str(repo), "--today", today, *extra])
+
+
+def test_build_writes_readme_lf_utf8(repo):
+    assert build(repo) == 0
+    raw = (repo / "README.md").read_bytes()
+    assert b"\r" not in raw
+    assert "Università".encode("utf-8") in raw
+
+
+def test_check_passes_after_build_even_later(repo):
+    build(repo)
+    assert build(repo, "--check", today="2027-06-01") == 0
+
+
+def test_check_fails_after_routes_edit(repo, capsys):
+    build(repo)
+    routes = repo / "data" / "routes.yaml"
+    routes.write_text(routes.read_text(encoding="utf-8").replace("up to 10,000", "up to 20,000"), encoding="utf-8")
+    assert build(repo, "--check") == 1
+    assert "out of date" in capsys.readouterr().err
+
+
+def test_build_reports_invalid_data(repo, capsys):
+    (repo / "data" / "routes.yaml").write_text("last_reviewed: 2026-12-01\nroutes: []\n", encoding="utf-8")
+    assert build(repo) == 1
+    assert "routes.yaml" in capsys.readouterr().err
+
+
+def test_build_prints_warnings(repo, capsys):
+    assert build(repo, today="2027-03-01") == 0  # rows verified 2026-12-01 are now stale
+    assert "warning:" in capsys.readouterr().err

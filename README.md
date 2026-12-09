@@ -1,3 +1,59 @@
-# hpc-gpu
+# EU GPU access
 
-HPC GPU project.
+Every way to get public GPU compute in Europe, in one table: who can apply, how many GPU hours, how
+fast, whether it is open today, and the next cut-off. Most routes are free for startups, SMEs and
+researchers. The table is rebuilt every day from [`data/routes.yaml`](data/routes.yaml), and a weekly job
+checks the official pages for changes.
+
+## Routes
+
+<!-- routes:start -->
+<!-- built: 2026-12-09 -->
+
+### EU-wide
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [AI Factories Playground](https://eurohpc-ju.europa.eu/playground-access-ai-factories_en) | Industry users, new or entry level; free of charge for AI SMEs and startups for innovation | small allocations (per-system limits on the call page) | 1, 2 or 3 months | within 2 working days | Open (MareNostrum 5 ACC, MeluXina GPU, Discoverer GPU and JUPITER Booster unavailable due to demand) | Any time |
+| [AI Factories Fast Lane](https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en) | Industry users familiar with HPC; free of charge for AI SMEs and startups for innovation | up to 50,000 | 1, 2 or 3 months | within 4 working days | Open (MareNostrum 5 ACC, JUPITER Booster, Arrhenius GPU, MeluXina GPU and Discoverer GPU unavailable due to demand) | Any time |
+| [AI Factories Large Scale](https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en) | Industry users with high-impact AI work; peer reviewed; free of charge for AI SMEs and startups for innovation | over 50,000 | 3, 6 or 12 months | within 10 working days of the cut-off | Open (Leonardo Booster and LUMI-G unavailable for new allocations) | 2026-12-15 10:00 CET |
+| [AI for Science and Collaborative EU Projects](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en) | Scientific and public-sector users; industry only within EU-funded R&I projects (e.g. Horizon Europe, Digital Europe) | node hours, per-system limits on the call page | 6 months | within 1 month of the cut-off | Open | 2026-12-11 10:00 CET |
+| [EuroHPC Development Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en) | Code, algorithm and AI-method development before applying for Regular or Extreme Scale | small number of node hours | 1 year | — | Open (monthly cut-offs; first come, first served within the monthly quota) | — |
+| [EuroHPC Benchmark Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en) | Scalability tests and AI application tests ahead of a Regular or Extreme Scale proposal | limited number of node hours | up to 3 months | — | Open (monthly cut-offs; first come, first served within the monthly quota) | — |
+| [EuroHPC Regular Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en) | All fields of science, industry and public sector; separate scientific, industry and public administration tracks | large allocations in node hours | 1 year | about 4 months after the cut-off | Closed (next cut-off not yet published) | — |
+| [EuroHPC Extreme Scale Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-extreme-scale-access-mode_en) | High-impact research needing extremely large allocations; scientific, industry and public administration tracks | extremely large allocations in node hours | 1 year | up to 6 months after the cut-off | Closed (next cut-off not yet published) | — |
+
+### Italy
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [IT4LIA AI Factory access](https://it4lia-aifactory.eu/access-to-hpc-power/) | Companies, SMEs and startups with an AI project; starts with an orientation call with IT4LIA experts | from 1,500 | 1 to 12 months | — | Open | Any time |
+| [ISCRA (Class B and D calls; Class C monthly)](https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/) | Researchers affiliated to an Italian research organisation; PI at an Italian institution | depends on project class (sizes on the Cineca ISCRA pages) | depends on project class | Class B/D accounts six months after the call deadline; Class C within 45 days of its cut-off | Open (Class B/D call open 7 Dec 2026 to 21 Jan 2027; Class C cut-off on the 15th of each month except August and December) | 2027-01-21 23:59 |
+
+### Portugal
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [InovIA vouchers](https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/) | Startups, SMEs and public or private entities in Portugal; pre-commercial innovation projects, non-profit purposes only; at least 50% of vouchers for startups and SMEs | 1,000 (plus 50,000 CPU core hours and 1 TB storage) | 6 months, can be extended after evaluation | validation within 5 business days; start within 3 months of approval | Open (first come, first served) | 2026-12-31 (call closes) |
+
+Last reviewed: 2026-12-09. Always confirm on the official page before applying.
+<!-- routes:end -->
+
+## Contributing a route or a correction
+
+1. Edit [`data/routes.yaml`](data/routes.yaml). Copy facts from the official page and set `verified` to
+   today's date. Never guess a cut-off date.
+2. If the route has its own page, add it to [`data/sources.yaml`](data/sources.yaml) with a narrow CSS
+   selector, so the weekly check watches it.
+3. Run `python -m eugpu build` to regenerate this table. Do not edit the table by hand: CI checks that it
+   matches the data.
+
+```sh
+pip install -e ".[dev]"
+python -m eugpu build
+pytest
+```
+
+## License
+
+Code: MIT. Data: you are free to reuse it with a link back to this repository.

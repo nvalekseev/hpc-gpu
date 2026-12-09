@@ -297,13 +297,14 @@ sources:
 - Modify: `README.md`
 - Modify: `.github/workflows/ci.yml`
 
-- [ ] write tests for `render_table(routes, today)`: column order, grouping (EU first, then by country), status words from `display_status`, next cut-off with a pinned `today`, `—` when none, pipe characters escaped, "Last reviewed" line, `built:` stamp equals `today`
-- [ ] write tests for `replace_between_markers(text, table)`: replaces only between markers; error when markers are missing or duplicated; `read_stamp(text)` returns the stamped date
-- [ ] write tests for build behaviour: README rewritten only when the table content (ignoring the stamp) changed; `--check` renders with the stamped date and passes on an unchanged README even when run on a later day; `--check` fails after a `routes.yaml` edit; output contains no `\r`
-- [ ] implement `render.py` and wire `python -m eugpu build` (writes README with LF, UTF-8) and `build --check` (exit non-zero if out of date)
-- [ ] rewrite `README.md`: one-paragraph intro, markers with the generated table, how to contribute a route (edit YAML, run build)
-- [ ] add `python -m eugpu build --check` to `ci.yml`
-- [ ] run tests - must pass before task 5
+- [x] write tests for `render_table(routes, today)`: column order, grouping (EU first, then by country), status words from `display_status`, next cut-off with a pinned `today`, `—` when none, pipe characters escaped, "Last reviewed" line, `built:` stamp equals `today`
+- [x] write tests for `replace_between_markers(text, table)`: replaces only between markers; error when markers are missing or duplicated; `read_stamp(text)` returns the stamped date
+- [x] write tests for build behaviour: README rewritten only when the table content (ignoring the stamp) changed; `--check` renders with the stamped date and passes on an unchanged README even when run on a later day; `--check` fails after a `routes.yaml` edit; output contains no `\r`
+- [x] implement `render.py` and wire `python -m eugpu build` (writes README with LF, UTF-8) and `build --check` (exit non-zero if out of date)
+- [x] rewrite `README.md`: one-paragraph intro, markers with the generated table, how to contribute a route (edit YAML, run build)
+- [x] add `python -m eugpu build --check` to `ci.yml`
+- [x] ➕ the separate Link column became a link on the route name (narrower table); one sub-table per scope (EU-wide, then countries); "Any time" shown for open routes that never had cut-offs; "(call closes)" when the next date is `call_closes`
+- [x] run tests - must pass before task 5
 
 ### Task 5: Cut-off calendar feed
 

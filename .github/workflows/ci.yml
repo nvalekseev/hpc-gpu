@@ -18,3 +18,4 @@ jobs:
           cache: pip
       - run: pip install -e ".[dev]"
       - run: pytest --cov=eugpu --cov-report=term-missing
+      - run: python -m eugpu build --check

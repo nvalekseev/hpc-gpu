@@ -4,6 +4,12 @@ from __future__ import annotations
 
 import argparse
 import sys
+from datetime import date
+from pathlib import Path
+
+from eugpu.render import MarkerError, check_readme, update_readme
+from eugpu.routes import RoutesError, load_routes, route_warnings
+from eugpu.sources import SourcesError, load_sources
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -13,23 +19,65 @@ def build_parser() -> argparse.ArgumentParser:
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
+    def common(p: argparse.ArgumentParser) -> None:
+        p.add_argument("--root", type=Path, default=Path("."), help="repository root (default: .)")
+        p.add_argument("--today", type=date.fromisoformat, default=None, help=argparse.SUPPRESS)
+
     build = sub.add_parser("build", help="render the README table and the cut-off calendar")
     build.add_argument("--check", action="store_true", help="exit non-zero if the README is out of date")
+    common(build)
 
     check = sub.add_parser("check", help="compare watched pages with their saved snapshots")
     check.add_argument("--report", help="write a JSON report to this path")
+    common(check)
 
     return parser
 
 
+def read_text(path: Path) -> str:
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
+
+def write_text(path: Path, text: str) -> None:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
+def cmd_build(root: Path, today: date, check: bool) -> int:
+    rf = load_routes(root / "data" / "routes.yaml")
+    load_sources(root / "data" / "sources.yaml", rf.ids())
+    for warning in route_warnings(rf, today):
+        print(f"warning: {warning}", file=sys.stderr)
+
+    readme_path = root / "README.md"
+    readme = read_text(readme_path)
+    if check:
+        if not check_readme(readme, rf):
+            print("README.md table is out of date: run `python -m eugpu build`", file=sys.stderr)
+            return 1
+        print("README.md is up to date")
+        return 0
+
+    new_readme, changed = update_readme(readme, rf, today)
+    if changed:
+        write_text(readme_path, new_readme)
+    print(f"README.md {'updated' if changed else 'unchanged'}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
-    if args.command == "build":
-        print("build: not implemented yet", file=sys.stderr)
-        return 0
-    if args.command == "check":
-        print("check: not implemented yet", file=sys.stderr)
-        return 0
+    today = args.today or date.today()
+    try:
+        if args.command == "build":
+            return cmd_build(args.root, today, args.check)
+        if args.command == "check":
+            print("check: not implemented yet", file=sys.stderr)
+            return 0
+    except (RoutesError, SourcesError, MarkerError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
     return 2
 
 
