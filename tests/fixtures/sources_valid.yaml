@@ -1,0 +1,11 @@
+# Test fixture only.
+sources:
+  - id: test-eu-page
+    url: https://example.org/eu
+    selector: "main article"
+    routes: [test-eu-open]
+    ignore: ["^Last updated"]
+  - id: test-it-page
+    url: https://example.org/it
+    selector: "#content"
+    routes: [test-it-closed]

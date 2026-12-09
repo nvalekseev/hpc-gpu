@@ -1,0 +1,32 @@
+# Test fixture only: invented values, not real data.
+last_reviewed: 2026-12-01
+routes:
+  - id: test-eu-open
+    name: Test EU Open Route
+    provider: Test JU
+    scope: EU
+    audience: [startup, sme]
+    gpu_hours: "up to 10,000"
+    duration: "up to 3 months"
+    time_to_access: "within two weeks"
+    cost: free
+    status: open
+    status_note: "machine X unavailable"
+    cutoffs: [2026-11-01, 2026-12-15, 2027-01-04]
+    cutoff_time: "17:00 CET"
+    call_closes: 2027-01-04
+    machines: [Machine A, Machine B]
+    url: https://example.org/eu-open
+    verified: 2026-12-01
+  - id: test-it-closed
+    name: Test Italian Scheme Università
+    provider: Test Agency
+    scope: IT
+    audience: [academia]
+    gpu_hours: "1,000"
+    duration: "6 months"
+    cost: free-for-open-research
+    status: closed
+    status_note: temporarily
+    url: https://example.org/it-closed
+    verified: 2026-12-01

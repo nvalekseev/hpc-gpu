@@ -122,8 +122,9 @@ routes:
     time_to_access: "<from the page>"     # e.g. "within two working days"
     cost: free                            # free | free-for-open-research | paid
     status: open                          # enum: open | closed | continuous | upcoming
-    status_note: "<from the page>"        # e.g. "temporarily"; "Leonardo Booster unavailable"; cut-off time and timezone
+    status_note: "<from the page>"        # e.g. "temporarily"; "Leonardo Booster unavailable"
     cutoffs: [YYYY-MM-DD, YYYY-MM-DD]     # PLACEHOLDERS — copy exact dates from the page; no generated rules
+    cutoff_time: "<from the page>"        # optional, e.g. "17:00 CET"; shown next to the date (➕ added in Task 2)
     call_closes: YYYY-MM-DD               # optional
     machines: [<from the page>]           # optional
     url: https://...                      # where to apply / read more
@@ -149,7 +150,7 @@ routes:
 - One all-day `VEVENT` per cut-off date per route: `DTSTART;VALUE=DATE`, `DTEND;VALUE=DATE` = date + 1,
   `UID = <route-id>-<YYYYMMDD>@hpc-gpu`, `DTSTAMP` = `last_reviewed` at `T000000Z` (explicit, so output is
   deterministic and RFC-valid), `SUMMARY = "<route name> cut-off"`, `DESCRIPTION` with eligibility, GPU
-  hours, cut-off time/timezone from `status_note`, and the URL; `URL` set too.
+  hours, `cutoff_time`, and the URL; `URL` set too.
 - Past events stay in the feed (calendars keep history). Because the UID includes the date, a corrected
   date shows as one event removed and one added — acceptable.
 - Subscribe links in the README (form to be confirmed by hand in Task 6 before the test locks it):
@@ -259,13 +260,13 @@ sources:
 - Create: `tests/fixtures/sources_valid.yaml`
 - Create: `tests/fixtures/*_invalid_*.yaml`
 
-- [ ] write tests for loading valid `routes` and `sources` files into models (all fields, optional fields absent), reading as UTF-8 (a name with "à" round-trips)
-- [ ] write tests for route errors: missing required field, bad `status`/`audience` enum, duplicate `id`, non-kebab-case `id`, unsorted `cutoffs`, non-https `url`
-- [ ] write tests for source errors: duplicate `id`, empty `selector`, a `routes` entry naming an unknown route id
-- [ ] write tests for warnings: `closed` route with future cut-offs; `verified` older than 30 days (pinned `today`)
-- [ ] implement `routes.py` (`Route`, `RoutesFile`, `load_routes`) and `sources.py` (`Source`, `load_sources(path, route_ids)`)
-- [ ] implement `next_cutoff(route, today)` and `display_status(route, today)`, with tests: future cut-off; only past cut-offs → `call_closes`; nothing → None; `call_closes` passed → `Closed`; each enum value maps to its word; `status_note` appended
-- [ ] run tests - must pass before task 3
+- [x] write tests for loading valid `routes` and `sources` files into models (all fields, optional fields absent), reading as UTF-8 (a name with "à" round-trips)
+- [x] write tests for route errors: missing required field, bad `status`/`audience` enum, duplicate `id`, non-kebab-case `id`, unsorted `cutoffs`, non-https `url`
+- [x] write tests for source errors: duplicate `id`, empty `selector`, a `routes` entry naming an unknown route id
+- [x] write tests for warnings: `closed` route with future cut-offs; `verified` older than 30 days (pinned `today`)
+- [x] implement `routes.py` (`Route`, `RoutesFile`, `load_routes`) and `sources.py` (`Source`, `load_sources(path, route_ids)`)
+- [x] implement `next_cutoff(route, today)` and `display_status(route, today)`, with tests: future cut-off; only past cut-offs → `call_closes`; nothing → None; `call_closes` passed → `Closed`; each enum value maps to its word; `status_note` appended
+- [x] run tests - must pass before task 3
 
 ### Task 3: Populate the routes and sources data from the official pages
 
