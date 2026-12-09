@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>The European High Performance Computing Joint Undertaking (EuroHPC JU) | Awarded Projects</title>
+    <link>https://www.eurohpc-ju.europa.eu/results/awarded-projects_en</link>
+    <atom:link href="https://www.eurohpc-ju.europa.eu/node/350/rss_en" rel="self" type="application/rss+xml"/>
+    <description>The European High Performance Computing Joint Undertaking (EuroHPC JU) | Awarded Projects</description>
+    <language>en</language>
+    <copyright>© European Union, 1995-2026</copyright>
+          <image>
+        <url>https://www.eurohpc-ju.europa.eu/themes/contrib/oe_theme/dist/eu/images/logo/standard-version/positive/logo-eu--en.svg</url>
+        <title>European Union logo</title>
+        <link>https://www.eurohpc-ju.europa.eu/results/awarded-projects_en</link>
+      </image>
+        
+    <item>
+  <title>Ontology-Grounded Environments for Reliable, Traceable Agentic AI in Turkish Legal and Enterprise Work</title>
+  <atom:id>https://www.eurohpc-ju.europa.eu/node/1383</atom:id>
+  <link>https://www.eurohpc-ju.europa.eu/ontology-grounded-environments-reliable-traceable-agentic-ai-turkish-legal-and-enterprise-work_en</link>
+  <guid>https://www.eurohpc-ju.europa.eu/ontology-grounded-environments-reliable-traceable-agentic-ai-turkish-legal-and-enterprise-work_en</guid>
+  <description>&lt;p&gt;New Mind AI builds the environment in which AI agents reliably and traceably perform real legal professional work not merely a set of trained models. Our focus is the ontology, data, corporate memory and evaluation harness that let agents solve concrete professional legal tasks consistently.&lt;/p&gt;
+</description>
+  <pubDate>Wed, 09 Dec 2026 12:48:04 +0100</pubDate>
+<enclosure url="https://www.eurohpc-ju.europa.eu/sites/default/files/2026-04/Socio-Economic%20Sciences%20and%20Humanities.png" length="1430871" type="image/png"/>
+<category domain="http://publications.europa.eu/resource/authority/corporate-body">European High-Performance Computing Joint Undertaking</category>
+<category domain="http://data.europa.eu/uxp/det">artificial intelligence</category>
+<category domain="http://data.europa.eu/uxp/det">high performance computing</category>
+<category domain="http://data.europa.eu/uxp/det">large language model</category>
+<category domain="Year">2026</category>
+<category domain="Domain">Socio-Economic Sciences and Humanities</category>
+<category domain="Country">Turkey</category>
+<category domain="System Partition">MareNostrum 5 ACC</category>
+<category domain="Call Cut-Off">August 2026</category>
+<category domain="Access Mode">AI Large Scale Access</category>
+<category domain="Landing page type">Awarded project</category>
+<category domain="AI factory sectors">Language</category>
+<category domain="AI factory sectors">Lawtech</category>
+
+</item>
+<item>
+  <title>Scaling an Open Weights Hybrid Mamba-Transformer to 25T Tokens</title>
+  <atom:id>https://www.eurohpc-ju.europa.eu/node/1382</atom:id>
+  <link>https://www.eurohpc-ju.europa.eu/scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en</link>
+  <guid>https://www.eurohpc-ju.europa.eu/scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en</guid>
+  <description>&lt;p&gt;This project proposes the development and training of MOE_60B_A3B, a 60-billion-parameter hybrid Mixture-of-Experts language model with approximately 3 billion active parameters per forward pass, integrating both Transformer attention layers and Mamba-based State Space Model (SSM) layers.&lt;/p&gt;
+</description>
+  <pubDate>Wed, 09 Dec 2026 12:39:21 +0100</pubDate>
+<enclosure url="https://www.eurohpc-ju.europa.eu/sites/default/files/2025-05/Engineering.png" length="1619522" type="image/png"/>
+<category domain="http://publications.europa.eu/resource/authority/corporate-body">European High-Performance Computing Joint Undertaking</category>
+<category domain="http://data.europa.eu/uxp/det">artificial intelligence</category>
+<category domain="http://data.europa.eu/uxp/det">high performance computing</category>
+<category domain="http://data.europa.eu/uxp/det">large language model</category>
+<category domain="Year">2026</category>
+<category domain="Domain">Engineering, Mathematics and Computer Sciences</category>
+<category domain="Country">Italy</category>
+<category domain="System Partition">MareNostrum 5 ACC</category>
+<category domain="Call Cut-Off">August 2026</category>
+<category domain="Access Mode">AI Large Scale Access</category>
+<category domain="Landing page type">Awarded project</category>
+<category domain="AI factory sectors">Language</category>
+
+</item>
+<item>
+  <title>Paramorph: A Foundation Optimiser for Compute-Efficient Training of Frontier AI Models</title>
+  <atom:id>https://www.eurohpc-ju.europa.eu/node/1381</atom:id>
+  <link>https://www.eurohpc-ju.europa.eu/paramorph-foundation-optimiser-compute-efficient-training-frontier-ai-models_en</link>
+  <guid>https://www.eurohpc-ju.europa.eu/paramorph-foundation-optimiser-compute-efficient-training-frontier-ai-models_en</guid>
+  <description>&lt;p&gt;The project addresses one of the principal challenges facing European AI: the rapidly increasing compute requirements of frontier model development. Paramorph is an intelligent optimiser that uses multi-agent reinforcement learning to reduce the computational cost of training modern AI models.&lt;/p&gt;
+</description>
+  <pubDate>Wed, 09 Dec 2026 12:31:36 +0100</pubDate>
+<enclosure url="https://www.eurohpc-ju.europa.eu/sites/default/files/2025-05/Engineering.png" length="1619522" type="image/png"/>
+<category domain="http://publications.europa.eu/resource/authority/corporate-body">European High-Performance Computing Joint Undertaking</category>
+<category domain="http://data.europa.eu/uxp/det">artificial intelligence</category>
+<category domain="http://data.europa.eu/uxp/det">high performance computing</category>
+<category domain="http://data.europa.eu/uxp/det">large language model</category>
+<category domain="Year">2026</category>
+<category domain="Domain">Engineering, Mathematics and Computer Sciences</category>
+<category domain="Country">United Kingdom</category>
+<category domain="System Partition">MareNostrum 5 ACC</category>
+<category domain="Call Cut-Off">August 2026</category>
+<category domain="Access Mode">AI Large Scale Access</category>
+<category domain="Landing page type">Awarded project</category>
+<category domain="AI factory sectors">Language</category>
+
+</item>
+  </channel>
+</rss>

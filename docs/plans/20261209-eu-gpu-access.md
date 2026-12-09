@@ -375,6 +375,207 @@ sources:
 - Create: `docs/awards-sources.md`
 - Create: `tests/fixtures/awards/` (small samples of each format)
 
+- [x] find every EuroHPC publication of awarded projects (AI Factories modes, Regular/Extreme Scale, AI for Science) and list each with URL, format (HTML table, PDF, XLSX), date range and fields available, in `docs/awards-sources.md`
+- [x] save a small sample of each format as test fixtures
+- [x] decide which fields map to the `awards.csv` columns and note gaps (e.g. no country given → derive from organisation)
+- [x] ⚠️ rewrite Tasks 10–11 below to match the formats and fields found before starting them
+- [x] no code in this task; nothing to test beyond fixtures being committed
+
+### Task 10: Awards crawler, parsers and dataset
+
+(➕ rewritten after the Task 9 survey: see `docs/awards-sources.md`.)
+
+**Files:**
+- Create: `src/eugpu/awards/__init__.py`
+- Create: `src/eugpu/awards/parse.py`
+- Create: `src/eugpu/awards/orgs.py`
+- Create: `src/eugpu/awards/dataset.py`
+- Create: `data/org_types.csv`
+- Create: `data/awards.csv`
+- Create: `tests/test_awards_parse.py`
+- Create: `tests/test_awards_orgs.py`
+- Create: `tests/test_awards_dataset.py`
+
+- [ ] write tests for `parse_listing(html)` (project URLs and titles, last page number) against `listing_page0.html`
+- [ ] write tests for `parse_project(html)` against the three project fixtures: amount parsed from `80000` / `100 000` / `13,000,000`, unit, partition normalised, allocation period, PI / organisation / country for both accordion label forms, country normalised (`Türkiye` → `Turkey`)
+- [ ] write tests for `parse_feed(xml)`: access mode, call cut-off, country, partition, domain, sectors per link
+- [ ] write tests for `classify_org(name, overrides)`: override wins, legal-form heuristics (S.r.l., S.p.A., GmbH, SAS, Ltd, B.V., …) → company, "Universit…" → university, research-centre words, unknown otherwise
+- [ ] write tests for `merge(existing_rows, new_rows, feed)`: existing rows kept, new projects added, feed fills empty mode/cut-off/sectors without overwriting, output sorted by URL and deterministic
+- [ ] implement the modules; `python -m eugpu awards` crawls listing pages, fetches only project pages not yet in `data/awards.csv` (polite: `fetch_with_retry`, 3 s pause), reads the feed, writes `data/awards.csv` (UTF-8, LF) and prints unclassified organisations
+- [ ] run the first full crawl and commit `data/awards.csv`; classify the most frequent unknown organisations by hand in `data/org_types.csv`
+- [ ] run tests - must pass before task 11
+
+### Task 11: Awards analyses
+
+**Files:**
+- Create: `src/eugpu/awards/analyse.py`
+- Create: `tests/test_awards_analyse.py`
+- Create: `analyses/*.md`
+
+- [ ] write tests for the aggregations on a small fixture CSV: projects and resources by country (resources per unit, never summed across units), by org type within a country, by partition, top organisations; Italy detail table
+- [ ] implement `analyse.py`; `python -m eugpu awards --analyse` writes `analyses/by-country.md`, `analyses/by-partition.md`, `analyses/italy.md`, `analyses/top-organisations.md`, each stating sources, date of the crawl, and the coverage caveat (peer-reviewed modes only; access mode known only for awards seen in the feed)
+- [ ] add a "Who got the hours" section to the README linking the dataset and analyses
+- [ ] run tests - must pass before task 12
+
+### Phase 3: the skill
+- `.claude/skills/eu-gpu-access/SKILL.md` with frontmatter (`name`, `description`) and instructions:
+  ask for project type, organisation type, country, GPU hours needed, timeline, open-science or
+  commercial; read `data/routes.yaml`; list routes that fit and why, routes that do not fit and why;
+  state the eligibility rules with links; draft an application outline (sections the call asks for)
+  with placeholders, never invented numbers; always tell the user to confirm on the official page and
+  show each route's `verified` date.
+- Supporting file `.claude/skills/eu-gpu-access/application-outline.md` with the outline template per
+  route type.
+
+## What Goes Where
+- **Implementation Steps** (`[ ]` checkboxes): code, data, workflows, tests and docs in this repo
+- **Post-Completion** (no checkboxes): making the repo public, enabling Pages, checking the calendar
+  subscription by hand, launch posts, keeping the data reviewed
+
+## Implementation Steps
+
+### Phase 1 — core: table, calendar, checker
+
+### Task 1: Project scaffold and CI
+
+**Files:**
+- Create: `pyproject.toml`
+- Create: `.gitattributes`
+- Create: `src/eugpu/__init__.py`
+- Create: `src/eugpu/__main__.py`
+- Create: `tests/test_cli.py`
+- Create: `.github/workflows/ci.yml`
+
+- [x] write `tests/test_cli.py`: `python -m eugpu --help` exits 0 and lists `build` and `check`; unknown subcommand exits non-zero
+- [x] create `pyproject.toml` (Python ≥3.11, deps: pyyaml, pydantic, icalendar, beautifulsoup4; dev extra: pytest, pytest-cov)
+- [x] create `.gitattributes` with `* text=auto eol=lf` and `*.ics -text`
+- [x] create `src/eugpu/__main__.py` with an argparse CLI with `build` and `check` stubs
+- [x] create `.github/workflows/ci.yml`: on push/PR, `ubuntu-latest`, install with `pip install -e .[dev]`, run `pytest --cov=eugpu`
+- [x] run tests - must pass before task 2
+
+### Task 2: Routes and sources schemas
+
+**Files:**
+- Create: `src/eugpu/routes.py`
+- Create: `src/eugpu/sources.py`
+- Create: `tests/test_routes.py`
+- Create: `tests/test_sources.py`
+- Create: `tests/fixtures/routes_valid.yaml`
+- Create: `tests/fixtures/sources_valid.yaml`
+- Create: `tests/fixtures/*_invalid_*.yaml`
+
+- [x] write tests for loading valid `routes` and `sources` files into models (all fields, optional fields absent), reading as UTF-8 (a name with "à" round-trips)
+- [x] write tests for route errors: missing required field, bad `status`/`audience` enum, duplicate `id`, non-kebab-case `id`, unsorted `cutoffs`, non-https `url`
+- [x] write tests for source errors: duplicate `id`, empty `selector`, a `routes` entry naming an unknown route id
+- [x] write tests for warnings: `closed` route with future cut-offs; `verified` older than 30 days (pinned `today`)
+- [x] implement `routes.py` (`Route`, `RoutesFile`, `load_routes`) and `sources.py` (`Source`, `load_sources(path, route_ids)`)
+- [x] implement `next_cutoff(route, today)` and `display_status(route, today)`, with tests: future cut-off; only past cut-offs → `call_closes`; nothing → None; `call_closes` passed → `Closed`; each enum value maps to its word; `status_note` appended
+- [x] run tests - must pass before task 3
+
+### Task 3: Populate the routes and sources data from the official pages
+
+**Files:**
+- Create: `data/routes.yaml`
+- Create: `data/sources.yaml`
+- Create: `tests/test_data.py`
+
+- [x] write `tests/test_data.py`: the real `data/routes.yaml` and `data/sources.yaml` load without errors, every route has a `url`, every route appears in at least one source
+- [x] re-check each fact on the EuroHPC, AI Factory, LUMI and national pages on the day of writing; enter AI Factories Playground, Fast Lane, Large Scale, AI for Science and other open EuroHPC calls, with exact cut-off dates and times copied from the pages (no guessed dates); set each row's `verified`
+- [x] add national schemes found (start with Portugal InovIA; add others only with an official page to cite); add a "not yet covered" note listing countries checked with no scheme found
+- [x] create `data/sources.yaml` with one entry per watched page and a narrow CSS selector for each, checked against the live page
+- [x] set `last_reviewed` to the review date
+- [x] ➕ added optional `eligibility` field (free text shown in "Who can apply") for conditions the audience enum cannot express
+- [x] ➕ added routes beyond the original list: EuroHPC Development, Benchmark, Regular, Extreme Scale; Italy IT4LIA and ISCRA
+- ⚠️ 9 Dec 2026 check: the official Playground and Fast Lane pages and the EuroHPC portal show both as **Open** (with several GPU systems unavailable due to demand), not "temporarily closed" as in the original brief; the table follows the official pages
+- ⚠️ Large Scale: the page now says Leonardo Booster **and LUMI-G** are unavailable for new allocations
+- ⚠️ Development/Benchmark pages list cut-offs only to 1 Dec 2026 while the portal shows a later one; no date was guessed
+- ⚠️ the EuroHPC user portal is a JavaScript app and cannot be watched with plain HTTP; the checker watches the static call pages
+- [x] run tests - must pass before task 4
+
+### Task 4: README table generator
+
+**Files:**
+- Create: `src/eugpu/render.py`
+- Create: `tests/test_render.py`
+- Modify: `src/eugpu/__main__.py`
+- Modify: `README.md`
+- Modify: `.github/workflows/ci.yml`
+
+- [x] write tests for `render_table(routes, today)`: column order, grouping (EU first, then by country), status words from `display_status`, next cut-off with a pinned `today`, `—` when none, pipe characters escaped, "Last reviewed" line, `built:` stamp equals `today`
+- [x] write tests for `replace_between_markers(text, table)`: replaces only between markers; error when markers are missing or duplicated; `read_stamp(text)` returns the stamped date
+- [x] write tests for build behaviour: README rewritten only when the table content (ignoring the stamp) changed; `--check` renders with the stamped date and passes on an unchanged README even when run on a later day; `--check` fails after a `routes.yaml` edit; output contains no `\r`
+- [x] implement `render.py` and wire `python -m eugpu build` (writes README with LF, UTF-8) and `build --check` (exit non-zero if out of date)
+- [x] rewrite `README.md`: one-paragraph intro, markers with the generated table, how to contribute a route (edit YAML, run build)
+- [x] add `python -m eugpu build --check` to `ci.yml`
+- [x] ➕ the separate Link column became a link on the route name (narrower table); one sub-table per scope (EU-wide, then countries); "Any time" shown for open routes that never had cut-offs; "(call closes)" when the next date is `call_closes`
+- [x] run tests - must pass before task 5
+
+### Task 5: Cut-off calendar feed
+
+**Files:**
+- Create: `src/eugpu/calendar.py`
+- Create: `tests/test_calendar.py`
+- Modify: `src/eugpu/__main__.py`
+- Modify: `.gitignore`
+
+- [x] write tests for `build_calendar(routes_file)`: `VERSION`, `PRODID`, calendar name; one all-day event per cut-off with `DTSTART`/`DTEND` (date + 1), stable UID format, `DTSTAMP` present and equal to `last_reviewed` at 00:00 UTC, SUMMARY/DESCRIPTION/URL contents; routes without cut-offs produce no events
+- [x] write test that the output parses back with `icalendar` and is byte-identical across two runs
+- [x] implement `calendar.py` (all properties set explicitly, no auto-added timestamps); `python -m eugpu build` also writes `public/cutoffs.ics` with `write_bytes()`
+- [x] add `public/` to `.gitignore` (built in CI, not committed)
+- [x] ➕ `call_closes` also becomes an event (UID `<route-id>-closes-<YYYYMMDD>@hpc-gpu`) when it is not already a cut-off; calendar also sets `CALSCALE` and `X-PUBLISHED-TTL`
+- [x] run tests - must pass before task 6
+
+### Task 6: Publish the feed on GitHub Pages
+
+**Files:**
+- Create: `.github/workflows/pages.yml`
+- Create: `src/eugpu/links.py`
+- Create: `tests/test_links.py`
+- Modify: `README.md`
+
+- [ ] ⚠️ confirm by hand which Google Calendar subscribe URL form opens the "add calendar" dialog — needs a signed-in Google account and a live feed; deferred until the repo is public. Implemented with `r?cid=` + url-encoded `webcal://` link; change `links.py` and its test if the check fails
+- [x] write tests for `subscribe_links(feed_url)`: Google link in the confirmed form with the feed URL correctly url-encoded; `webcal://` link; raw https link
+- [x] implement `links.py`; `build` renders an "Add the cut-offs to your calendar" README section between its own markers
+- [x] create `pages.yml` as described in Technical Details (private-repo guard, Pages permissions, environment, configure/upload/deploy)
+- [x] run tests - must pass before task 7
+
+### Task 7: Page checker core
+
+**Files:**
+- Create: `src/eugpu/check.py`
+- Create: `tests/test_check.py`
+- Create: `tests/fixtures/pages/*.html`
+
+- [x] save HTML fixtures: an original page, the same page with a status change, a cosmetic-only change (whitespace, ignored "last updated" line), and a page where the selector no longer matches
+- [x] write tests for `normalize(html, selector, ignore)`: one line per block element, whitespace collapse, ignore patterns, `SelectorMissing` raised
+- [x] write tests for `check_source(source, fetch, snapshot_dir)` for each outcome: `unchanged`, `changed` (with diff), `new`, `selector-missing`, `fetch-failed` (fetch raises) — snapshots written (UTF-8, LF) only for `changed` and `new`
+- [x] write test for the JSON report shape (source id, url, outcome, affected routes, diff truncated to 50,000 characters)
+- [x] implement `check.py`; `python -m eugpu check --report report.json` uses a `urllib.request` fetcher with 30 s timeout and generic User-Agent
+- [x] create an empty `data/snapshots/.gitkeep` (baselines come from the first CI run in Task 8)
+- [x] run tests - must pass before task 8
+
+### Task 8: Daily update workflow with weekly page check
+
+**Files:**
+- Create: `src/eugpu/issues.py`
+- Create: `tests/test_issues.py`
+- Create: `.github/workflows/update.yml`
+
+- [x] write tests for `issue_actions(report, open_issues)`: new issue for a change; comment when an open issue has the exact same title; issues for `selector-missing`/`fetch-failed`; nothing for `unchanged`/`new`; body contains URL, routes and a diff block and stays under 65,536 characters
+- [x] implement `issues.py` producing a list of actions, and a thin runner that lists open issues with `gh issue list --json` and executes actions with `gh issue create/comment --body-file` (the `gh` calls isolated in one function, not unit-tested)
+- [x] create `update.yml` as described in Technical Details: daily build, check on Mondays or manual runs, label created before any issue, bot identity, concurrency, `git pull --rebase` before push
+- [x] ➕ live run found EuroHPC rate-limits (HTTP 429): pause raised to 3 s and `fetch_with_retry` retries 429/503 up to 3 times (Retry-After, capped at 60 s), with tests
+- [ ] ⚠️ needs the branch merged to `main` first (scheduled and manual runs use the default branch): run the workflow once by hand: it creates the baseline snapshots (`new`) and opens no issues; run it a second time and confirm all sources report `unchanged`
+- [ ] run tests - must pass before task 9
+
+### Phase 2 — who got the hours
+
+### Task 9: Survey the awarded-project publications
+
+**Files:**
+- Create: `docs/awards-sources.md`
+- Create: `tests/fixtures/awards/` (small samples of each format)
+
 - [ ] find every EuroHPC publication of awarded projects (AI Factories modes, Regular/Extreme Scale, AI for Science) and list each with URL, format (HTML table, PDF, XLSX), date range and fields available, in `docs/awards-sources.md`
 - [ ] save a small sample of each format as test fixtures
 - [ ] decide which fields map to the `awards.csv` columns and note gaps (e.g. no country given → derive from organisation)
