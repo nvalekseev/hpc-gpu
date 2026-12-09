@@ -1,0 +1,56 @@
+Details
+Status
+Open
+Reference
+EUROHPC JU CALL FOR PROPOSALS FOR REGULAR ACCESS MODE
+Publication date
+3 February 2025
+Opening date
+3 February 2025
+Deadline model
+Multiple cut-off
+Deadline dates
+30 Mar 2026, 10:00 / 4 Sep 2026, 10:00 / 31 Dec 2033, 10:00 (CET)
+Description
+The Regular Access mode is open to all fields of science, industry and the public sector, and invites applications which present compelling cases that will enable scientific innovation in the domains covered. The expected impact in the application’s domain should justify the need for large allocations in terms of compute time, data storage and support resources. This access mode distributes resources from the EuroHPC petascale, pre-exascale and exascale system.
+This Regular Access Call offers three distinctive application tracks:
+Scientific Access – Intended for applications from the academia and public research institutes.
+Industry Access – Intended for applications with Principal Investigator (PIs) coming from industry.
+Public Administration Access – Intended for applications with PIs coming from the public sector.
+EuroHPC Systems
+The supercomputer systems and their operations provided for the Regular Access call by EuroHPC JU Hosting Entities are:
+(* The above EuroHPC systems are sorted in order to show the last available system that entered production. **The resources are displayed in node hours. ***The node hours in braquets are the maximum allocation of ressources possible for respective systems. )
+For more technical details on our supercomputers, you can visit the documentation pages provided by Hosting Entities on the petascale systems MeluXina , Discoverer , Deucalion , on the midrange system Arrhenius , on the pre-exascale systems LUMI , Leonardo , and MareNostrum5 , and on the exascale system JUPITER , available for this call.
+Call details
+Opening : The call is continuously open with pre-defined cut-off dates that will trigger the evaluation of the proposals submitted up to the cut-off date.
+Start date : The maximum time-to-resources-access is of around four (4) months after the cut-off date.
+Type of access : The allocations are granted for one (1) year.
+Timeline :
+Communication of allocation decision: July 2026 / January 2027
+Allocation period for awarded proposals: August 2026 – August 2027 / February 2027 – February 2028
+Submission of Final Reports: Within three (3) months after the completion of the project (via the platform on the submission form)
+The EuroHPC JU Access Resource Committee, composed of leading international scientists and engineers, ranks the proposals received and produces a recommendation to award EuroHPC JU resources based on scientific and technical excellence.
+More information on call details, eligibility, assessment criteria and obligations for applicants and for awarded projects of Regular Access Calls can be found in the Documents section below.
+APPLY NOW
+Documents
+Regular Access - Full Call Details
+English
+Download (463.82 KB - PDF)
+Regular Access - Terms of Reference
+English
+Download (402.65 KB - PDF)
+Technical Guidelines for Access Calls
+English
+Download (600.35 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+TEMPLATE | Regular Access - Project Scope and Plan
+English
+Download (1.1 MB - DOCX)
+TEMPLATE | Regular Access - Progress Report
+English
+Download (143.56 KB - DOCX)
+TEMPLATE | Regular Access - Final Report
+English
+Download (147.7 KB - DOCX)

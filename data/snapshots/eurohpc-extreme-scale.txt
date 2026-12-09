@@ -1,0 +1,56 @@
+Details
+Status
+Open
+Reference
+EUROHPC JU CALL FOR PROPOSALS FOR EXTREME SCALE ACCESS MODE
+Publication date
+3 February 2025
+Opening date
+3 February 2025
+Deadline model
+Multiple cut-off
+Deadline dates
+4 May 2026, 10:00 / 26 Oct 2026, 10:00 / 31 Dec 2033, 10:00 (CET)
+Description
+The Extreme Scale Access mode is designed for applications with high-impact, high-gain innovative research, open to all fields of science, industry and public sector justifying the need for and the capacity to use extremely large allocations in terms of compute time, data storage and support resources. This access mode distributes resources from the EuroHPC pre-exascale and exascale systems.
+This call offers three distinctive application tracks:
+Scientific Access – Intended for applications from the academia and public research institutes.
+Industry Access – Intended for applications with Principal Investigator (PIs) coming from industry.
+Public Administration Access – Intended for applications with PIs coming from the public sector.
+EuroHPC Systems
+The supercomputer systems and their operations provided for the Extreme Scale Access Mode call by EuroHPC JU Hosting Entities are:
+(* The above EuroHPC systems are sorted in order to show the last available system that entered production. **The resources are displayed in node hours. )
+For more technical details on our supercomputers, you can visit the documentation pages provided by Hosting Entities on the pre-exascale systems LUMI , Leonardo , MareNostrum5 , and on the exascale system JUPITER available for this call.
+Call details
+Opening : The call is continuously open, with pre-defined cut-off dates that will trigger the evaluation of the proposals submitted up to this date.
+Start date : The maximum time-to-resources-access of 6 months after the date of cut-off.
+Type of access : The allocations will be granted for a period of one year (Single-year access).
+Timeline :
+Communication of allocation decision: End of September 2026 / End of March 2027
+Allocation period for awarded proposals: 01 October 2026 – 30 September 2027 / 01 April 2027 – 31 March 2028
+Submission of Progress / Final Reports for continuation proposals: Within three (3) months after the completion of the project (via the platform on the submission form)
+The evaluation will be based on the technical review and scientific peer-review of all proposals. Award decisions will follow the ranking of proposals according to three criteria of: excellence, innovation and impact, and quality of implementation.
+More information on call details, eligibility, assessment criteria and obligations for applicants and for awarded projects for Extreme Scale Access Mode can be found in the Documents section below.
+APPLY NOW
+Documents
+Extreme Scale Access - Full Call Details
+English
+Download (362.62 KB - PDF)
+Extreme Scale Access - Terms of Reference
+English
+Download (419.71 KB - PDF)
+Technical Guidelines for Access Calls
+English
+Download (600.35 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+TEMPLATE | Extreme Scale Access - Project Scope and Plan
+English
+Download (983.8 KB - DOCX)
+TEMPLATE | Extreme Scale Access - Progress Report
+English
+Download (137.72 KB - DOCX)
+TEMPLATE | Extreme Scale Access - Final Report
+English
+Download (138.11 KB - DOCX)

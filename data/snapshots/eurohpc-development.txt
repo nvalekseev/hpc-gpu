@@ -1,0 +1,37 @@
+Details
+Status
+Open
+Reference
+EUROHPC JU CALL FOR PROPOSALS FOR DEVELOPMENT ACCESS MODE
+Publication date
+1 December 2025
+Opening date
+1 December 2025
+Deadline model
+Multiple cut-off
+Deadline dates
+1 Jan 2026, 10:00 / 1 Jan 2026, 10:00 / 1 Mar 2026, 10:00 / 1 Apr 2026, 10:00 / 1 May 2026, 10:00 / 1 Jun 2026, 10:00 / 1 Jul 2026, 10:00 / 1 Aug 2026, 10:00 / 1 Sep 2026, 10:00 / 1 Oct 2026, 10:00 / 1 Nov 2026, 10:00 / 1 Dec 2026, 10:00 / 31 Dec 2033, 10:00 (CET)
+Description
+The purpose of the EuroHPC JU Development Access calls is to support researchers and HPC application developers by giving them the opportunity to develop, test and optimise their applications on the upcoming/available EuroHPC Exascale, Pre-exascale and/or Petascale system prior to applying for an Extreme Scale and/or Regular Access.
+The EuroHPC Development call is designed for projects focusing on code and algorithm development and optimisation. As well as development of AI application methods. This can be in the context of research projects from academia or industry, or as part of large public or private funded initiatives as for instance Centres of Excellence or Competence Centres. Users will typically be allocated a small number of node hours; the allocation period is one year.
+EuroHPC Systems
+The supercomputer systems and their operations provided for the Development Access call by EuroHPC JU Hosting Entities are:
+(* The above EuroHPC systems are sorted in order to show the last available system that entered production. **The resources are displayed in node hours. )
+Considering a large number of proposals submitted to the Development and Benchmark Access calls, a first-come-first-serve principle will be applied and proposals will be awarded according to the available monthly quota of resources. In case of submission of multiple proposals during the same cut-off, if all positively evaluated, priority will be given to the first submitted proposal following proposals submitted by other applicants. Additional proposals submitted by the same applicant may be awarded if there are available resources.
+For more technical details on our supercomputers, you can visit the documentation pages provided by Hosting Entities on the petascale systems Vega , Arrhenius , MeluXina , Discoverer , Deucalion , on the pre-exascale systems LUMI , Leonardo , MareNostrum 5 , and the exascale system JUPITER available for this call.
+Call details
+Opening : The calls for proposals for EuroHPC JU Development Access are continuously open, with pre-defined cut-off dates fixed every month that will trigger the evaluation of the proposals submitted up to this date.
+Start date : The maximum time-to-resources-access is up to 2-3 weeks after the date of submission.
+Resources available : Various systems will be available in each cut-off for the Development Access modes. The exact amount of available node hours is subject to the EuroHPC systems participating in each call.
+More information on call details, eligibility, assessment criteria and obligations for applicants and for awarded projects for Development Access can be found in the Documents section below.
+APPLY NOW
+Documents
+Development Call - Information for Applicants & Awarded Projects
+English
+Download (444.62 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+TEMPLATE | Development Access - Final Report
+English
+Download (145.97 KB - DOCX)

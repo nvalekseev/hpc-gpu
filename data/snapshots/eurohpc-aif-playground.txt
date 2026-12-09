@@ -1,0 +1,39 @@
+Details
+Status
+Open
+Reference
+AI FOR INDUSTRIAL INNOVATION - PLAYGROUND ACCESS
+Publication date
+9 April 2025
+Opening date
+9 April 2025
+Deadline model
+Permanent
+Description
+This access call is intended:
+For Industry users
+For New or entry level users
+To provide Access within 2 working days
+Playground provides quick access to European SMEs and startups. This access mode is ideal for new users or those with smaller computational needs. Guidance is provided by the hosting AI Factory (AIF).
+Users can apply any time. Allocations are granted for a period of 1, 2, or 3 months. Resources can be requested on a single system only.
+Applications will be processed in the order they are received. There is no competitive selection process and access can be granted within two working days.
+Applicants need to submit a short application explaining the relevance of their proposal (templates are provided). Proposals are evaluated on first-come, first-served basis. The process comprises eligibility and technical assessment.
+Upon successfully passing the above steps, applications will be granted access to the requested system.
+Academia and public sector users should target the AI for Science and Collaborative EU projects access mode.
+AI Factories Systems
+The supercomputer systems and their services provided for the Playground Access call by EuroHPC Hosting Entities are:
+(*The above EuroHPC systems are sorted in order to show the last available system that entered production. **Resources in the table are displayed in GPU hours .)
+Update: MareNostrum5 ACC, MeluXina GPU, Discoverer GPU and Jupiter Booster are currently unavailable for Playground Access due to high demand.
+Please note that the availability of certain partitions may be limited at the time of your application due to high demand. If the targeted partition is unavailable, we recommend selecting from those that are accessible.
+APPLY NOW
+Explore AI Factories FAQs Back to overview of Access Modes
+Documents
+Terms of Reference | EuroHPC JU AI Factories Access Calls for Industrial Innovation
+English
+Download (306.44 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+AI Factories Playground Access Mode | Final Report
+English
+Download (139.92 KB - DOCX)

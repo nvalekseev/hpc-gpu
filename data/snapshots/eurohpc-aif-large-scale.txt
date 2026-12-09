@@ -1,0 +1,43 @@
+Details
+Status
+Open
+Reference
+AI FOR INDUSTRIAL INNOVATION - LARGE SCALE ACCESS
+Publication date
+9 April 2025
+Opening date
+9 April 2025
+Deadline model
+Multiple cut-off
+Deadline dates
+30 Jan 2026, 10:00 / 16 Feb 2026, 10:00 / 27 Feb 2026, 10:00 / 16 Mar 2026, 10:00 / 31 Mar 2026, 10:00 / 15 Apr 2026, 10:00 / 30 Apr 2026, 10:00 / 13 May 2026, 10:00 / 29 May 2026, 10:00 / 15 Jun 2026, 10:00 / 30 Jun 2026, 10:00 / 15 Jul 2026, 10:00 / 31 Jul 2026, 10:00 / 15 Sep 2026, 10:00 / 30 Sep 2026, 10:00 / 15 Oct 2026, 10:00 / 30 Oct 2026, 10:00 / 13 Nov 2026, 10:00 / 30 Nov 2026, 10:00 / 15 Dec 2026, 10:00 / 4 Jan 2027, 10:00 / 31 Dec 2033, 10:00 (CET)
+Description
+This access call is intended:
+For Industry users
+For More than 50,000 GPU hours
+To provide Approval within 10 working days
+Large Scale Access call is intended for applications performing AI activities with high-impact, high-gain innovative research, justifying the need for and the capacity to use large allocations in terms of compute time, data storage and support services. The allocations are granted for a period of three, six, or twelve months, depending on the duration needs.
+Access is granted within 10 working days from cut-off date provided that the proposal successfully passes the technical and peer-review evaluation organised by the EuroHPC JU Peer-review office.
+The Large Access call is continuously open with predefined cut-off dates (two per month).
+Academia and public sector users should target the AI for Science and Collaborative EU projects access mode.
+AI Factories Systems
+The supercomputer systems and their services provided for the Fast Lane Access call by EuroHPC Hosting Entities are:
+(*The above EuroHPC systems are sorted in order to show the last available system that entered production. **Maximum resources available per month. ***Maximum and minimum resources available per proposal, overall.) All resources in the table are displayed in GPU hours .
+Update: Due to exceptionally high demand, Leonardo Booster and LUMI-G are unavailable for new allocations.
+Please note that the availability of certain partitions may be limited at the time of your application due to high demand. If the targeted partition is unavailable, we recommend selecting from those that are accessible.
+Explanation : Proposals with very large needs in terms of GPU time should consider the maximum resources available per month for the targeted partition when submitting their proposal. Example: If an application requests the maximum resources available per proposal of a EuroHPC system (for example, MN5 ACC = 4 644 864 GPU hours), its duration must be divided by the maximum GPU time available per month (for example, MN5 ACC = 339 000 GPU hours). In this specific case, the minimum duration of the project would be 12 months (Request / Maximum GPU available per month = Minimum duration of the project).
+APPLY NOW
+Explore AI Factories FAQs Back to overview of Access Modes
+Documents
+Terms of Reference | EuroHPC JU AI Factories Access Calls for Industrial Innovation
+English
+Download (306.44 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+AI Factories Large Scale Access Mode | Progress Report
+English
+Download (143.52 KB - DOCX)
+AI Factories Large Scale Access Mode | Final Report
+English
+Download (144.09 KB - DOCX)

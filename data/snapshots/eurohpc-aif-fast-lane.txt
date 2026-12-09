@@ -1,0 +1,37 @@
+Details
+Status
+Open
+Reference
+AI FOR INDUSTRIAL INNOVATION - FAST LANE ACCESS
+Publication date
+9 April 2025
+Opening date
+9 April 2025
+Deadline model
+Permanent
+Description
+This access call is intended:
+For Industry users
+For Users familiar with HPC
+To provide Access within 4 working days
+This type of access is intended for applicants who are more familiar with HPC and requiring up to 50,000 GPU hours for a maximum of 3 months. Expert support is provided by the selected AI Factory. FIFO access and short turnaround on applications allows users with medium term projects to get up and running quickly with this access model.
+Fast Lane call is intended for applications performing AI activities needing medium sized allocations.
+Allocations are granted for a period of one, two or three months depending on duration needs. Resources can be requested on a single system only.
+Academia and public sector users should target the AI for Science and Collaborative EU projects access mode.
+AI Factories Systems
+The supercomputer systems and their services provided for the Fast Lane Access call by EuroHPC Hosting Entities are:
+(*The above EuroHPC systems are sorted in order to show the last available system that entered production. **Maximum and minimum resources available per proposal, overall - in GPU hours .)
+Update: MareNostrum5 ACC, Jupiter Booster, Arrhenius GPU, MeluXina GPU and Discoverer GPU are currently unavailable for Fast Lane Access due to high demand.
+Please note that the availability of certain partitions may be limited at the time of your application due to high demand. If the targeted partition is unavailable, we recommend selecting from those that are accessible.
+APPLY NOW
+Explore AI Factories FAQs Back to overview of Access Modes
+Documents
+Terms of Reference | EuroHPC JU AI Factories Access Calls for Industrial Innovation
+English
+Download (306.44 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+AI Factories Fast Lane Access Mode | Final Report
+English
+Download (142.53 KB - DOCX)

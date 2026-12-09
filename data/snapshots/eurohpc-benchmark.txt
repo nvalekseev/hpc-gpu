@@ -1,0 +1,38 @@
+Details
+Status
+Open
+Reference
+EUROHPC JU CALL FOR PROPOSALS FOR BENCHMARK ACCESS MODE
+Publication date
+1 December 2025
+Opening date
+1 December 2025
+Deadline model
+Multiple cut-off
+Deadline dates
+1 Jan 2026, 10:00 / 1 Feb 2026, 10:00 / 1 Mar 2026, 10:00 / 1 Apr 2026, 10:00 / 1 May 2026, 10:00 / 1 Jun 2026, 10:00 / 1 Jul 2026, 10:00 / 1 Aug 2026, 10:00 / 1 Sep 2026, 10:00 / 1 Oct 2026, 10:00 / 1 Nov 2026, 10:00 / 1 Dec 2026, 10:00 / 31 Dec 2033, 10:00 (CET)
+Description
+The purpose of the EuroHPC JU Benchmark Access calls is to support researchers and HPC application developers by giving them the opportunity to test or benchmark their applications on the upcoming/available EuroHPC Exascale, Pre-exascale and/or Petascale system prior to applying for an Extreme Scale and/or Regular Access.
+The EuroHPC Benchmark call is designed for code scalability tests or for test of AI applications and the outcome of which is to be included in the proposal in a future EuroHPC Extreme Scale and Regular Access call. Users receive a limited number of node hours; the maximum allocation period is three months.
+EuroHPC Systems
+The supercomputer systems and their operations provided for the Benchmark Access call by EuroHPC JU Hosting Entities are:
+(* The above EuroHPC systems are sorted in order to show the last available system that entered production. **The resources are displayed in node hours.
+Considering a large number of proposals submitted to the Development and Benchmark Access calls, a first-come-first-serve principle will be applied and proposals will be awarded according to the available monthly quota of resources. In case of submission of multiple proposals during the same cut-off, if all positively evaluated, priority will be given to the first submitted proposal following proposals submitted by other applicants. Additional proposals submitted by the same applicant may be awarded if there are available resources.
+For more technical details on our supercomputers, you can visit the documentation pages provided by Hosting Entities on the petascale systems Vega , Arrhenius , MeluXina , Discoverer , Deucalion , on the pre-exascale systems LUMI , Leonardo , MareNostrum 5 , and on the exascale system JUPITER available for this call.
+Call details
+Opening : The calls for proposals for EuroHPC JU Benchmark Access are continuously open, with pre-defined cut-off dates fixed every month that will trigger the evaluation of the proposals submitted up to this date.
+Start date : The maximum time-to-resources-access is up to 2-3 weeks after the date of submission.
+Resources available : Various systems will be available in each cut-off for the Benchmark Access mode. The exact amount of available node hours is subject to the EuroHPC systems participating in each call.
+More information on call details, eligibility, assessment criteria and obligations for applicants and for awarded projects for Benchmark Access can be found in the Documents section below.
+APPLY NOW
+Documents
+Benchmark Call - Information for Applicants and Awarded Projects
+2 July 2026
+English
+Download (490.15 KB - PDF)
+EuroHPC JU Access Policy
+English
+Download (544.95 KB - PDF)
+TEMPLATE | Benchmark Access - Final Report
+English
+Download (144.99 KB - DOCX)
