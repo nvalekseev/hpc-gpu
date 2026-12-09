@@ -314,11 +314,12 @@ sources:
 - Modify: `src/eugpu/__main__.py`
 - Modify: `.gitignore`
 
-- [ ] write tests for `build_calendar(routes_file)`: `VERSION`, `PRODID`, calendar name; one all-day event per cut-off with `DTSTART`/`DTEND` (date + 1), stable UID format, `DTSTAMP` present and equal to `last_reviewed` at 00:00 UTC, SUMMARY/DESCRIPTION/URL contents; routes without cut-offs produce no events
-- [ ] write test that the output parses back with `icalendar` and is byte-identical across two runs
-- [ ] implement `calendar.py` (all properties set explicitly, no auto-added timestamps); `python -m eugpu build` also writes `public/cutoffs.ics` with `write_bytes()`
-- [ ] add `public/` to `.gitignore` (built in CI, not committed)
-- [ ] run tests - must pass before task 6
+- [x] write tests for `build_calendar(routes_file)`: `VERSION`, `PRODID`, calendar name; one all-day event per cut-off with `DTSTART`/`DTEND` (date + 1), stable UID format, `DTSTAMP` present and equal to `last_reviewed` at 00:00 UTC, SUMMARY/DESCRIPTION/URL contents; routes without cut-offs produce no events
+- [x] write test that the output parses back with `icalendar` and is byte-identical across two runs
+- [x] implement `calendar.py` (all properties set explicitly, no auto-added timestamps); `python -m eugpu build` also writes `public/cutoffs.ics` with `write_bytes()`
+- [x] add `public/` to `.gitignore` (built in CI, not committed)
+- [x] ➕ `call_closes` also becomes an event (UID `<route-id>-closes-<YYYYMMDD>@hpc-gpu`) when it is not already a cut-off; calendar also sets `CALSCALE` and `X-PUBLISHED-TTL`
+- [x] run tests - must pass before task 6
 
 ### Task 6: Publish the feed on GitHub Pages
 

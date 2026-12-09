@@ -48,3 +48,17 @@ def test_build_reports_invalid_data(repo, capsys):
 def test_build_prints_warnings(repo, capsys):
     assert build(repo, today="2027-03-01") == 0  # rows verified 2026-12-01 are now stale
     assert "warning:" in capsys.readouterr().err
+
+
+def test_build_writes_calendar(repo):
+    assert build(repo) == 0
+    ics = (repo / "public" / "cutoffs.ics").read_bytes()
+    assert ics.startswith(b"BEGIN:VCALENDAR\r\n")
+    assert b"\r\r\n" not in ics
+
+
+def test_check_does_not_write_calendar(repo):
+    build(repo)
+    (repo / "public" / "cutoffs.ics").unlink()
+    assert build(repo, "--check") == 0
+    assert not (repo / "public" / "cutoffs.ics").exists()

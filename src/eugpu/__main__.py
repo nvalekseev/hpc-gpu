@@ -7,6 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from eugpu.calendar import build_calendar
 from eugpu.render import MarkerError, check_readme, update_readme
 from eugpu.routes import RoutesError, load_routes, route_warnings
 from eugpu.sources import SourcesError, load_sources
@@ -63,6 +64,11 @@ def cmd_build(root: Path, today: date, check: bool) -> int:
     if changed:
         write_text(readme_path, new_readme)
     print(f"README.md {'updated' if changed else 'unchanged'}")
+
+    public = root / "public"
+    public.mkdir(exist_ok=True)
+    (public / "cutoffs.ics").write_bytes(build_calendar(rf))
+    print("public/cutoffs.ics written")
     return 0
 
 
