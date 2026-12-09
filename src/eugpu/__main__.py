@@ -8,7 +8,8 @@ from datetime import date
 from pathlib import Path
 
 from eugpu.calendar import build_calendar
-from eugpu.render import MarkerError, check_readme, update_readme
+from eugpu.links import CAL_END, CAL_START, FEED_URL, calendar_block
+from eugpu.render import MarkerError, check_readme, current_block, replace_between_markers, update_readme
 from eugpu.routes import RoutesError, load_routes, route_warnings
 from eugpu.sources import SourcesError, load_sources
 
@@ -53,14 +54,19 @@ def cmd_build(root: Path, today: date, check: bool) -> int:
 
     readme_path = root / "README.md"
     readme = read_text(readme_path)
+    cal_block = calendar_block(FEED_URL)
     if check:
-        if not check_readme(readme, rf):
-            print("README.md table is out of date: run `python -m eugpu build`", file=sys.stderr)
+        cal_ok = current_block(readme, CAL_START, CAL_END) == cal_block
+        if not (check_readme(readme, rf) and cal_ok):
+            print("README.md is out of date: run `python -m eugpu build`", file=sys.stderr)
             return 1
         print("README.md is up to date")
         return 0
 
     new_readme, changed = update_readme(readme, rf, today)
+    if current_block(new_readme, CAL_START, CAL_END) != cal_block:
+        new_readme = replace_between_markers(new_readme, cal_block, CAL_START, CAL_END)
+        changed = True
     if changed:
         write_text(readme_path, new_readme)
     print(f"README.md {'updated' if changed else 'unchanged'}")

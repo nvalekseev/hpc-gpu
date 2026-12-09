@@ -39,6 +39,16 @@ checks the official pages for changes.
 Last reviewed: 2026-12-09. Always confirm on the official page before applying.
 <!-- routes:end -->
 
+## Add the cut-offs to your calendar
+
+<!-- calendar:start -->
+Every cut-off and closing date in the table, as a calendar that updates itself:
+
+- [Add to Google Calendar](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fnvalekseev.github.io%2Fhpc-gpu%2Fcutoffs.ics)
+- [Add to Apple Calendar or Outlook](webcal://nvalekseev.github.io/hpc-gpu/cutoffs.ics) (webcal link)
+- [Calendar file](https://nvalekseev.github.io/hpc-gpu/cutoffs.ics) for any other calendar app: subscribe by URL
+<!-- calendar:end -->
+
 ## Contributing a route or a correction
 
 1. Edit [`data/routes.yaml`](data/routes.yaml). Copy facts from the official page and set `verified` to

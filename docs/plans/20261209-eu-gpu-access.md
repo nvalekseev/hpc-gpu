@@ -329,11 +329,11 @@ sources:
 - Create: `tests/test_links.py`
 - Modify: `README.md`
 
-- [ ] confirm by hand which Google Calendar subscribe URL form opens the "add calendar" dialog (test with any public `.ics` URL), and record the result in this plan
-- [ ] write tests for `subscribe_links(feed_url)`: Google link in the confirmed form with the feed URL correctly url-encoded; `webcal://` link; raw https link
-- [ ] implement `links.py`; `build` renders an "Add the cut-offs to your calendar" README section between its own markers
-- [ ] create `pages.yml` as described in Technical Details (private-repo guard, Pages permissions, environment, configure/upload/deploy)
-- [ ] run tests - must pass before task 7
+- [ ] ⚠️ confirm by hand which Google Calendar subscribe URL form opens the "add calendar" dialog — needs a signed-in Google account and a live feed; deferred until the repo is public. Implemented with `r?cid=` + url-encoded `webcal://` link; change `links.py` and its test if the check fails
+- [x] write tests for `subscribe_links(feed_url)`: Google link in the confirmed form with the feed URL correctly url-encoded; `webcal://` link; raw https link
+- [x] implement `links.py`; `build` renders an "Add the cut-offs to your calendar" README section between its own markers
+- [x] create `pages.yml` as described in Technical Details (private-repo guard, Pages permissions, environment, configure/upload/deploy)
+- [x] run tests - must pass before task 7
 
 ### Task 7: Page checker core
 

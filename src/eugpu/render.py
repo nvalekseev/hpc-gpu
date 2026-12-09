@@ -88,22 +88,22 @@ def render_table(rf: RoutesFile, today: date) -> str:
     return "\n".join(lines)
 
 
-def _span(text: str) -> tuple[int, int]:
-    if text.count(START) != 1 or text.count(END) != 1:
-        raise MarkerError(f"README must contain exactly one {START} and one {END}")
-    a, b = text.index(START), text.index(END)
+def _span(text: str, start: str, end: str) -> tuple[int, int]:
+    if text.count(start) != 1 or text.count(end) != 1:
+        raise MarkerError(f"README must contain exactly one {start} and one {end}")
+    a, b = text.index(start), text.index(end)
     if b < a:
-        raise MarkerError(f"{END} comes before {START}")
-    return a + len(START), b
+        raise MarkerError(f"{end} comes before {start}")
+    return a + len(start), b
 
 
-def current_block(text: str) -> str:
-    a, b = _span(text)
+def current_block(text: str, start: str = START, end: str = END) -> str:
+    a, b = _span(text, start, end)
     return text[a:b].strip("\n")
 
 
-def replace_between_markers(text: str, block: str) -> str:
-    a, b = _span(text)
+def replace_between_markers(text: str, block: str, start: str = START, end: str = END) -> str:
+    a, b = _span(text, start, end)
     return text[:a] + "\n" + block + "\n" + text[b:]
 
 

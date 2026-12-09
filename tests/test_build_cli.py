@@ -3,6 +3,7 @@ import shutil
 import pytest
 
 from eugpu.__main__ import main
+from eugpu.links import CAL_END, CAL_START
 from eugpu.render import END, START
 
 
@@ -11,7 +12,9 @@ def repo(tmp_path, fixtures_dir):
     (tmp_path / "data").mkdir()
     shutil.copy(fixtures_dir / "routes_valid.yaml", tmp_path / "data" / "routes.yaml")
     shutil.copy(fixtures_dir / "sources_valid.yaml", tmp_path / "data" / "sources.yaml")
-    (tmp_path / "README.md").write_text(f"# T\n\n{START}\n{END}\n", encoding="utf-8", newline="\n")
+    (tmp_path / "README.md").write_text(
+        f"# T\n\n{START}\n{END}\n\n{CAL_START}\n{CAL_END}\n", encoding="utf-8", newline="\n"
+    )
     return tmp_path
 
 
@@ -62,3 +65,15 @@ def test_check_does_not_write_calendar(repo):
     (repo / "public" / "cutoffs.ics").unlink()
     assert build(repo, "--check") == 0
     assert not (repo / "public" / "cutoffs.ics").exists()
+
+
+def test_build_writes_calendar_links(repo):
+    build(repo)
+    assert "calendar.google.com" in (repo / "README.md").read_text(encoding="utf-8")
+
+
+def test_check_fails_when_calendar_links_edited(repo):
+    build(repo)
+    readme = repo / "README.md"
+    readme.write_text(readme.read_text(encoding="utf-8").replace("webcal://", "webcal://x"), encoding="utf-8")
+    assert build(repo, "--check") == 1
