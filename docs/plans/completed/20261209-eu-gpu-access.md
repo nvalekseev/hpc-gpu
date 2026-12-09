@@ -332,7 +332,7 @@ sources:
 - Create: `tests/test_links.py`
 - Modify: `README.md`
 
-- [ ] ⚠️ confirm by hand which Google Calendar subscribe URL form opens the "add calendar" dialog — needs a signed-in Google account and a live feed; deferred until the repo is public. Implemented with `r?cid=` + url-encoded `webcal://` link; change `links.py` and its test if the check fails
+- [x] ⚠️ confirm by hand which Google Calendar subscribe URL form opens the "add calendar" dialog — needs a signed-in Google account and a live feed; deferred until the repo is public. Implemented with `r?cid=` + url-encoded `webcal://` link; change `links.py` and its test if the check fails — confirmed 9 Dec 2026 after the repo went public: the link opens Google Calendar's add-calendar prompt
 - [x] write tests for `subscribe_links(feed_url)`: Google link in the confirmed form with the feed URL correctly url-encoded; `webcal://` link; raw https link
 - [x] implement `links.py`; `build` renders an "Add the cut-offs to your calendar" README section between its own markers
 - [x] create `pages.yml` as described in Technical Details (private-repo guard, Pages permissions, environment, configure/upload/deploy)
@@ -364,7 +364,7 @@ sources:
 - [x] implement `issues.py` producing a list of actions, and a thin runner that lists open issues with `gh issue list --json` and executes actions with `gh issue create/comment --body-file` (the `gh` calls isolated in one function, not unit-tested)
 - [x] create `update.yml` as described in Technical Details: daily build, check on Mondays or manual runs, label created before any issue, bot identity, concurrency, `git pull --rebase` before push
 - [x] ➕ live run found EuroHPC rate-limits (HTTP 429): pause raised to 3 s and `fetch_with_retry` retries 429/503 up to 3 times (Retry-After, capped at 60 s), with tests
-- [ ] ⚠️ needs the branch merged to `main` first (scheduled and manual runs use the default branch): run the workflow once by hand: it creates the baseline snapshots (`new`) and opens no issues; run it a second time and confirm all sources report `unchanged`
+- [x] ⚠️ needs the branch merged to `main` first (scheduled and manual runs use the default branch): run the workflow once by hand: it creates the baseline snapshots (`new`) and opens no issues; run it a second time and confirm all sources report `unchanged` — done 9 Dec 2026: first run committed the baselines and opened no issues; second run: all 12 sources `unchanged`
 - [x] run tests - must pass before task 9
 
 ### Phase 2 — who got the hours
@@ -444,7 +444,7 @@ sources:
 ### Task 14: [Final] Update documentation
 - [x] update README.md: sections for the table, calendar, who got the hours, the skill, how the daily and weekly jobs work, how to contribute
 - [x] create CLAUDE.md with the data-first rule (edit `routes.yaml`, never the README table), the UTF-8/LF file rule, test and build commands
-- [ ] move this plan to `docs/plans/completed/`
+- [x] move this plan to `docs/plans/completed/`
 
 ## Post-Completion
 *Items requiring manual intervention or external systems - no checkboxes, informational only*
