@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CUDA / build artifacts
+*.o
+*.so
+*.ptx
+*.cubin
+*.fatbin
+build/
