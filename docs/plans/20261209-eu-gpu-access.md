@@ -168,8 +168,11 @@ sources:
     routes: [eurohpc-aif-playground, eurohpc-aif-fast-lane, eurohpc-aif-large-scale]
     ignore: ["^Last updated"]       # optional regexes for lines to drop
 ```
-- Normalize: within the selected node, one line per block element (`p`, `li`, `h1`–`h6`, `tr`, `dt`,
-  `dd`), whitespace collapsed, empty lines and `ignore` matches dropped.
+- Normalize: walk the selected node; every block-level element (`div`, `p`, `li`, `h1`–`h6`, `tr`, `dt`,
+  `dd`, `section`, …) starts a new line, inline elements (`span`, `a`, `strong`, `td`) stay on the line,
+  `script`/`style` are skipped; whitespace collapsed, empty lines and `ignore` matches dropped. (➕ changed
+  in Task 7: the EuroHPC listing shows "Call status: Open" in `span` labels, which a `p`/`li`-only split
+  would have missed.) HTML is parsed from bytes so BeautifulSoup detects the page encoding.
 - Outcomes per source: `unchanged`, `changed` (diff), `new` (no snapshot yet → save, no issue),
   `selector-missing` (page layout changed), `fetch-failed` (HTTP error/timeout). The last two open an
   issue but never overwrite the snapshot.
@@ -342,13 +345,13 @@ sources:
 - Create: `tests/test_check.py`
 - Create: `tests/fixtures/pages/*.html`
 
-- [ ] save HTML fixtures: an original page, the same page with a status change, a cosmetic-only change (whitespace, ignored "last updated" line), and a page where the selector no longer matches
-- [ ] write tests for `normalize(html, selector, ignore)`: one line per block element, whitespace collapse, ignore patterns, `SelectorMissing` raised
-- [ ] write tests for `check_source(source, fetch, snapshot_dir)` for each outcome: `unchanged`, `changed` (with diff), `new`, `selector-missing`, `fetch-failed` (fetch raises) — snapshots written (UTF-8, LF) only for `changed` and `new`
-- [ ] write test for the JSON report shape (source id, url, outcome, affected routes, diff truncated to 50,000 characters)
-- [ ] implement `check.py`; `python -m eugpu check --report report.json` uses a `urllib.request` fetcher with 30 s timeout and generic User-Agent
-- [ ] create an empty `data/snapshots/.gitkeep` (baselines come from the first CI run in Task 8)
-- [ ] run tests - must pass before task 8
+- [x] save HTML fixtures: an original page, the same page with a status change, a cosmetic-only change (whitespace, ignored "last updated" line), and a page where the selector no longer matches
+- [x] write tests for `normalize(html, selector, ignore)`: one line per block element, whitespace collapse, ignore patterns, `SelectorMissing` raised
+- [x] write tests for `check_source(source, fetch, snapshot_dir)` for each outcome: `unchanged`, `changed` (with diff), `new`, `selector-missing`, `fetch-failed` (fetch raises) — snapshots written (UTF-8, LF) only for `changed` and `new`
+- [x] write test for the JSON report shape (source id, url, outcome, affected routes, diff truncated to 50,000 characters)
+- [x] implement `check.py`; `python -m eugpu check --report report.json` uses a `urllib.request` fetcher with 30 s timeout and generic User-Agent
+- [x] create an empty `data/snapshots/.gitkeep` (baselines come from the first CI run in Task 8)
+- [x] run tests - must pass before task 8
 
 ### Task 8: Daily update workflow with weekly page check
 

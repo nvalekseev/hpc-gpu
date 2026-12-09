@@ -77,3 +77,18 @@ def test_check_fails_when_calendar_links_edited(repo):
     readme = repo / "README.md"
     readme.write_text(readme.read_text(encoding="utf-8").replace("webcal://", "webcal://x"), encoding="utf-8")
     assert build(repo, "--check") == 1
+
+
+def test_check_command_writes_report_and_snapshots(repo, monkeypatch, fixtures_dir):
+    import json
+
+    from eugpu import check as checker
+
+    html = (fixtures_dir / "pages" / "original.html").read_bytes()
+    monkeypatch.setattr(checker, "fetch_url", lambda url: html)
+    report = repo / "report.json"
+    assert main(["check", "--root", str(repo), "--report", str(report), "--pause", "0"]) == 0
+    results = json.loads(report.read_text(encoding="utf-8"))["results"]
+    assert {r["source_id"] for r in results} == {"test-eu-page", "test-it-page"}
+    # fixture selectors ("main article", "#content") do not exist in the page
+    assert {r["outcome"] for r in results} == {"selector-missing"}

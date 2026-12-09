@@ -7,6 +7,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from eugpu import check as checker
 from eugpu.calendar import build_calendar
 from eugpu.links import CAL_END, CAL_START, FEED_URL, calendar_block
 from eugpu.render import MarkerError, check_readme, current_block, replace_between_markers, update_readme
@@ -30,7 +31,8 @@ def build_parser() -> argparse.ArgumentParser:
     common(build)
 
     check = sub.add_parser("check", help="compare watched pages with their saved snapshots")
-    check.add_argument("--report", help="write a JSON report to this path")
+    check.add_argument("--report", type=Path, help="write a JSON report to this path")
+    check.add_argument("--pause", type=float, default=1.0, help=argparse.SUPPRESS)
     common(check)
 
     return parser
@@ -78,6 +80,18 @@ def cmd_build(root: Path, today: date, check: bool) -> int:
     return 0
 
 
+def cmd_check(root: Path, report: Path | None, pause: float) -> int:
+    rf = load_routes(root / "data" / "routes.yaml")
+    sf = load_sources(root / "data" / "sources.yaml", rf.ids())
+    results = checker.run_checks(sf.sources, checker.fetch_url, root / "data" / "snapshots", pause=pause)
+    for r in results:
+        detail = f" ({r.error})" if r.error else ""
+        print(f"{r.outcome:17} {r.source_id}{detail}")
+    if report:
+        write_text(report, checker.report_json(results))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     today = args.today or date.today()
@@ -85,8 +99,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "build":
             return cmd_build(args.root, today, args.check)
         if args.command == "check":
-            print("check: not implemented yet", file=sys.stderr)
-            return 0
+            return cmd_check(args.root, args.report, args.pause)
     except (RoutesError, SourcesError, MarkerError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
