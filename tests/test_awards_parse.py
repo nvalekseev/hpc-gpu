@@ -143,3 +143,58 @@ def test_project_semicolon_separated_institutions():
     p = parse_project(html)
     assert (p.organisation, p.country) == ("National Research Council", "Italy")
     assert p.other_organisations == ["University of Calabria", "Gran Sasso Science Institute"]
+
+
+def _org_page(label, line):
+    return f"""<main><details class="ecl-accordion__item"><summary>{label}</summary>
+      <p>{line}</p></details></main>"""
+
+
+PI_LABEL = "Principal Investigator, Company and Country"
+
+
+@pytest.mark.parametrize(
+    "line, expected",
+    [
+        ("Prof Colin Raffel, Hugging Face", ("Prof Colin Raffel", "Hugging Face", None)),
+        ("Tinne Tuytelaars, KU Leuven Belgium", ("Tinne Tuytelaars", "KU Leuven", "Belgium")),
+        ("Finland", (None, None, "Finland")),
+        ("Lindholmen Science Park AB - Sweden", (None, "Lindholmen Science Park AB", "Sweden")),
+        ("Ana Silva, Universidade do Porto, Portugal", ("Ana Silva", "Universidade do Porto", "Portugal")),
+    ],
+)
+def test_project_org_line_shapes(line, expected):
+    p = parse_project(_org_page(PI_LABEL, line))
+    assert (p.pi, p.organisation, p.country) == expected
+
+
+def test_is_country():
+    from eugpu.awards.parse import is_country
+
+    assert is_country("Italy") and is_country("Türkiye") and is_country("Czechia")
+    assert not is_country("Hugging Face") and not is_country("")
+
+
+def test_country_inside_an_organisation_name_is_kept():
+    p = parse_project(_org_page(PI_LABEL, "Jane Roe, Technical University of Denmark"))
+    assert (p.pi, p.organisation, p.country) == ("Jane Roe", "Technical University of Denmark", None)
+    p = parse_project(_org_page("Country and Research Team Institutions", "University of Cyprus, Cyprus"))
+    assert (p.organisation, p.country) == ("University of Cyprus", "Cyprus")
+
+
+def test_institutions_in_a_table():
+    html = """<main><details class="ecl-accordion__item"><summary>Country and Research Team Institutions</summary>
+      <div><table><tbody><tr><td><a href="https://x">Thermo-Calc Software AB</a>, Sweden.</td></tr></tbody></table></div>
+      </details></main>"""
+    p = parse_project(html)
+    assert (p.organisation, p.country) == ("Thermo-Calc Software AB", "Sweden")
+
+
+def test_country_aliases():
+    html = """<main><details class="ecl-accordion__item"><summary>Country and Research Team Institutions</summary>
+      <p>Sandvik Coromant, UK;</p><p>Ruhr-Universität Bochum, Germany.</p></details></main>"""
+    p = parse_project(html)
+    assert (p.pi, p.organisation, p.country) == (None, "Sandvik Coromant", "United Kingdom")
+    assert p.other_organisations == ["Ruhr-Universität Bochum"]
+    assert normalize_country("USA") == "United States"
+    assert normalize_country("The Netherlands") == "Netherlands"

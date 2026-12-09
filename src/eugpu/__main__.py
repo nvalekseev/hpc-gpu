@@ -107,9 +107,13 @@ def cmd_check(root: Path, report: Path | None, pause: float) -> int:
 
 def cmd_analyse(root: Path, today: date) -> int:
     from eugpu.awards.analyse import write_analyses
-    from eugpu.awards.dataset import read_rows
+    from eugpu.awards.dataset import merge, read_rows, write_rows
+    from eugpu.awards.orgs import load_overrides
 
-    rows = read_rows(root / "data" / "awards.csv")
+    csv_path = root / "data" / "awards.csv"
+    # Offline: re-clean rows and re-apply data/org_types.csv, so hand classifications take effect.
+    rows = merge(read_rows(csv_path), [], {}, load_overrides(root / "data" / "org_types.csv"))
+    write_rows(csv_path, rows)
     for path in write_analyses(rows, root / "analyses", crawled_on=today):
         print(f"wrote {path.relative_to(root).as_posix()}")
     return 0
@@ -125,7 +129,12 @@ def cmd_awards(root: Path, pause: float, max_projects: int | None) -> int:
     csv_path = root / "data" / "awards.csv"
     overrides = load_overrides(root / "data" / "org_types.csv")
     existing = read_rows(csv_path)
-    new_rows = crawl(checker.fetch_url, {r["url"] for r in existing}, pause=pause, max_projects=max_projects)
+    def save(rows):  # progress survives a stop or a kill; the feed is merged at the end
+        write_rows(csv_path, merge(existing, rows, {}, overrides))
+
+    new_rows = crawl(
+        checker.fetch_url, {r["url"] for r in existing}, pause=pause, max_projects=max_projects, on_batch=save
+    )
     try:
         feed = parse_feed(checker.fetch_url(FEED_URL))
     except Exception as exc:  # noqa: BLE001 - the feed only enriches; the crawl still counts

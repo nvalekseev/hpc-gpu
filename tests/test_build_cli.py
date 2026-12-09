@@ -168,3 +168,19 @@ def test_awards_analyse_is_offline(tmp_path, monkeypatch):
     assert main(["awards", "--root", str(tmp_path), "--analyse", "--today", "2026-12-09"]) == 0
     italy = (tmp_path / "analyses" / "italy.md").read_text(encoding="utf-8")
     assert "crawled 2026-12-09" in italy and "Domyn S.p.A." in italy
+
+
+def test_awards_analyse_reapplies_org_types(tmp_path, monkeypatch):
+    from eugpu import check as checker
+    from eugpu.awards.dataset import COLUMNS, read_rows, write_rows
+
+    monkeypatch.setattr(checker, "fetch_url", lambda url: (_ for _ in ()).throw(AssertionError("no fetch")))
+    (tmp_path / "data").mkdir()
+    row = dict.fromkeys(COLUMNS, "")
+    row.update(url="https://x/1", title="T", country="Italy;", organisation="Domyn", org_type="unknown")
+    write_rows(tmp_path / "data" / "awards.csv", [row])
+    (tmp_path / "data" / "org_types.csv").write_text("organisation,org_type\nDomyn,company\n", encoding="utf-8")
+    assert main(["awards", "--root", str(tmp_path), "--analyse", "--today", "2026-12-09"]) == 0
+    [saved] = read_rows(tmp_path / "data" / "awards.csv")
+    assert (saved["org_type"], saved["country"]) == ("company", "Italy")
+    assert "| company | 1 |" in (tmp_path / "analyses" / "italy.md").read_text(encoding="utf-8")

@@ -13,7 +13,41 @@ LISTING_URL = BASE_URL + "/results/awarded-projects_en"
 FEED_URL = BASE_URL + "/node/350/rss_en"
 
 # Project pages and the feed spell some names differently; use the feed's spelling.
-COUNTRY_NAMES = {"Türkiye": "Turkey", "Czechia": "Czech Republic"}
+COUNTRY_NAMES = {
+    "Türkiye": "Turkey",
+    "Czechia": "Czech Republic",
+    "UK": "United Kingdom",
+    "U.K.": "United Kingdom",
+    "USA": "United States",
+    "United States of America": "United States",
+    "The Netherlands": "Netherlands",
+}
+
+# Countries that can appear as an applicant's country: EU, EuroHPC participating states and other European
+# states, plus the few non-European countries seen in the awards. Used to tell a country from an organisation.
+_COUNTRY_WORDS = """
+Albania Armenia Austria Belgium Bosnia-and-Herzegovina Bulgaria Croatia Cyprus Czech-Republic Denmark Estonia
+Faroe-Islands Finland France Georgia Germany Greece Hungary Iceland Ireland Israel Italy Kosovo Latvia
+Liechtenstein Lithuania Luxembourg Malta Moldova Montenegro Netherlands North-Macedonia Norway Poland Portugal
+Romania Serbia Slovakia Slovenia Spain Sweden Switzerland Turkey Ukraine United-Kingdom
+Australia Brazil Canada China India Japan Singapore South-Korea United-States
+"""
+COUNTRIES = frozenset(word.replace("-", " ") for word in _COUNTRY_WORDS.split())
+_LINK_WORDS = {"of", "di", "de", "del", "della", "do", "da", "du", "des", "für", "in", "the", "and", "&"}
+
+
+def is_country(name: str) -> bool:
+    return normalize_country(name) in COUNTRIES
+
+
+def split_trailing_country(text: str) -> tuple[str, str] | None:
+    """'KU Leuven Belgium' -> ('KU Leuven', 'Belgium'); None when text does not end with a country."""
+    words = text.split()
+    for n in (3, 2, 1):
+        # "Technical University of Denmark" is a name, not "Technical University of" + Denmark
+        if len(words) > n and words[-n - 1].lower() not in _LINK_WORDS and is_country(" ".join(words[-n:])):
+            return " ".join(words[:-n]), normalize_country(" ".join(words[-n:]))
+    return None
 
 
 @dataclass
@@ -102,12 +136,18 @@ def _split_org_line(line: str, has_pi: bool) -> tuple[str | None, str | None, st
     parts = [p for p in parts if p]
     if not parts:
         return None, None, None
-    if len(parts) == 1:
-        return None, parts[0], None
-    country = normalize_country(parts[-1])
-    if has_pi and len(parts) >= 3:
-        return parts[0], ", ".join(parts[1:-1]), country
-    return None, ", ".join(parts[:-1]), country
+
+    country = None
+    if is_country(parts[-1]):
+        country = normalize_country(parts.pop())
+    elif split := split_trailing_country(parts[-1]):
+        parts[-1], country = split
+
+    if not parts:
+        return None, None, country
+    if has_pi and len(parts) >= 2:
+        return parts[0], ", ".join(parts[1:]), country
+    return None, ", ".join(parts), country
 
 
 def parse_project(html: bytes | str) -> ProjectFacts:
@@ -135,7 +175,7 @@ def parse_project(html: bytes | str) -> ProjectFacts:
         label = _text(summary) if summary else ""
         if not any(k in label for k in ("Investigator", "Institution", "Country")):
             continue
-        lines = [_text(el) for el in item.find_all(["p", "li"]) if not el.find(["p", "li"])]
+        lines = [_text(el) for el in item.find_all(["p", "li", "td"]) if not el.find(["p", "li", "td"])]
         if not lines:
             if summary:
                 summary.extract()
@@ -143,10 +183,10 @@ def parse_project(html: bytes | str) -> ProjectFacts:
         has_pi = "Investigator" in label
         entries = [part for line in lines for part in line.split(";") if part.strip()]
         parsed = [_split_org_line(entry, has_pi and i == 0) for i, entry in enumerate(entries)]
-        parsed = [p for p in parsed if p[1]]
+        parsed = [p for p in parsed if p[1] or p[2]]
         if parsed:
             facts.pi, facts.organisation, facts.country = parsed[0]
-            facts.other_organisations = [org for _, org, _ in parsed[1:]]
+            facts.other_organisations = [org for _, org, _ in parsed[1:] if org]
         break
     return facts
 

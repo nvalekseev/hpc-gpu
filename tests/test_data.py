@@ -30,3 +30,18 @@ def test_no_placeholder_cutoff_years():
     # EuroHPC pages list 31 Dec 2033 as a formal call end; it must never be entered as a cut-off.
     rf = load_routes(DATA / "routes.yaml")
     assert all(c.year < 2030 for r in rf.routes for c in r.cutoffs)
+
+
+def test_awards_csv_countries_are_known():
+    from eugpu.awards.dataset import read_rows
+    from eugpu.awards.parse import is_country
+
+    rows = read_rows(DATA / "awards.csv")
+    bad = sorted({r["country"] for r in rows if r["country"] and not is_country(r["country"])})
+    assert bad == []
+
+
+def test_org_types_csv_loads():
+    from eugpu.awards.orgs import load_overrides
+
+    assert load_overrides(DATA / "org_types.csv")

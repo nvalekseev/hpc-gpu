@@ -1,3 +1,5 @@
+import pytest
+
 from pathlib import Path
 
 from eugpu.awards.dataset import COLUMNS, crawl, merge, read_rows, write_rows
@@ -63,7 +65,7 @@ def test_crawl_survives_a_failing_project_page(capsys):
             raise OSError("boom")
         return fetch(url)
 
-    rows = crawl(flaky, known_urls=set(), pause=0)
+    rows = crawl(flaky, known_urls=set(), pause=0, cooldown=0)
     assert [r["url"] for r in rows] == [DIVA, EVITUBLE]
     assert "boom" in capsys.readouterr().err
 
@@ -111,7 +113,23 @@ def test_feed_url_constant():
     assert FEED_URL == BASE_URL + "/node/350/rss_en"
 
 
-def test_crawl_keeps_items_when_a_listing_page_fails(capsys):
+def test_crawl_retries_a_page_once_after_a_cooldown(capsys):
+    fetch = fake_site()
+    failed = set()
+
+    def flaky(url):
+        if url == LISTING_URL + "?page=3" and url not in failed:
+            failed.add(url)
+            raise OSError("429 Too Many Requests")
+        return fetch(url)
+
+    rows = crawl(flaky, known_urls=set(), pause=0, cooldown=0)
+    assert [r["url"] for r in rows] == [DIVA, DOLOMITE, EVITUBLE]
+    assert fetch.fetched.count(LISTING_URL + "?page=3") == 1  # the retry succeeded
+    assert LISTING_URL + "?page=49" in fetch.fetched
+
+
+def test_crawl_skips_a_listing_page_that_keeps_failing(capsys):
     fetch = fake_site()
 
     def flaky(url):
@@ -119,10 +137,28 @@ def test_crawl_keeps_items_when_a_listing_page_fails(capsys):
             raise OSError("429 Too Many Requests")
         return fetch(url)
 
-    rows = crawl(flaky, known_urls=set(), pause=0)
+    rows = crawl(flaky, known_urls=set(), pause=0, cooldown=0)
     assert [r["url"] for r in rows] == [DIVA, DOLOMITE, EVITUBLE]
     assert "page=3" in capsys.readouterr().err
-    assert LISTING_URL + "?page=4" not in fetch.fetched  # stopped paginating
+    assert LISTING_URL + "?page=4" in fetch.fetched  # pagination went on
+
+
+def test_crawl_stops_listing_after_consecutive_failures(capsys):
+    fetch = fake_site()
+
+    attempts = []
+
+    def down(url):
+        attempts.append(url)
+        if url.startswith(LISTING_URL + "?page=") and int(url.rsplit("=", 1)[1]) >= 3:
+            raise OSError("429")
+        return fetch(url)
+
+    rows = crawl(down, known_urls=set(), pause=0, cooldown=0, max_failures=3)
+    assert [r["url"] for r in rows] == [DIVA, DOLOMITE, EVITUBLE]  # projects found so far are still fetched
+    assert attempts.count(LISTING_URL + "?page=5") == 2  # tried, cooled down, retried
+    assert LISTING_URL + "?page=6" not in attempts  # three failed pages in a row -> stop
+    assert "stopping" in capsys.readouterr().err
 
 
 def test_crawl_stops_after_consecutive_failures(capsys):
@@ -133,7 +169,7 @@ def test_crawl_stops_after_consecutive_failures(capsys):
             return fetch(url)
         raise OSError("429")
 
-    rows = crawl(down, known_urls=set(), pause=0, max_failures=2)
+    rows = crawl(down, known_urls=set(), pause=0, cooldown=0, max_failures=2)
     assert rows == []
     err = capsys.readouterr().err
     assert "stopping" in err
@@ -164,3 +200,30 @@ def test_clean_row_country_punctuation():
     r = {**dict.fromkeys(COLUMNS, ""), "organisation": "University of Genoa", "country": "Italy."}
     clean_row(r)
     assert r["country"] == "Italy" and r["pi"] == ""
+
+
+@pytest.mark.parametrize(
+    "fields, expected",
+    [
+        ({"organisation": "Prof Colin Raffel", "country": "Hugging Face"}, ("Prof Colin Raffel", "Hugging Face", "")),
+        ({"organisation": "Tinne Tuytelaars", "country": "KU Leuven Belgium"}, ("Tinne Tuytelaars", "KU Leuven", "Belgium")),
+        ({"organisation": "Finland", "country": ""}, ("", "", "Finland")),
+        ({"organisation": "Lindholmen Science Park AB - Sweden", "country": ""}, ("", "Lindholmen Science Park AB", "Sweden")),
+        ({"pi": "A B", "organisation": "University of Genoa", "country": "Italy"}, ("A B", "University of Genoa", "Italy")),
+    ],
+)
+def test_clean_row_country_aware(fields, expected):
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), **fields}
+    clean_row(r)
+    assert (r["pi"], r["organisation"], r["country"]) == expected
+    before = dict(r)
+    assert clean_row(r) == before
+
+
+def test_crawl_saves_in_batches():
+    saved = []
+    rows = crawl(fake_site(), known_urls=set(), pause=0, on_batch=lambda rs: saved.append(len(rs)), batch_size=2)
+    assert len(rows) == 3
+    assert saved == [2, 3]  # every 2 new rows, then once at the end

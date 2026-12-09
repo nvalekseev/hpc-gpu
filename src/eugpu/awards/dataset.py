@@ -12,11 +12,13 @@ from eugpu.awards.orgs import classify_org
 from eugpu.awards.parse import (
     LISTING_URL,
     FeedFacts,
+    is_country,
     normalize_country,
     normalize_unit,
     parse_listing,
     parse_project,
     slug,
+    split_trailing_country,
 )
 
 COLUMNS = [
@@ -72,30 +74,48 @@ def crawl(
     pause: float = 6.0,
     max_projects: int | None = None,
     max_failures: int = 3,
+    on_batch: Callable[[list[dict[str, str]]], None] | None = None,
+    batch_size: int = 25,
+    cooldown: float = 120.0,
 ) -> list[dict[str, str]]:
     """Visit the listing pages; fetch only project pages not already known.
 
-    Polite and resumable: a failed listing page ends pagination (items found so far are kept),
-    `max_failures` project failures in a row end the crawl, and `max_projects` caps one run.
-    Callers save what is returned, so the next run continues where this one stopped.
+    Polite and resumable: a page that fails is retried once after `cooldown` seconds, then skipped;
+    `max_failures` failed pages in a row end that phase (listing pages found so far are still used),
+    and `max_projects` caps one run. `on_batch(rows)` is called every `batch_size` new rows and at the
+    end, so callers can save progress; the next run continues where this one stopped.
     """
 
-    def wait() -> None:
-        if pause:
-            time.sleep(pause)
+    def wait(seconds: float) -> None:
+        if seconds:
+            time.sleep(seconds)
 
     def warn(message: str) -> None:
         print(f"warning: {message}", file=sys.stderr)
 
+    def get(url: str) -> bytes:
+        try:
+            return fetch(url)
+        except Exception as exc:  # noqa: BLE001 - usually HTTP 429 after fetch_with_retry gave up
+            warn(f"{url} failed ({exc}); retrying once in {cooldown:.0f} s")
+            wait(cooldown)
+            return fetch(url)
+
     items, last_page = parse_listing(fetch(f"{LISTING_URL}?page=0"))
+    failures = 0
     for number in range(1, (last_page or 0) + 1):
-        wait()
+        wait(pause)
         url = f"{LISTING_URL}?page={number}"
         try:
-            more, _ = parse_listing(fetch(url))
+            more, _ = parse_listing(get(url))
+            failures = 0
         except Exception as exc:  # noqa: BLE001
-            warn(f"listing {url} failed ({exc}); continuing with {len(items)} projects found so far")
-            break
+            warn(f"skipped listing {url}: {exc}")
+            failures += 1
+            if failures >= max_failures:
+                warn(f"{failures} listing pages failed in a row, stopping with {len(items)} projects found")
+                break
+            continue
         items += more
 
     rows: list[dict[str, str]] = []
@@ -105,9 +125,11 @@ def crawl(
             continue
         if max_projects is not None and len(rows) >= max_projects:
             break
-        wait()
+        wait(pause)
         try:
-            rows.append(_project_row(item.url, item.title, fetch(item.url)))
+            rows.append(_project_row(item.url, item.title, get(item.url)))
+            if on_batch and len(rows) % batch_size == 0:
+                on_batch(rows)
             failures = 0
         except Exception as exc:  # noqa: BLE001 - one bad page must not stop the crawl
             warn(f"skipped {item.url}: {exc}")
@@ -116,6 +138,8 @@ def crawl(
                 warn(f"{failures} failures in a row, stopping; run again later to continue")
                 break
         known_urls = known_urls | {item.url}
+    if on_batch and rows and len(rows) % batch_size:
+        on_batch(rows)
     return rows
 
 
@@ -128,6 +152,19 @@ def clean_row(row: dict[str, str]) -> dict[str, str]:
         row["organisation"], row["country"] = organisation.strip(), country
     row["country"] = normalize_country(row["country"])
     row["organisation"] = row["organisation"].strip(" ;")
+    if not row["country"] and " - " in row["organisation"]:
+        head, tail = row["organisation"].rsplit(" - ", 1)
+        if is_country(tail):
+            row["organisation"], row["country"] = head.strip(), normalize_country(tail)
+    if not row["country"] and is_country(row["organisation"]):
+        row["organisation"], row["country"] = "", normalize_country(row["organisation"])
+    if row["country"] and not is_country(row["country"]):
+        # an earlier parser read "PI, Organisation[ Country]" as "Organisation, Country"
+        split = split_trailing_country(row["country"])
+        organisation, country = split if split else (row["country"], "")
+        if not row["pi"]:
+            row["pi"] = row["organisation"]
+        row["organisation"], row["country"] = organisation, country
     if row["resource_unit"]:
         row["resource_unit"] = normalize_unit(row["resource_unit"])
     others = [o.strip() for o in row["other_organisations"].split(";")]

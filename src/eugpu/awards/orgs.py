@@ -10,22 +10,28 @@ ORG_TYPES = {"company", "startup", "sme", "university", "research-centre", "publ
 
 _COMPANY = re.compile(
     r"(?:^|[\s,])(?:s\.?r\.?l\.?|s\.?p\.?a\.?|gmbh|ag|sas|sasu|sarl|s\.a\.r\.l\.|s\.?a\.?|ltd\.?|limited|inc\.?"
-    r"|b\.?v\.?|n\.?v\.?|oy|oyj|ab|aps|a/s|s\.l\.|kft|d\.o\.o\.|plc|llc|se|sp\. z o\.o\.)$",
+    r"|b\.?v\.?|n\.?v\.?|oy|oyj|ab|aps|a/s|s\.?l\.?|kft\.?|lda\.?|corporation|corp\.?|d\.o\.o\.|s\.r\.o\.?|oü|plc|llc|se|sp\. z o\.o\.|a\.?ş\.?"
+    r"|anonim şirketi|società benefit)\)?$",
     re.IGNORECASE,
 )
 _UNIVERSITY = re.compile(
-    r"universit|politecnic|polytechn|hochschule|\bcollege\b|école normale|ecole normale|"
-    r"institute of technology|\beth\b|\bepfl\b|\bkth\b",
+    r"universit|universid|politecnic|polytechn|hochschule|\bcollege\b|école normale|ecole normale|"
+    r"scuola (?:normale|internazionale|superiore)|\buclouvain\b|[ée]cole centrale|institute of technology|\beth\b|\bepfl\b|\bkth\b",
     re.IGNORECASE,
 )
-_UNIVERSITY_ABBREV = re.compile(r"\b(?:TU|KU|INSA|UPC|UPM|KIT|DTU|NTNU|UCL)\b")
+_UNIVERSITY_ABBREV = re.compile(r"\b(?:TU|KU|LMU|INSA|UPC|UPM|KIT|DTU|NTNU|UCL)\b")
 _RESEARCH = re.compile(
     r"consiglio nazionale|\bcnr\b|\bcnrs\b|\binria\b|\bcea\b|max[ -]planck|fraunhofer|helmholtz|"
     r"forschungszentrum|\binfn\b|istituto|institut|institute|\bcent(?:re|er|ro|rum)\b|laborator|"
-    r"fondazione|foundation|supercomputing|\bcineca\b|\bembl\b|\bcern\b|\becmwf\b",
+    r"fondazione|foundation|supercomputing|academy of sciences|akademie|research council|"
+    r"\birccs\b|osservatorio|observatory|[ée]nergie atomique|\bcineca\b|\bembl\b|\bcern\b|\becmwf\b",
     re.IGNORECASE,
 )
-_PUBLIC = re.compile(r"ministry|ministero|ministère|agency|agenzia|municipal|comune di|government", re.IGNORECASE)
+_PUBLIC = re.compile(
+    r"european commission|directorate-general|national library|"
+    r"ministry|ministero|ministère|agency|agenzia|municipal|comune di|government",
+    re.IGNORECASE,
+)
 
 
 class OrgTypesError(ValueError):
