@@ -151,3 +151,20 @@ def test_awards_command_survives_feed_failure(tmp_path, monkeypatch, capsys):
     (tmp_path / "data").mkdir()
     assert main(["awards", "--root", str(tmp_path), "--pause", "0"]) == 0
     assert "feed down" in capsys.readouterr().err
+
+
+def test_awards_analyse_is_offline(tmp_path, monkeypatch):
+    from eugpu import check as checker
+    from eugpu.awards.dataset import COLUMNS, write_rows
+
+    def no_network(url):
+        raise AssertionError("analyse must not fetch")
+
+    monkeypatch.setattr(checker, "fetch_url", no_network)
+    (tmp_path / "data").mkdir()
+    row = dict.fromkeys(COLUMNS, "")
+    row.update(url="https://x/1", title="T", country="Italy", organisation="Domyn S.p.A.", org_type="company")
+    write_rows(tmp_path / "data" / "awards.csv", [row])
+    assert main(["awards", "--root", str(tmp_path), "--analyse", "--today", "2026-12-09"]) == 0
+    italy = (tmp_path / "analyses" / "italy.md").read_text(encoding="utf-8")
+    assert "crawled 2026-12-09" in italy and "Domyn S.p.A." in italy

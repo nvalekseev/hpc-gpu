@@ -40,7 +40,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     awards = sub.add_parser("awards", help="update data/awards.csv from the EuroHPC awarded projects")
     awards.add_argument("--root", type=Path, default=Path("."), help="repository root (default: .)")
-    awards.add_argument("--pause", type=float, default=3.0, help=argparse.SUPPRESS)
+    awards.add_argument("--pause", type=float, default=6.0, help="seconds between requests (default: 6)")
+    awards.add_argument("--max-projects", type=int, default=None, help="fetch at most this many new projects")
+    awards.add_argument("--analyse", action="store_true", help="only write analyses/*.md from data/awards.csv")
+    awards.add_argument("--today", type=date.fromisoformat, default=None, help=argparse.SUPPRESS)
 
     issues = sub.add_parser("issues", help="open or comment on GitHub issues from a check report")
     issues.add_argument("--report", type=Path, required=True, help="JSON report written by `check`")
@@ -102,7 +105,17 @@ def cmd_check(root: Path, report: Path | None, pause: float) -> int:
     return 0
 
 
-def cmd_awards(root: Path, pause: float) -> int:
+def cmd_analyse(root: Path, today: date) -> int:
+    from eugpu.awards.analyse import write_analyses
+    from eugpu.awards.dataset import read_rows
+
+    rows = read_rows(root / "data" / "awards.csv")
+    for path in write_analyses(rows, root / "analyses", crawled_on=today):
+        print(f"wrote {path.relative_to(root).as_posix()}")
+    return 0
+
+
+def cmd_awards(root: Path, pause: float, max_projects: int | None) -> int:
     from collections import Counter
 
     from eugpu.awards.dataset import crawl, merge, read_rows, write_rows
@@ -112,7 +125,7 @@ def cmd_awards(root: Path, pause: float) -> int:
     csv_path = root / "data" / "awards.csv"
     overrides = load_overrides(root / "data" / "org_types.csv")
     existing = read_rows(csv_path)
-    new_rows = crawl(checker.fetch_url, {r["url"] for r in existing}, pause=pause)
+    new_rows = crawl(checker.fetch_url, {r["url"] for r in existing}, pause=pause, max_projects=max_projects)
     try:
         feed = parse_feed(checker.fetch_url(FEED_URL))
     except Exception as exc:  # noqa: BLE001 - the feed only enriches; the crawl still counts
@@ -147,7 +160,9 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "check":
             return cmd_check(args.root, args.report, args.pause)
         if args.command == "awards":
-            return cmd_awards(args.root, args.pause)
+            if args.analyse:
+                return cmd_analyse(args.root, today)
+            return cmd_awards(args.root, args.pause, args.max_projects)
         if args.command == "issues":
             return cmd_issues(args.report)
     except (RoutesError, SourcesError, MarkerError, OrgTypesError) as exc:

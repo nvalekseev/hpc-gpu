@@ -58,28 +58,55 @@ def _project_row(url: str, title: str, html: bytes) -> dict[str, str]:
     return row
 
 
-def crawl(fetch: Fetch, known_urls: set[str], pause: float = 3.0) -> list[dict[str, str]]:
-    """Visit every listing page; fetch only project pages not already known."""
+def crawl(
+    fetch: Fetch,
+    known_urls: set[str],
+    pause: float = 6.0,
+    max_projects: int | None = None,
+    max_failures: int = 3,
+) -> list[dict[str, str]]:
+    """Visit the listing pages; fetch only project pages not already known.
+
+    Polite and resumable: a failed listing page ends pagination (items found so far are kept),
+    `max_failures` project failures in a row end the crawl, and `max_projects` caps one run.
+    Callers save what is returned, so the next run continues where this one stopped.
+    """
 
     def wait() -> None:
         if pause:
             time.sleep(pause)
 
+    def warn(message: str) -> None:
+        print(f"warning: {message}", file=sys.stderr)
+
     items, last_page = parse_listing(fetch(f"{LISTING_URL}?page=0"))
     for number in range(1, (last_page or 0) + 1):
         wait()
-        more, _ = parse_listing(fetch(f"{LISTING_URL}?page={number}"))
+        url = f"{LISTING_URL}?page={number}"
+        try:
+            more, _ = parse_listing(fetch(url))
+        except Exception as exc:  # noqa: BLE001
+            warn(f"listing {url} failed ({exc}); continuing with {len(items)} projects found so far")
+            break
         items += more
 
-    rows = []
+    rows: list[dict[str, str]] = []
+    failures = 0
     for item in items:
         if item.url in known_urls:
             continue
+        if max_projects is not None and len(rows) >= max_projects:
+            break
         wait()
         try:
             rows.append(_project_row(item.url, item.title, fetch(item.url)))
+            failures = 0
         except Exception as exc:  # noqa: BLE001 - one bad page must not stop the crawl
-            print(f"warning: skipped {item.url}: {exc}", file=sys.stderr)
+            warn(f"skipped {item.url}: {exc}")
+            failures += 1
+            if failures >= max_failures:
+                warn(f"{failures} failures in a row, stopping; run again later to continue")
+                break
         known_urls = known_urls | {item.url}
     return rows
 

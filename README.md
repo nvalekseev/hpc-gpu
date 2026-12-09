@@ -49,6 +49,25 @@ Every cut-off and closing date in the table, as a calendar that updates itself:
 - [Calendar file](https://nvalekseev.github.io/hpc-gpu/cutoffs.ics) for any other calendar app: subscribe by URL
 <!-- calendar:end -->
 
+## Who got the hours
+
+EuroHPC publishes the projects it awarded through its peer-reviewed calls. They are collected in
+[`data/awards.csv`](data/awards.csv) (one row per project: organisation, country, system, resources,
+access mode where known) and summarised in [`analyses/`](analyses/):
+
+- [By country](analyses/by-country.md)
+- [By system partition](analyses/by-partition.md)
+- [Organisations with the most awards](analyses/top-organisations.md)
+- [Italy in detail](analyses/italy.md)
+
+Playground, Fast Lane, Development and Benchmark awards are not published, so they are not included.
+How the data is collected: [`docs/awards-sources.md`](docs/awards-sources.md).
+
+```sh
+python -m eugpu awards            # fetch new awarded projects (polite: 6 s between requests)
+python -m eugpu awards --analyse  # rewrite analyses/ from data/awards.csv
+```
+
 ## Contributing a route or a correction
 
 1. Edit [`data/routes.yaml`](data/routes.yaml). Copy facts from the official page and set `verified` to

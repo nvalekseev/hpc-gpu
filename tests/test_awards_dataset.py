@@ -109,3 +109,36 @@ def test_read_rows_missing_file(tmp_path):
 
 def test_feed_url_constant():
     assert FEED_URL == BASE_URL + "/node/350/rss_en"
+
+
+def test_crawl_keeps_items_when_a_listing_page_fails(capsys):
+    fetch = fake_site()
+
+    def flaky(url):
+        if url == LISTING_URL + "?page=3":
+            raise OSError("429 Too Many Requests")
+        return fetch(url)
+
+    rows = crawl(flaky, known_urls=set(), pause=0)
+    assert [r["url"] for r in rows] == [DIVA, DOLOMITE, EVITUBLE]
+    assert "page=3" in capsys.readouterr().err
+    assert LISTING_URL + "?page=4" not in fetch.fetched  # stopped paginating
+
+
+def test_crawl_stops_after_consecutive_failures(capsys):
+    fetch = fake_site()
+
+    def down(url):
+        if url.startswith(LISTING_URL):
+            return fetch(url)
+        raise OSError("429")
+
+    rows = crawl(down, known_urls=set(), pause=0, max_failures=2)
+    assert rows == []
+    err = capsys.readouterr().err
+    assert "stopping" in err
+
+
+def test_crawl_max_projects():
+    rows = crawl(fake_site(), known_urls=set(), pause=0, max_projects=2)
+    assert [r["url"] for r in rows] == [DIVA, DOLOMITE]
