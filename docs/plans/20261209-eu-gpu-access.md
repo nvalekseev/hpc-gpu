@@ -360,10 +360,11 @@ sources:
 - Create: `tests/test_issues.py`
 - Create: `.github/workflows/update.yml`
 
-- [ ] write tests for `issue_actions(report, open_issues)`: new issue for a change; comment when an open issue has the exact same title; issues for `selector-missing`/`fetch-failed`; nothing for `unchanged`/`new`; body contains URL, routes and a diff block and stays under 65,536 characters
-- [ ] implement `issues.py` producing a list of actions, and a thin runner that lists open issues with `gh issue list --json` and executes actions with `gh issue create/comment --body-file` (the `gh` calls isolated in one function, not unit-tested)
-- [ ] create `update.yml` as described in Technical Details: daily build, check on Mondays or manual runs, label created before any issue, bot identity, concurrency, `git pull --rebase` before push
-- [ ] run the workflow once by hand: it creates the baseline snapshots (`new`) and opens no issues; run it a second time and confirm all sources report `unchanged`
+- [x] write tests for `issue_actions(report, open_issues)`: new issue for a change; comment when an open issue has the exact same title; issues for `selector-missing`/`fetch-failed`; nothing for `unchanged`/`new`; body contains URL, routes and a diff block and stays under 65,536 characters
+- [x] implement `issues.py` producing a list of actions, and a thin runner that lists open issues with `gh issue list --json` and executes actions with `gh issue create/comment --body-file` (the `gh` calls isolated in one function, not unit-tested)
+- [x] create `update.yml` as described in Technical Details: daily build, check on Mondays or manual runs, label created before any issue, bot identity, concurrency, `git pull --rebase` before push
+- [x] ➕ live run found EuroHPC rate-limits (HTTP 429): pause raised to 3 s and `fetch_with_retry` retries 429/503 up to 3 times (Retry-After, capped at 60 s), with tests
+- [ ] ⚠️ needs the branch merged to `main` first (scheduled and manual runs use the default branch): run the workflow once by hand: it creates the baseline snapshots (`new`) and opens no issues; run it a second time and confirm all sources report `unchanged`
 - [ ] run tests - must pass before task 9
 
 ### Phase 2 — who got the hours

@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from datetime import date
 from pathlib import Path
 
 from eugpu import check as checker
+from eugpu import issues as issuer
 from eugpu.calendar import build_calendar
 from eugpu.links import CAL_END, CAL_START, FEED_URL, calendar_block
 from eugpu.render import MarkerError, check_readme, current_block, replace_between_markers, update_readme
@@ -32,8 +34,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     check = sub.add_parser("check", help="compare watched pages with their saved snapshots")
     check.add_argument("--report", type=Path, help="write a JSON report to this path")
-    check.add_argument("--pause", type=float, default=1.0, help=argparse.SUPPRESS)
+    check.add_argument("--pause", type=float, default=3.0, help=argparse.SUPPRESS)
     common(check)
+
+    issues = sub.add_parser("issues", help="open or comment on GitHub issues from a check report")
+    issues.add_argument("--report", type=Path, required=True, help="JSON report written by `check`")
 
     return parser
 
@@ -92,14 +97,24 @@ def cmd_check(root: Path, report: Path | None, pause: float) -> int:
     return 0
 
 
+def cmd_issues(report: Path) -> int:
+    data = json.loads(read_text(report))
+    actions = issuer.issue_actions(data, issuer.open_source_issues())
+    issuer.run_actions(actions)
+    print(f"{len(actions)} issue action(s)")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
-    today = args.today or date.today()
+    today = getattr(args, "today", None) or date.today()
     try:
         if args.command == "build":
             return cmd_build(args.root, today, args.check)
         if args.command == "check":
             return cmd_check(args.root, args.report, args.pause)
+        if args.command == "issues":
+            return cmd_issues(args.report)
     except (RoutesError, SourcesError, MarkerError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1

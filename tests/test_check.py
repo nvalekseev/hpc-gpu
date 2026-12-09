@@ -159,3 +159,64 @@ def test_run_checks_and_report(tmp_path):
     }
     assert second["outcome"] == "fetch-failed"
     assert "timed out" in second["error"]
+
+
+# fetch_with_retry -----------------------------------------------------------------
+
+import urllib.error  # noqa: E402
+
+from eugpu.check import fetch_with_retry  # noqa: E402
+
+
+def http_error(code, retry_after=None):
+    headers = {"Retry-After": retry_after} if retry_after else {}
+    return urllib.error.HTTPError(URL, code, "err", headers, None)
+
+
+def scripted_opener(*steps):
+    calls = []
+
+    def opener(url):
+        calls.append(url)
+        step = steps[len(calls) - 1]
+        if isinstance(step, Exception):
+            raise step
+        return step
+
+    opener.calls = calls
+    return opener
+
+
+def test_retry_on_429_then_success():
+    slept = []
+    opener = scripted_opener(http_error(429, "7"), b"ok")
+    assert fetch_with_retry(URL, opener=opener, sleep=slept.append) == b"ok"
+    assert slept == [7.0]
+
+
+def test_retry_backoff_without_retry_after():
+    slept = []
+    opener = scripted_opener(http_error(503), http_error(429), b"ok")
+    assert fetch_with_retry(URL, opener=opener, sleep=slept.append) == b"ok"
+    assert slept == [10.0, 20.0]
+
+
+def test_retry_after_is_capped():
+    slept = []
+    opener = scripted_opener(http_error(429, "3600"), b"ok")
+    fetch_with_retry(URL, opener=opener, sleep=slept.append)
+    assert slept == [60.0]
+
+
+def test_gives_up_after_retries():
+    opener = scripted_opener(*[http_error(429)] * 4)
+    with pytest.raises(urllib.error.HTTPError):
+        fetch_with_retry(URL, opener=opener, sleep=lambda s: None)
+    assert len(opener.calls) == 4
+
+
+def test_no_retry_on_404():
+    opener = scripted_opener(http_error(404))
+    with pytest.raises(urllib.error.HTTPError):
+        fetch_with_retry(URL, opener=opener, sleep=lambda s: None)
+    assert len(opener.calls) == 1

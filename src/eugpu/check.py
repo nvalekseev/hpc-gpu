@@ -6,6 +6,7 @@ import difflib
 import json
 import re
 import time
+import urllib.error
 import urllib.request
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -89,10 +90,37 @@ def normalize(html: bytes | str, selector: str, ignore: Iterable[str]) -> str:
     return "".join(f"{line}\n" for line in kept)
 
 
-def fetch_url(url: str) -> bytes:  # pragma: no cover - network
+RETRY_STATUSES = {429, 503}
+RETRIES = 3
+BACKOFF_SECONDS = 10.0
+MAX_WAIT_SECONDS = 60.0
+
+
+def _open(url: str) -> bytes:  # pragma: no cover - network
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
         return response.read()
+
+
+def fetch_with_retry(url: str, opener: Fetch = _open, sleep: Callable[[float], None] = time.sleep) -> bytes:
+    """Fetch, retrying on 429/503 (rate limits) with Retry-After or exponential backoff."""
+    for attempt in range(RETRIES + 1):
+        try:
+            return opener(url)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in RETRY_STATUSES or attempt == RETRIES:
+                raise
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
+            try:
+                wait = float(retry_after) if retry_after else BACKOFF_SECONDS * 2**attempt
+            except ValueError:
+                wait = BACKOFF_SECONDS * 2**attempt
+            sleep(min(wait, MAX_WAIT_SECONDS))
+    raise AssertionError("unreachable")  # pragma: no cover
+
+
+def fetch_url(url: str) -> bytes:  # pragma: no cover - network
+    return fetch_with_retry(url)
 
 
 def _truncate(diff: str) -> str:

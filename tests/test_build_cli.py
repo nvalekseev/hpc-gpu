@@ -92,3 +92,22 @@ def test_check_command_writes_report_and_snapshots(repo, monkeypatch, fixtures_d
     assert {r["source_id"] for r in results} == {"test-eu-page", "test-it-page"}
     # fixture selectors ("main article", "#content") do not exist in the page
     assert {r["outcome"] for r in results} == {"selector-missing"}
+
+
+def test_issues_command_uses_report(tmp_path, monkeypatch):
+    import json
+
+    from eugpu import issues as issuer
+
+    report = tmp_path / "report.json"
+    report.write_text(json.dumps({"results": [
+        {"source_id": "a", "url": "https://example.org/a", "outcome": "changed",
+         "routes": ["r"], "diff": "-x\n+y", "error": None},
+        {"source_id": "b", "url": "https://example.org/b", "outcome": "unchanged",
+         "routes": ["r"], "diff": None, "error": None},
+    ]}), encoding="utf-8")
+    done = []
+    monkeypatch.setattr(issuer, "open_source_issues", lambda: [{"number": 3, "title": "Source changed: a"}])
+    monkeypatch.setattr(issuer, "run_actions", done.extend)
+    assert main(["issues", "--report", str(report)]) == 0
+    assert [(a.kind, a.number) for a in done] == [("comment", 3)]
