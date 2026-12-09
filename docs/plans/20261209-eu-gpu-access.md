@@ -402,10 +402,10 @@ sources:
 - [x] write tests for `classify_org(name, overrides)`: override wins, legal-form heuristics (S.r.l., S.p.A., GmbH, SAS, Ltd, B.V., …) → company, "Universit…" → university, research-centre words, unknown otherwise
 - [x] write tests for `merge(existing_rows, new_rows, feed)`: existing rows kept, new projects added, feed fills empty mode/cut-off/sectors without overwriting, output sorted by URL and deterministic
 - [x] implement the modules; `python -m eugpu awards` crawls listing pages, fetches only project pages not yet in `data/awards.csv` (polite: `fetch_with_retry`, 3 s pause), reads the feed, writes `data/awards.csv` (UTF-8, LF) and prints unclassified organisations
-- [ ] run the first full crawl and commit `data/awards.csv`; classify the most frequent unknown organisations by hand in `data/org_types.csv`
+- [x] run the first full crawl and commit `data/awards.csv`; classify the most frequent unknown organisations by hand in `data/org_types.csv`
 - [x] ➕ the first crawls hit HTTP 429 even at 8 s between requests: the crawler keeps what it found when a listing page fails, stops after 3 project failures in a row, takes `--pause` (default 6 s) and `--max-projects`, and resumes on the next run (only unknown URLs are fetched)
 - [x] ➕ data-quality fixes after the first 203 rows: "Name, Org - Country" lines, semicolon-separated institutions, `GPU-hours` → `GPU hours`, trailing `;`/`.` on countries, TU/KU/INSA abbreviations; `clean_row` repairs rows parsed by earlier versions
-- [ ] ⚠️ first full crawl in progress (15 s pace); then classify the most frequent unknown organisations
+- [x] ➕ full crawl done over five polite runs (497 projects); the crawler now retries a failed page once after a 120 s cooldown, skips it if it still fails, stops after 3 failures in a row and saves every 25 projects; 61 organisations classified by hand, 7 left `unknown` (no reliable source found); 3 project pages publish no organisation
 - [x] run tests - must pass before task 11
 
 ### Task 11: Awards analyses
@@ -416,7 +416,7 @@ sources:
 - Create: `analyses/*.md`
 
 - [x] write tests for the aggregations on a small fixture CSV: projects and resources by country (resources per unit, never summed across units), by org type within a country, by partition, top organisations; Italy detail table
-- [ ] implement `analyse.py`; `python -m eugpu awards --analyse` writes `analyses/by-country.md`, `analyses/by-partition.md`, `analyses/italy.md`, `analyses/top-organisations.md`, each stating sources, date of the crawl, and the coverage caveat (peer-reviewed modes only; access mode known only for awards seen in the feed)
+- [x] implement `analyse.py`; `python -m eugpu awards --analyse` writes `analyses/by-country.md`, `analyses/by-partition.md`, `analyses/italy.md`, `analyses/top-organisations.md`, each stating sources, date of the crawl, and the coverage caveat (peer-reviewed modes only; access mode known only for awards seen in the feed)
 - [x] add a "Who got the hours" section to the README linking the dataset and analyses
 - [x] run tests - must pass before task 12
 
@@ -436,7 +436,7 @@ sources:
 - [x] run tests - must pass before task 13
 
 ### Task 13: Verify acceptance criteria
-- [ ] verify all five parts from Overview are implemented
+- [x] verify all five parts from Overview are implemented
 - [x] verify edge cases: no future cut-offs, closed route with dates, `call_closes` passed, page unreachable, selector missing, duplicate issue avoided, `--check` stable on a later day
 - [x] run full test suite: `pytest --cov=eugpu` (≥80% lines; 98%, 190 tests)
 - [x] run `python -m eugpu build --check` and confirm the README is in sync
