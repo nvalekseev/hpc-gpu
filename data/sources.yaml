@@ -66,3 +66,95 @@ sources:
     selector: ".single-program__content"
     routes: [pt-inovia]
     ignore: ['^\[image: (Facebook|Twitter|LinkedIn|link) /wp-content/themes/']  # share buttons
+
+  # ---- AI Factories (one source per factory page; EuroHPC country pages for those not open yet) ----
+
+  - id: ai-at-access
+    url: https://ai-at.eu/en/services/exclusive-access-to-the-european-hpc-infrastructure/
+    selector: "main"
+    routes: [at-ai-at]
+
+  - id: eurohpc-aif-germany
+    url: https://eurohpc-ju.europa.eu/ai-factories/germany_en
+    selector: "main"
+    routes: [de-jaif, de-hammerhai]
+
+  - id: hammerhai-get-started
+    url: https://www.hammerhai.eu/get-started/
+    selector: ".wp-block-post-content"
+    routes: [de-hammerhai]
+
+  - id: bsc-ai-factory
+    url: https://www.bsc.es/ai-factory
+    selector: "div.page-body"
+    routes: [es-bsc-aif]
+
+  - id: lumi-aif-pricing
+    url: https://lumi-ai-factory.eu/pricing-and-eligibility/
+    selector: "main"
+    routes: [fi-lumi-aif]
+
+  - id: edari-home
+    url: https://www.edari.fr/
+    selector: "#page-content div.row:has(article.app-homepage-section)"
+    routes: [fr-genci-dynamic, fr-genci-regular]
+
+  - id: laif-meluxina-ai
+    url: https://aifactory.lu/about/meluxina-ai
+    selector: "main"
+    routes: [lu-laif]
+
+  - id: piast-ai-business
+    url: https://www.psnc.pl/piast-ai/business/
+    selector: ".et-l--post"
+    routes: [pl-piast]
+
+  - id: sweden-aif-access
+    url: https://swedenaifactory.se/all-services/access-to-compute-resources/
+    selector: "main"
+    routes: [se-sweden-aif]
+
+  - id: eurohpc-aif-bulgaria
+    url: https://eurohpc-ju.europa.eu/ai-factories/bulgaria_en
+    selector: "main"
+    routes: [bg-brain]
+
+  - id: eurohpc-aif-czechia
+    url: https://eurohpc-ju.europa.eu/czechia_en
+    selector: "main"
+    routes: [cz-czai]
+
+  - id: eurohpc-aif-1healthai
+    url: https://eurohpc-ju.europa.eu/spain-1health-ai_en
+    selector: "main"
+    routes: [es-1healthai]
+
+  - id: eurohpc-aif-greece
+    url: https://eurohpc-ju.europa.eu/ai-factories/greece_en
+    selector: "main"
+    routes: [gr-pharos]
+
+  - id: eurohpc-aif-lithuania
+    url: https://eurohpc-ju.europa.eu/lithuania_en
+    selector: "main"
+    routes: [lt-litai]
+
+  - id: eurohpc-aif-netherlands
+    url: https://eurohpc-ju.europa.eu/netherlands_en
+    selector: "main"
+    routes: [nl-nlaif]
+
+  - id: eurohpc-aif-gaia
+    url: https://eurohpc-ju.europa.eu/poland-gaia-ai-factory_en
+    selector: "main"
+    routes: [pl-gaia]
+
+  - id: eurohpc-aif-romania
+    url: https://eurohpc-ju.europa.eu/romania_en
+    selector: "main"
+    routes: [ro-roaif]
+
+  - id: eurohpc-aif-slovenia
+    url: https://eurohpc-ju.europa.eu/ai-factories/slovenia_en
+    selector: "main"
+    routes: [si-slaif]

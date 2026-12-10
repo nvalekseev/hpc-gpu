@@ -13,7 +13,7 @@ from eugpu._yaml import check_https, check_kebab, read_yaml
 
 Status = Literal["open", "closed", "continuous", "upcoming"]
 Audience = Literal["startup", "sme", "industry", "academia", "public"]
-Cost = Literal["free", "free-for-open-research", "paid"]
+Cost = Literal["free", "free-for-open-research", "paid", "not-stated"]
 
 STATUS_WORDS: dict[str, str] = {
     "open": "Open",
@@ -37,7 +37,7 @@ class Route(BaseModel):
     name: str
     provider: str
     scope: str
-    audience: list[Audience] = Field(min_length=1)
+    audience: list[Audience] = []
     eligibility: str | None = None
     gpu_hours: str
     duration: str
@@ -71,6 +71,13 @@ class Route(BaseModel):
         if twice:
             raise ValueError(f"cut-off {twice[0]} is listed twice (calendar UIDs must be unique)")
         return v
+
+    @model_validator(mode="after")
+    def _audience_stated(self) -> Route:
+        # only a route that is not open yet may leave it out: its page often does not say yet
+        if not self.audience and self.status != "upcoming":
+            raise ValueError("audience must list at least one group unless the route is upcoming")
+        return self
 
     @model_validator(mode="after")
     def _closes_after_cutoffs(self) -> Route:

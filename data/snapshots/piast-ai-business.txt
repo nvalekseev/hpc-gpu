@@ -1,0 +1,66 @@
+[image: PIAST-AI Logo /files/2026/09/PIAST-AI-EN_2_-512x145.png]
+[image: EU /files/2026/05/eu.jpg]
+Science
+Business
+Society
+News
+Partners
+Services
+Trainings
+Downloads
+Contact
+PL
+PIAST-AI FOR BUSINESS
+A complete AI technology pipeline:
+from concept to market success for your company
+Digital sovereignty and the democratization of AI: setting new rules of the game
+[image: /files/2026/09/piast-ai-biznes-01.png]
+In today’s global economy, artificial intelligence is no longer merely a novelty; it has become a key driver of competitive advantage. However, for many small and medium-sized enterprises (SMEs) and startups, the cost of building proprietary computing infrastructure and accessing advanced know-how presents an insurmountable barrier. The PIAST-AI Factory – located in Poznań, the historic heart of Polish entrepreneurship and grassroots enterprise, is changing the rules of the game, bringing the true democratization of technology to the business world.
+As one of two Polish AI Factories operating within the European EuroHPC Joint Undertaking network – with a budget of €100 million – PIAST-AI offers enterprises a secure, sovereign, and cost-effective alternative to foreign commercial cloud providers. We provide free or low-cost access to immense computing power, alongside funding from EU and state sources, drastically reducing investment risk. With us, driving innovation in your company becomes simple, predictable, and secure.
+End-to-end AI pipeline: support at every stage of the product lifecycle
+[image: /files/2026/09/piast-ai-biznes-02.png]
+Using PIAST-AI is like stepping onto a modern, fully integrated production line. We provide more than just “raw” computing power – we guide your business through the entire digital transformation journey, attending to every detail of the project from the initial concept to the final evaluation. Our support offering is based on six precise steps:
+Analysis and planning: We analyze business needs, assess feasibility, and design system’s architecture.
+Data Management: We help with secure data collection, cleaning, labeling, and preprocessing while maintaining the highest privacy standards.
+Model Engineering: We select the right algorithm, train it on our supercomputers, or adjust existing LLM models (fine-tuning).
+Verification and Integration: We perform validation and performance testing, and securely integrate AI with your enterprise systems.
+Operations and Automation: We deploy processing pipelines (e.g., Kubeflow, low-code/no-code tools) and monitor algorithm performance in real time.
+Business Evaluation: We measure actual performance and return on investment (ROI), and assist in further scaling the solution.
+Experts at your fingertips: Your dedicated R&D support
+[image: /files/2026/09/piast-ai-biznes-03.png]
+The greatest value of PIAST-AI lies in the people who build our ecosystem. Engineers from Poznańsie Centrum Superkomputerowo-Sieciowe (PCSS) and scientists from leading Polish universities form your external, dedicated research and development center. We offer access to top-tier specialists in cloud architecture, DevOps, ML, natural language processing (NLP), visualization, cybersecurity, and embedded systems.
+You don’t need to build a costly, full-scale in-house R&D team. Our experts work shoulder to shoulder with your tech team to help select the right models from the PIAST-AI repository (such as the Bielik, Llama, Qwen, or DeepSeek model families, or specialized OCR systems), optimize resource usage, reduce latency for real-time inference, and compress models to run efficiently on your target infrastructure.
+Specialized Industries: From Smart Factories to Digital Agriculture
+[image: /files/2026/09/piast-ai-biznes-04.png]
+The PIAST-AI ecosystem does not create abstract solutions – we deliver practical, scalable deployments tailored to the specific needs of key economic sectors.:
+Automotive & Industry 4.0: We have ready-made, proven implementations in predictive maintenance for production equipment (vibration and temperature analysis) and automated quality control on assembly lines using advanced computer vision (defect detection with 100% efficiency).
+MedTech & Healthcare: We support big data medical processing and real-time image analysis (e.g., endoscopic NBI/WL imaging).
+Robotics & Space Sector: We provide access to a unique research testing ground – an unmanned drone testing facility and the AerospaceLab space in Kąkolewo.
+Smart City, Logistics & Agriculture: We offer stream processing platforms powered by PL5G/6G networks, environmental analytics systems, and intelligent resource management tools.
+A Simple Path to Implementation: Join the Innovation Ecosystem
+[image: /files/2026/09/piast-ai-biznes-05.png]
+Working with PIAST-AI is free of bureaucratic hurdles. Whether you are a small startup with an idea for a new application or a mature SME looking to optimize manufacturing processes, we offer a flexible collaboration model. We start with a brief tech workshop for rapid Proof of Concept validation, followed by testing on our infrastructure – which currently features over 450 GPUs and is targeting 1,000+ GPUs. We also offer a broad suite of business and management training through the PIAST-AI Academy, solution certification, and support in securing follow-on funding for incubation and scaling.
+From a bold idea to a market edge: shorten your journey from concept to deployment and gain free access to supercomputers, pre-built models, and expert engineers who will turn technology into profit for your business!
+[image: /files/2026/09/pdf_blue.png]
+PIAST-AI FOR BUSINESS – Leaflet
+Partners of the PIAST-AI Factory
+[image: PCSS /files/2026/05/pcss-logo.png]
+[image: PUT /files/2026/05/pp-logo.png]
+[image: UAM /files/2026/05/uam-logo.png]
+[image: NCU /files/2026/05/ncu-logo.png]
+Follow us on:
+
+
+
+Privacy Policy
+GDPR Information Clause
+Digital Accessibility Declaration
+[image: EuroHPC /files/2026/05/eurohpc-logo.png]
+[image: Ministerstwo Cyfryzacji /files/2026/05/mda-logo.png]
+[image: Ministerstwo Nauki i Szkolnictwa Wyższego /files/2026/05/mshe-logo.png]
+[image: EU /files/2026/05/eu-logo.png]
+[image: AI Factories /files/2026/05/ai-factories-logo.png]
+The PIAST-AIF project and the acquisition and operation of the EuroHPC AI-optimised supercomputer is funded jointly by the EuroHPC Joint Undertaking, through the European Union's Digital Europe programme, as well as by the Participating State Poland.
+The views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or EuroHPC. Neither the European Union nor the granting authority can be held responsible for them.
+Copyright © 2026 PCSS, Poznańskie Centrum Superkomputerowo-Sieciowe
+affiliated with the Institute of Bioorganic Chemistry, Polish Academy of Sciences

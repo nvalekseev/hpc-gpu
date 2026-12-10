@@ -1,0 +1,33 @@
+Getting Started with HammerHAI
+If you are a company, startup, or researcher based in Germany, the AI factory HammerHAI invites you to take advantage of our infrastructure, tools, and services for artificial intelligence. Regardless of where in the AI life cycle your project is, we can help accelerate your development of AI capabilities. Our service portfolio of resources and solutions includes:
+[image: Icon of a computer chip. Representing hardware. /wp-content/uploads/2025/09/hardware_t.png]
+AI-Optimized Hardware
+[image: Icon of a notebook with two interlocked gears on the screen. Representing software and tools. /wp-content/uploads/2025/09/software_t.png]
+Software and Tools
+[image: Icon of a network of connected circles with human avatars inside. Representing skills and networking. /wp-content/uploads/2025/09/network_t.png]
+Skill development and networking opportunities
+[image: A hand reaching for an abastract visualization of a neural network and touching one of the nodes causing it to emit light. /wp-content/uploads/2025/09/concierge_hand-1024x512.jpeg]
+How to get started
+To begin the process of accessing HammerHAI resources, contact us:
+Get Started
+In your message, please include:
+Your full name, affiliation, and contact information
+A description of your project, including goals, duration, and computational requirements
+An explanation of your specific resource needs (for example, number of GPU or TPU hours, storage requirements, or software tool needs, if known)
+To ensure that your request is reviewed quickly, please be as thorough as possible.
+What’s next?
+Once we receive your message, the HammerHAI team will review it and contact you to schedule a one-to-one meeting with a staff member in our concierge service. This will ensure that we understand the project scope and can connect you with relevant HammerHAI resources and solutions. At that time we will also discuss usage requirements and any associated costs.
+Requests for access to HammerHAI computing resources can generally be facilitated quickly. Once you agree to the HammerHAI terms and conditions in writing, a HammerHAI team member will open your access to computing resources and provide onboarding support.
+Please note that as HammerHAI grows, the process for applying for access could change.
+Interested in learning more?
+We look forward to hearing from you.
+Get Started
+[image: Four people discussing something at a table in front of a windowpane. /wp-content/uploads/2025/10/1A6A6357_EDIT-1024x683.jpg]
+Stay informed
+HammerHAI is growing! Subscribe to our newsletter for periodic updates and be among the first to learn about our newest services, resources, and activities:
+Subscribe on LinkedIn
+You can also follow HammerHAI on LinkedIn, BlueSky and YouTube.
+LinkedIn
+Bluesky
+YouTube
+[image: Newsletter icon /wp-content/uploads/2025/09/newsletter.png]

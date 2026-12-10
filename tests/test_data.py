@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+from eugpu.render import SCOPE_NAMES
 from eugpu.routes import load_routes
 from eugpu.sources import load_sources
 
@@ -24,6 +25,12 @@ def test_every_route_is_watched():
     rf = load_routes(DATA / "routes.yaml")
     sf = load_sources(DATA / "sources.yaml", rf.ids())
     assert rf.ids() - sf.covered_route_ids() == set()
+
+
+def test_every_scope_has_a_heading_name():
+    # the README groups routes by country; a code without a name would show as a bare "LT"
+    rf = load_routes(DATA / "routes.yaml")
+    assert {r.scope for r in rf.routes} - SCOPE_NAMES.keys() == set()
 
 
 def test_no_placeholder_cutoff_years():

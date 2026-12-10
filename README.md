@@ -7,6 +7,11 @@ checks the official pages for changes.
 
 ## Routes
 
+EU-wide calls come first, then one section per country with its national AI Factory and national
+schemes. Many AI Factories take requests through a contact form rather than a dated call, and some
+publish no hours or prices; "Upcoming" rows are AI Factories you cannot apply to yet. Until then, use the
+EU-wide AI Factories calls.
+
 <!-- routes:start -->
 <!-- built: 2026-12-10 -->
 
@@ -23,6 +28,50 @@ checks the official pages for changes.
 | [EuroHPC Regular Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en) | All fields of science, industry and public sector; separate scientific, industry and public administration tracks | large allocations in node hours | 1 year | about 4 months after the cut-off | Open (continuously open; cut-offs announced on the call page) | Not yet published |
 | [EuroHPC Extreme Scale Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-extreme-scale-access-mode_en) | High-impact research needing extremely large allocations; scientific, industry and public administration tracks | extremely large allocations in node hours | 1 year | up to 6 months after the cut-off | Open (continuously open; cut-offs announced on the call page) | Not yet published |
 
+### Austria
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [AI:AT access to EuroHPC](https://ai-at.eu/en/services/exclusive-access-to-the-european-hpc-infrastructure/) | Companies (startup to corporate), public administration, academia and research institutions; companies need a valid VAT number; inference for tests only, no production hosting | per EuroHPC track: Playground 5,000; Fast Lane 10,000-50,000; AI for Science 20,000-90,000; Large Scale case by case | 3 to 12 months by track | from days (Playground) to about 4 weeks (AI for Science) | Open (online form, then onboarding; AI:AT follows up after two weeks) | Any time |
+
+### Bulgaria
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [BRAIN++ AI Factory](https://eurohpc-ju.europa.eu/ai-factories/bulgaria_en) | Not stated yet | not published yet | not published yet | — | Upcoming (EuroHPC lists the service start as 'NA'; access to Discoverer++ once fully operational) | — |
+
+### Czechia
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [Czech AI Factory (CZAI)](https://eurohpc-ju.europa.eu/czechia_en) | 'designed to serve all Czech and European AI industrial, academic, and public institutions' | not published yet | not published yet | — | Upcoming (no way to apply yet; will be linked to the new KarolAIna supercomputer) | — |
+
+### Finland
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [LUMI AI Factory national access](https://lumi-ai-factory.eu/pricing-and-eligibility/) | Startups, SMEs, large companies, public bodies and research organisations, mainly from Czechia, Denmark, Estonia, Finland, Norway and Poland; free for startups and SMEs for R&D, large companies pay | not stated; usually starts with a small pilot, then sized with the team | not stated | — | Open (contact form; customers from other countries are sent to the EuroHPC calls) | Any time |
+
+### France
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [GENCI Dynamic Access (eDARI)](https://www.edari.fr/) | Academic or industrial research by teams in or associated with a French research organisation; results must be published | up to 50,000 V100-equivalent GPU hours (1 H100 = 4 V100) | 1 year | a few days to a few weeks | Open (open all year) | Any time |
+| [GENCI Regular Access (eDARI)](https://www.edari.fr/) | Academic or industrial research by teams in or associated with a French research organisation; results must be published | above 50,000 V100-equivalent GPU hours; projects average 250,000 normalised GPU hours | 1 year | even-numbered allocations start in May, odd-numbered in November | Open (applications all year, evaluated twice a year; this round is allocation A22) | 2027-02-08 09:00 (time zone not stated) |
+
+### Germany
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [JUPITER AI Factory (JAIF) one-stop shop](https://jaif.ai/) | Startups, SMEs, industrial partners, researchers and public institutions; JAIF assesses the needs and finds the right infrastructure | not stated | not stated | — | Open (request through the contact form; no call dates) | Any time |
+| [HammerHAI access](https://www.hammerhai.eu/get-started/) | Companies, startups and researchers based in Germany; access after a concierge meeting and written agreement to the terms | agreed case by case (the request states the GPU or TPU hours needed) | not stated | requests 'can generally be facilitated quickly' | Open (request by email; the site says the process may change) | Any time |
+
+### Greece
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [Pharos AI Factory](https://pharos-aifactory.eu/) | Not stated yet | not published yet | not published yet | — | Upcoming (EuroHPC lists the service start as 'NA'; no compute call on the factory's home page) | — |
+
 ### Italy
 
 | Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
@@ -31,11 +80,61 @@ checks the official pages for changes.
 | [ISCRA Class B and D calls](https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/) | Researchers affiliated to an Italian research organisation; PI at an Italian institution | depends on project class (sizes on the Cineca ISCRA pages) | depends on project class | accounts six months after the call deadline | Open (call open 7 Dec 2026 to 21 Jan 2027; next call 24 May to 18 Jun 2027) | 2027-01-21 23:59 (time zone not stated) |
 | [ISCRA Class C (monthly)](https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/) | Researchers affiliated to an Italian research organisation; PI at an Italian institution | Class C size (on the Cineca ISCRA pages) | depends on project class | within 45 days of the cut-off | Open (continuous submission; cut-off on the 15th of each month except August and December) | 2027-01-15 |
 
+### Lithuania
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [LitAI Factory](https://eurohpc-ju.europa.eu/lithuania_en) | Not stated yet | not published yet | not published yet | — | Upcoming (no way to apply yet; to be hosted at the LRTC VDC3 data centre in Vilnius) | — |
+
+### Luxembourg
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [Luxembourg AI Factory](https://aifactory.lu/about/meluxina-ai) | Businesses of all sizes, with dedicated pathways for SMEs and startups | not stated | not stated | — | Open (contact form; businesses can use the existing MeluXina now, MeluXina-AI is 'scheduled to go live in 2026') | Any time |
+
+### Netherlands
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [Dutch AI Factory (NLAIF)](https://eurohpc-ju.europa.eu/netherlands_en) | Not stated yet | not published yet | not published yet | — | Upcoming (no way to apply yet; the consortium 'would host' a new AI-optimised supercomputer) | — |
+
+### Poland
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [PIAST-AI Factory](https://www.psnc.pl/piast-ai/business/) | SMEs and startups (business offer) and researchers (science offer); 'free or low-cost access' | not stated | not stated | — | Open (contact PCSS; starts with a workshop and a proof of concept) | Any time |
+| [Gaia AI Factory](https://gaia.plgrid.pl/en) | aims to give 'startups, researchers, and institutions' access to computing | not published yet | not published yet | — | Upcoming (EuroHPC lists the service start as 'To be confirmed soon') | — |
+
 ### Portugal
 
 | Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
 |---|---|---|---|---|---|---|
 | [InovIA vouchers](https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/) | Startups, SMEs and public or private entities in Portugal; pre-commercial innovation projects, non-profit purposes only; at least 50% of vouchers for startups and SMEs | 1,000 (plus 50,000 CPU core hours and 1 TB storage) | 6 months, can be extended after evaluation | validation within 5 business days; start within 3 months of approval | Open (first come, first served) | 2026-12-31 (call closes) |
+
+### Romania
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [RO AI Factory](https://eurohpc-ju.europa.eu/romania_en) | Not stated yet | not published yet | not published yet | — | Upcoming (no way to apply yet; plans to acquire an AI-optimised supercomputer) | — |
+
+### Slovenia
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [Slovenian AI Factory (SLAIF)](https://eurohpc-ju.europa.eu/ai-factories/slovenia_en) | Not stated yet | not published yet | not published yet | — | Upcoming (EuroHPC lists the service start as 'NA'; new supercomputer near Maribor) | — |
+
+### Spain
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [BSC AI Factory One-Stop Shop](https://bsc-aifactory.eu/) | Startups, SMEs, public bodies and researchers; main focus on companies in Spain, Portugal, Türkiye and Romania; fully funded | not stated | not stated | — | Open (pilot requests through the contact form) | Any time |
+| [1HealthAI Factory](https://eurohpc-ju.europa.eu/spain-1health-ai_en) | Not stated yet | not published yet | not published yet | — | Upcoming (no way to apply yet; focus on human, animal and environmental health) | — |
+
+### Sweden
+
+| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
+|---|---|---|---|---|---|---|
+| [Sweden AI Factory application support](https://swedenaifactory.se/all-services/access-to-compute-resources/) | Organisations that need national or European compute; the factory helps choose the call and prepare the application | through the EuroHPC AI Factories calls (Playground to Large Scale) or national calls | depends on the call | depends on the call | Open (advice and onboarding through the contact form; no own allocation) | Any time |
 
 Last reviewed: 2026-12-09. Always confirm on the official page before applying.
 <!-- routes:end -->

@@ -1,0 +1,252 @@
+Stand-alone services / AI infrastructure & platform access
+Exclusive access to the European HPC infrastructure
+AI Factory Austria AI:AT offers free access to the European high-performance computing infrastructure (EuroHPC) and supports the development of initial AI use cases with practical assistance – fast, uncomplicated and with comprehensive support.
+Our goal is to enable companies to implement AI projects efficiently, structurally, and with maximum impact using European compute infrastructure.
+What this means for your company
+Free access to high-performance computers
+Immediately available for training and fine-tuning your AI models.
+Up to 12 months of access to computing resources
+Structured access within a clearly defined pilot period.
+Fast onboarding & technical support
+Initial consultations, technical coordination and individual follow-up discussions.
+Concrete results in a short time
+Targeted support to efficiently turn AI use cases into tangible results.
+Visibility & communication support
+Opportunity to present and communicate successful pilot projects.
+Priority access to limited pilot places
+The number of places available is limited.
+Scope & conditions
+The use of the European high-performance computing infrastructure is linked to certain framework conditions:
+Computing resources can be used for model training and fine-tuning.
+Inference is only possible for test purposes.
+The hosting of production applications is currently not supported.
+Participating companies must have a valid VAT identification number.
+In order to meet different user needs and levels of experience, the EuroHPC JU offers several access tracks:
+AI for
+Science
+20,000-90,000 GPU hours
+6 months valid
+approx. 4 weeks APPROVAL
+Intended for scientific research projects based on AI models, with a focus on ethical AI, machine learning, modern foundation models and generative AI.
+Development access
+Small node hour allocation
+12 months valid
+approx. 3 weeks APPROVAL
+For researchers and HPC developers preparing applications for regular or extreme scale access.
+Focus on the development, testing and optimization of code, algorithms and AI methods on exascale, pre-exascale and petascale systems.
+Playground access
+5,000 GPU hours
+3 months valid
+approval within Days
+Quick access for SMEs and start-ups.
+Ideal for initial tests, validating workflows and testing the environment.
+Fast Lane access
+10,000-50,000 GPU hours
+3 months valid
+approx. 1 week APPROVAL
+For users with previous EuroHPC experience.
+Suitable for scaling prototypes, fine-tuning AI models or smaller production runs.
+Large Scale Access
+GPU allocation
+case-by-case
+Duration up to 12 months
+Detailed review process
+Designed for resource-intensive or long-term R&D projects.
+Particularly suitable for industrial training, cooperation with several partners or scientific breakthroughs.
+Thematic calls and calls for consortia are regularly published on the EuroHPC JU website. Projects must clearly state their objectives, computing resource requirements, ethical aspects and expected impact. A report is required at the end of the project.
+Procedure
+Fill out the application form
+Interested companies can register using our online form .
+Receive onboarding materials
+After checking your request, we will provide you with the relevant onboarding documents.
+Optional service booking
+Additional services can be booked individually if required:
+Technical support
+Business support
+Legal support
+Follow-up discussion
+Two weeks after receiving the onboarding documents, we will contact you to check if you have any updates or questions.
+Contact
+General inquiries
+For general questions about the AI Factory Austria AI:AT or if you are interested in our offers, please click here
+First name
+Surname
+email
+Telephone
+Website
+Company name
+We are a
+please choose *
+StartUp
+SME
+Corporate
+Public Administration
+Academia & Research Institution
+A valid VAT number is required to use AI:AT AI-Factory services
+Industry/sector
+Agriculture & Food Systems
+Construction, Real Estate & Infrastructure
+Digital Media
+Energy & Environment
+Finance, Insurance & Investment
+Hardware, IoT & Robotics
+Healthcare & Life Sciences
+Hospitality, Travel, Leisure
+Finance, Insurance & Investment
+Legal
+Manufacturing & Industrial
+Public Sector
+Retail, Consumer & E-Commerce
+Research
+IT & Software
+Telecommunication
+Transportation, Automotive & Aerospace
+Other
+I am interested in the following services
+Access to Compute (HPC)
+AI & Business Growth
+AI & Data Implementation
+Collaboration
+Co-Working Space
+Legal, Regulatory, and Ethics
+Introductory Meeting
+PoC/MVP
+Research Services
+Technical Advisory
+Training
+Message
+Data protection
+I understand that the data and information I have provided will be processed based on the legitimate interest in responding to my inquiry as quickly and effectively as possible.
+For more information about your rights—in particular your right to object—and the contact details for AI Factory Austria AI:AT and the organizations behind this project that are jointly responsible for this processing, please visit: ai-at.eu/datenschutz
+Send
+Customer support
+If you use AI:AT Services and need support, you can reach our support team via this form
+First name
+Surname
+email
+Telephone
+Website
+Company name
+We are a
+please choose *
+StartUp
+SME
+Corporate
+Public Administration
+Academia & Research Institution
+A valid VAT number is required to use AI:AT AI-Factory services
+Industry/sector
+Agriculture & Food Systems
+Construction, Real Estate & Infrastructure
+Digital Media
+Energy & Environment
+Finance, Insurance & Investment
+Hardware, IoT & Robotics
+Healthcare & Life Sciences
+Hospitality, Travel, Leisure
+Finance, Insurance & Investment
+Legal
+Manufacturing & Industrial
+Public Sector
+Retail, Consumer & E-Commerce
+Research
+IT & Software
+Telecommunication
+Transportation, Automotive & Aerospace
+Other
+I am interested in the following services
+Access to Compute (HPC)
+AI & Business Growth
+AI & Data Implementation
+Collaboration
+Co-Working Space
+Legal, Regulatory, and Ethics
+Introductory Meeting
+PoC/MVP
+Research Services
+Technical Advisory
+Training
+Message
+Data protection
+I understand that the data and information I have provided will be processed based on the legitimate interest in responding to my inquiry as quickly and effectively as possible.
+For more information about your rights—in particular your right to object—and the contact details for AI Factory Austria AI:AT and the organizations behind this project that are jointly responsible for this processing, please visit: ai-at.eu/datenschutz
+Send
+Technical support (VSC-5 & MUSICA)
+For technical questions or problems regarding VSC-5 or MUSICA please use the following form
+First name
+Surname
+email
+Telephone
+Website
+Company name
+Message
+Data protection
+I understand that the data and information I have provided will be processed based on the legitimate interest in responding to my inquiry as quickly and effectively as possible.
+For more information about your rights—in particular your right to object—and the contact details for AI Factory Austria AI:AT and the organizations behind this project that are jointly responsible for this processing, please visit: ai-at.eu/datenschutz
+Send
+Inquiries about training, courses & webinars
+If you are interested in trainings, workshops, courses or webinars, please use the following form
+First name
+Surname
+email
+Telephone
+Website
+Company name
+We are a
+please choose *
+StartUp
+SME
+Corporate
+Public Administration
+Academia & Research Institution
+A valid VAT number is required to use AI:AT AI-Factory services
+Industry/sector
+Agriculture & Food Systems
+Construction, Real Estate & Infrastructure
+Digital Media
+Energy & Environment
+Finance, Insurance & Investment
+Hardware, IoT & Robotics
+Healthcare & Life Sciences
+Hospitality, Travel, Leisure
+Finance, Insurance & Investment
+Legal
+Manufacturing & Industrial
+Public Sector
+Retail, Consumer & E-Commerce
+Research
+IT & Software
+Telecommunication
+Transportation, Automotive & Aerospace
+Other
+I am interested in the following services
+Access to Compute (HPC)
+AI & Business Growth
+AI & Data Implementation
+Collaboration
+Co-Working Space
+Legal, Regulatory, and Ethics
+Introductory Meeting
+PoC/MVP
+Research Services
+Technical Advisory
+Training
+Message
+Data protection
+I understand that the data and information I have provided will be processed based on the legitimate interest in responding to my inquiry as quickly and effectively as possible.
+For more information about your rights—in particular your right to object—and the contact details for AI Factory Austria AI:AT and the organizations behind this project that are jointly responsible for this processing, please visit: ai-at.eu/datenschutz
+Send
+Media inquiries & cooperations
+For press inquiries, media inquiries or cooperation requests, please use the following form
+First name
+Surname
+email
+Telephone
+Website
+Company name
+Message
+Data protection
+I understand that the data and information I have provided will be processed based on the legitimate interest in responding to my inquiry as quickly and effectively as possible.
+For more information about your rights—in particular your right to object—and the contact details for AI Factory Austria AI:AT and the organizations behind this project that are jointly responsible for this processing, please visit: ai-at.eu/datenschutz
+Send
+Newsletter

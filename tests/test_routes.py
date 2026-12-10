@@ -52,6 +52,7 @@ def test_missing_file_raises(tmp_path):
         (lambda d: d["routes"][0].update(status="maybe"), "status"),
         (lambda d: d["routes"][0].update(audience=["aliens"]), "audience"),
         (lambda d: d["routes"][0].update(audience=[]), "audience"),
+        (lambda d: d["routes"][1].update(audience=[], status="open"), "audience"),
         (lambda d: d["routes"][1].update(id="test-eu-open"), "duplicate route id"),
         (lambda d: d["routes"][0].update(id="Test_EU"), "kebab-case"),
         (lambda d: d["routes"][0].update(cutoffs=["2027-01-04", "2026-12-15"]), "sorted"),
@@ -68,6 +69,19 @@ def test_invalid_routes(valid_routes_data, write_yaml, mutate, message):
     path = write_yaml(valid_routes_data)
     with pytest.raises(RoutesError, match=message):
         load_routes(path)
+
+
+def test_cost_may_be_not_stated(valid_routes_data, write_yaml):
+    # several AI Factories agree costs in a meeting and publish none
+    valid_routes_data["routes"][0]["cost"] = "not-stated"
+    assert load_routes(write_yaml(valid_routes_data)).routes[0].cost == "not-stated"
+
+
+def test_upcoming_route_may_leave_audience_empty(valid_routes_data, write_yaml):
+    # a factory that is still being built often does not say yet whom it will serve
+    valid_routes_data["routes"][1].update(audience=[], status="upcoming")
+    rf = load_routes(write_yaml(valid_routes_data))
+    assert rf.routes[1].audience == []
 
 
 def test_warning_closed_route_with_future_cutoffs(valid_routes_data, write_yaml):

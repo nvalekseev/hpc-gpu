@@ -1,0 +1,32 @@
+>
+[image: /production/sharedmedia/ai/images-with-background/national-funding-(3).png]
+Home
+About us
+MeluXina-AI
+MeluXina-AI: AI-optimised computing power
+The cornerstone of the Luxembourg AI Factory will be MeluXina-AI – a sovereign supercomputer designed specifically for scalable AI development and execution, tailored to the needs of businesses.
+Simple access to powerful ​ AI computing
+Developing and training AI algorithms requires immense computing power. That i s where MeluXina -AI comes in. Scheduled to go live in 2026, this AI-optimised supercomputer will deliver multi-exaflop capabilities and feature GPU-AI accelerators.
+In the meantime, businesses can already access Luxembourg’s existing MeluXina supercomputer to run AI workloads and prepare for the future.
+Built for business ​, not just research
+While many supercomputers around the world are research-oriented, Luxembourg takes a different path: purpose-built infrastructure tailored to business needs.
+Companies benefit not only from advanced computing resources, but also from hands-on expert support by LuxProvide ’s team of supercomputing-AI solution and application engineers. Their mission: help businesses succeed by ensuring smooth implementation of their most innovative projects, while using flagship supercomputing resources efficiently.
+[image: Meluxina /production/sharedmedia/ai/images-with-background/meluxina.png]
+A secure, sovereign AI infrastructure
+Security and sovereignty are key. MeluXina-AI will be hosted in two Tier IV-certified data centres in Luxembourg, providing:
+Maximum security and reliability
+Show more
+Full compliance with EU data protection standards
+Show more
+Hyperconnected, scalable infrastructure
+Show more
+Its cloud-native, multi-tenant and multi-site architecture ensures flexible deployment for a wide range of AI use cases — including private AI environments with secure, isolated processing.
+Beyond power: A full AI ecosystem ​
+MeluXina-AI goes beyond raw computing power. It will feature a comprehensive AI software stack, enabling:
+Development and training of custom AI models
+Show more
+Fine-tuning of market-specific models using private datasets
+Show more
+Seamless integration with data lakes, cloud services, and other AI factories via compute and data bridges
+Show more
+For companies just starting their AI journey, MeluXina -AI will also offer AI-as-a-Service capabilities — making cutting-edge resources accessible to innovators at every stage.

@@ -1,0 +1,18 @@
+Key Sectors Green Transition, Health and Biotechnology, Digital Society, Science
+Services Available from NA
+Contact Visit our website ; aif [dot] access
+[image: at /modules/contrib/spamspan/image.gif]
+eurohpc-ju [dot] europa [dot] eu (Send us an email) .
+Services provided
+AI Talent Development
+Expanding formal education pathways, offering accelerated learning opportunities, and establishing a national HPC/AI certification registry.
+Regional Onboarding
+Establishing hubs in Ljubljana, Maribor, and Novo Mesto to provide workshops, consultancy, and help-desk services for new users.
+Customized Training
+Tailoring programs for different user groups, from foundational modules to advanced topics, with sector-specific training and regional outreach.
+SME Engagement
+Empowering businesses with workshops on practical AI applications, user-friendly platforms, and case studies showcasing successful implementations.
+The Slovenian AI Factory (SLAIF) includes a new EuroHPC AI-optimized supercomputer hosted in Slovenia and the AI Factory project. SLAIF will support the development of a comprehensive AI ecosystem that brings together Slovenia’s expertise in AI and HPC, uniting the current expertise, spread over many institutions, into a coordinated hub. SLAIF will drive AI adoption and innovation across multiple sectors, concentrating on the green transition, healthcare and biotechnology, pharmaceutical industry, language technologies in digital services.
+[image: SLAIF /sites/default/files/styles/oe_theme_medium_no_crop/public/2026-06/SLAIF.png]
+IZUM will develop and manage the new supercomputer system in collaboration with the Jožef Stefan Institute and ARNES. It will be located at a new advanced data centre built by ARNES near the Mariborski otok hydroelectric power plant.
+The AI Factory project itself is a collaboration between the Jožef Stefan Institute, University of Ljubljana, University of Maribor, University of Nova Gorica, IZUM, ARNES, University of Primorska, Faculty of Information Studies Novo mesto, Chamber of Commerce of Slovenia and Technology Park Ljubljana. SLAIF is co-funded by the EuroHPC JU and the Republic of Slovenia (through the Ministry of Digital Transformation and Ministry of Higher Education, Science and Innovation).

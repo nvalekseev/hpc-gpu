@@ -1,0 +1,25 @@
+Key Sectors Large Learning Models (LLM), Healthcare, Space
+Services Available from To be confirmed soon
+Contact gaia
+[image: at /modules/contrib/spamspan/image.gif]
+cyfronet [dot] pl ( Send us an email ) ; Visit our website ; Follow us on LinkedIn and Bluesky
+Services provided
+Computing platforms:
+High-performance supercomputing infrastructure : ~1,000 GPUs, split into dedicated partitions for AI training and inference.
+Key solutions : supercomputing access, web-based interfaces, AI Inference Platform, secure cloud computing.
+Scalable, efficient processing for research, prototyping, and production deployments.
+Users Support:
+Trainings, workshops and hackathons tailored to various AI maturity levels.
+Co-working spaces enabling startups and entrepreneurs to develop AI-based products and services.
+Co-Navigator service dedicated support for project users, assisting with needs analysis and selection of optimal technical solutions.
+Talent pool programs : upskilling, internships, workshops for students and young professionals.
+Expert helpdesk for onboarding and troubleshooting.
+Tools and services
+End-to-end support for AI lifecycle : data management, preparation, annotation, and cleaning.
+AI model development : training, fine-tuning, evaluation, benchmarking.
+Model deployment, scaling, and monitoring in production environments.
+Access to pre-built environments and repositories accelerating experimentation and reproducibility.
+The Gaia AI Factory project aims to establish a cutting-edge AI Factory in Poland, creating a robust infrastructure to support the development of advanced artificial intelligence solutions. The project responds to the growing demand for large-scale AI infrastructure in Europe. It aligns with the goals of the EuroHPC Joint Undertaking to strengthen Europe’s capabilities in trustworthy AI. Gaia AI Factory is not just a computing infrastructure - it acts as a collaboration platform for researchers, businesses, and public institutions, supporting technology transfer into practice, education, and the development of digital skills through training, workshops, and mentoring.
+Gaia AI Factory is developed through a multidisciplinary consortium of leading research institutions, technology partners, and domain experts from Poland: Academic Computer Centre Cyfronet AGH (coordinator); within the framework of the PLGrid infrastructure. The consortium partners cover the entire geographical area of Poland. Faculty of Space Technologies, AGH University of Krakow (AGH WTK) ; Wrocław Centre for Networking and Supercomputing, Wrocław University of Science and Technology (WCSS) ; Centre of Informatics Tricity Academic Supercomputer and Network (CI TASK) , Gdansk University of Technology; National Centre for Nuclear Research (NCBJ) ; The Interdisciplinary Centre for Mathematical and Computational Modelling at the University of Warsaw (ICM UW) ; NASK National Research Institute (NASK-PIB); National Information Processing Institute (OPI PIB) ; Sano Centre for Computational Personalised Medicine (Sano) ; Malopolska Centre of Biotechnology at Jagiellonian University (MCB UJ) ; Institute of Mother and Child (IMiD); Krakow Technology Park .
+The Gaia AI Factory will collaborate with PIAST and LUMI AI Factories to create an integrated AI ecosystem in Central Europe.
+[image: /sites/default/files/styles/oe_theme_medium_no_crop/public/2026-06/GAIA%20AI%20Factory.png]

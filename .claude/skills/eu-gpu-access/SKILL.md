@@ -1,6 +1,6 @@
 ---
 name: eu-gpu-access
-description: Find which public GPU compute routes in Europe fit a project (EuroHPC AI Factories Playground, Fast Lane, Large Scale, AI for Science, Development, Benchmark, Regular, Extreme Scale, and national schemes such as IT4LIA, ISCRA and InovIA), explain their eligibility rules and next cut-offs, and draft an application outline. Use when someone asks how to get free or public GPU hours, supercomputer time or AI Factory access in Europe, or wants help preparing an application.
+description: Find which public GPU compute routes in Europe fit a project (EuroHPC AI Factories Playground, Fast Lane, Large Scale, AI for Science, Development, Benchmark, Regular, Extreme Scale, the national AI Factories such as LUMI, JAIF, HammerHAI, AI:AT, BSC and PIAST, and national schemes such as GENCI, IT4LIA, ISCRA and InovIA), explain their eligibility rules and next cut-offs, and draft an application outline. Use when someone asks how to get free or public GPU hours, supercomputer time or AI Factory access in Europe, or wants help preparing an application.
 ---
 
 # EU GPU access
@@ -56,8 +56,23 @@ reason each. General rules, always confirmed against the route's `eligibility` t
   `eurohpc-development` or `eurohpc-benchmark` first to port and scale the code.
 - **National schemes** only apply to organisations in that country: in Italy `it-it4lia` (startups and
   MSMEs with an operational unit in Italy; free as State aid), `it-iscra` (Class B and D calls) and
-  `it-iscra-class-c` (monthly, small projects), both for a PI at an Italian research institution; in Portugal `pt-inovia` (pre-commercial, non-profit
-  purposes only).
+  `it-iscra-class-c` (monthly, small projects), both for a PI at an Italian research institution; in
+  Portugal `pt-inovia` (pre-commercial, non-profit purposes only); in France `fr-genci-dynamic` (up to
+  50,000 V100-equivalent GPU hours, any time) and `fr-genci-regular` (larger, twice-yearly cut-offs), both
+  for open research by teams in or associated with a French research organisation.
+- **National AI Factories** are a way in run by the host country's factory. Most work through a contact
+  form and a first meeting rather than a dated call, and several publish no hours or prices, so say so
+  rather than guess:
+  - Own access, usually free for startups and SMEs: `fi-lumi-aif` (mainly Czechia, Denmark, Estonia,
+    Finland, Norway and Poland; others are sent to the EuroHPC calls), `de-jaif`, `de-hammerhai`
+    (organisations based in Germany), `es-bsc-aif` (focus on Spain, Portugal, Türkiye and Romania),
+    `lu-laif` and `pl-piast`.
+  - Help with the EuroHPC calls rather than an own allocation: `at-ai-at` (companies need a VAT number;
+    no production hosting) and `se-sweden-aif`.
+  - Not open yet (`status: upcoming`, nothing to apply to): `bg-brain`, `cz-czai`, `es-1healthai`,
+    `gr-pharos`, `lt-litai`, `nl-nlaif`, `pl-gaia`, `ro-roaif`, `si-slaif`. Mention them only to say the
+    country's factory is coming, and point to the EU-wide AI Factories calls meanwhile.
+  - `cost: not-stated` means the page gives no price: tell them to ask before relying on free access.
 - Size: compare their GPU hours with `gpu_hours`. Over 50,000 GPU hours rules out Fast Lane; a first test
   of a few thousand hours points to Playground or a national scheme.
 - Timing: if they need to start within days, prefer routes with fast `time_to_access` or "Any time"; for

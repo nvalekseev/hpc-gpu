@@ -5,12 +5,14 @@ import pytest
 from eugpu.render import (
     END,
     START,
+    SCOPE_NAMES,
     MarkerError,
     check_readme,
     read_stamp,
     render_table,
     replace_between_markers,
     update_readme,
+    who_can_apply,
 )
 from eugpu.routes import load_routes
 
@@ -201,3 +203,15 @@ def test_table_flags_stale_rows(valid_routes_data, write_yaml):
 def test_table_has_no_stale_note_when_fresh(fixtures_dir):
     rf = load_routes(fixtures_dir / "routes_valid.yaml")
     assert "not re-checked" not in render_table(rf, TODAY)
+
+
+def test_who_can_apply_when_audience_not_stated(valid_routes_data, write_yaml):
+    valid_routes_data["routes"][1].update(audience=[], status="upcoming")
+    valid_routes_data["routes"][1].pop("eligibility", None)
+    route = load_routes(write_yaml(valid_routes_data)).routes[1]
+    assert who_can_apply(route) == "Not stated yet"
+
+
+def test_scope_names_cover_ai_factory_hosts():
+    for code, name in {"LT": "Lithuania", "RO": "Romania", "CZ": "Czechia", "GR": "Greece"}.items():
+        assert SCOPE_NAMES[code] == name

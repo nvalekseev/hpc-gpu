@@ -1,0 +1,108 @@
+All services / Access to compute resources
+Services
+Access to compute resources
+We help organisations access national and European supercomputing resources for AI development.
+Sweden AI Factory can help you understand your compute needs, identify a suitable access route, and prepare your application. We also support you during onboarding, so you can get started with the infrastructure.
+How we support your compute journey
+Accessing large-scale computing resources can feel complex, especially if you are new to HPC.
+Our team helps you navigate the available options and understand what fits your project.
+What this support includes
+Understanding your compute and resource needs
+Identifying suitable access calls and infrastructure
+Support with preparing and reviewing your application
+Guidance during onboarding and initial setup
+Need hands-on help once you have access?
+Our AI and HPC experts can also help you optimise workflows, improve performance, and scale your AI workloads.
+Explore expert support
+When is compute access relevant?
+Large-scale model training
+You need more computing capacity for training, fine-tuning, or evaluating AI models.
+Access to advanced infrastructure
+Your project requires GPUs or other resources that are not available in your local environment.
+Scaling beyond local resources
+Your current infrastructure can no longer support the size or complexity of your workloads.
+AI Factory access calls
+Available compute access options
+We offer different access paths depending on your compute needs
+Playground Access
+Fast experimentation access for SMEs and startups.
+For new industry users or those with smaller compute needs
+Access within 2 working days for a 1, 2 or 3-month period
+5,000 GPU hours
+Apply
+Fast Lane Access
+Quick access with medium sized compute allocation.
+For industry users familiar with AI in HPC systems
+Access within 4 working days for a 3-month access period
+50 000 GPU hours
+Apply
+AI for Science
+Research-driven access for scientific AI experimentation.
+For researchers from the public or private sector.​
+Evaluation every two months for a 6-month access period​
+Up to 360k GPU hours
+Apply
+Large Scale Access
+Heavy compute access for industry-scale AI workloads.
+Experienced industry users with large compute needs
+2-week cut offs for a 3 to 12-month access. Access in 10 days​
+Up to 22 million GPU hours
+Apply
+Not sure what you need?
+You do not need to know which supercomputer or access mode is right before contacting us.
+Tell us about your AI project and computing needs. We can help you identify a suitable way forward.
+Contact us
+Services
+Access to compute resources
+We help organisations access national and European supercomputing resources for AI development.
+Sweden AI Factory can help you understand your compute needs, identify a suitable access route, and prepare your application. We also support you during onboarding, so you can get started with the infrastructure.
+[image: /wp-content/uploads/2026/02/DSC01329-scaled.jpg]
+How we support your compute journey
+Accessing large-scale computing resources can feel complex, especially if you are new to HPC.
+Our team helps you navigate the available options and understand what fits your project.
+What this support includes
+Understanding your compute and resource needs
+Identifying suitable access calls and infrastructure
+Support with preparing and reviewing your application
+Guidance during onboarding and initial setup
+Need hands-on help once you have access?
+Our AI and HPC experts can also help you optimise workflows, improve performance, and scale your AI workloads.
+Explore expert support
+When is compute access relevant?
+Large-scale AI development
+You need more computing capacity for training, fine-tuning, or evaluating AI models.
+Access to advanced infrastructure
+Your project requires GPUs or other resources that are not available in your local environment.
+Scaling beyond local resources
+Your current infrastructure can no longer support the size or complexity of your workloads.
+AI Factory access calls
+Available compute access options
+We offer different access paths depending on your compute needs
+Playground Access
+Fast experimentation access for SMEs and startups.
+For new industry users or those with smaller compute needs
+Access within 2 working days for a 1, 2 or 3-month period
+5,000 GPU hours
+Apply
+Fast Lane Access
+Quick access with medium sized compute allocation.
+For industry users familiar with AI in HPC systems
+Access within 4 working days for a 3-month access period
+50 000 GPU hours
+Apply
+AI for Science
+Research-driven access for scientific AI experimentation.
+For researchers from the public or private sector.​
+Evaluation every two months for a 6-month access period​
+90 000 GPU hours​
+Apply
+Large Scale Access
+Heavy compute access for industry-scale AI workloads.
+Experienced industry users with large compute needs
+2-week cut offs for a 3 to 12-month access. Access in 10 days​
+Up to 30 million GPU hours
+Apply
+Not sure what you need?
+You do not need to know which supercomputer or access mode is right before contacting us.
+Tell us about your AI project and computing needs. We can help you identify a suitable way forward.
+Contact us

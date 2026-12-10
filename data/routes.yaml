@@ -218,3 +218,287 @@ routes:
     machines: [Deucalion, MareNostrum 5]
     url: https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/
     verified: 2026-12-09
+
+  # ---- AI Factories with their own way in (checked 2026-12-10 on the factory pages) ----
+
+  - id: at-ai-at
+    name: AI:AT access to EuroHPC
+    provider: AI Factory Austria (AI:AT)
+    scope: AT
+    audience: [startup, sme, industry, academia, public]
+    eligibility: "Companies (startup to corporate), public administration, academia and research institutions; companies need a valid VAT number; inference for tests only, no production hosting"
+    gpu_hours: "per EuroHPC track: Playground 5,000; Fast Lane 10,000-50,000; AI for Science 20,000-90,000; Large Scale case by case"
+    duration: "3 to 12 months by track"
+    time_to_access: "from days (Playground) to about 4 weeks (AI for Science)"
+    cost: free
+    status: open
+    status_note: "online form, then onboarding; AI:AT follows up after two weeks"
+    url: https://ai-at.eu/en/services/exclusive-access-to-the-european-hpc-infrastructure/
+    verified: 2026-12-10
+
+  - id: de-jaif
+    name: JUPITER AI Factory (JAIF) one-stop shop
+    provider: JAIF (Forschungszentrum Jülich)
+    scope: DE
+    audience: [startup, sme, industry, academia, public]
+    eligibility: "Startups, SMEs, industrial partners, researchers and public institutions; JAIF assesses the needs and finds the right infrastructure"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: not-stated
+    status: open
+    status_note: "request through the contact form; no call dates"
+    machines: [JUPITER]
+    url: https://jaif.ai/
+    verified: 2026-12-10
+
+  - id: de-hammerhai
+    name: HammerHAI access
+    provider: HammerHAI AI Factory (Germany)
+    scope: DE
+    audience: [startup, sme, industry, academia]
+    eligibility: "Companies, startups and researchers based in Germany; access after a concierge meeting and written agreement to the terms"
+    gpu_hours: "agreed case by case (the request states the GPU or TPU hours needed)"
+    duration: "not stated"
+    time_to_access: "requests 'can generally be facilitated quickly'"
+    # costs are "discussed" in the concierge meeting; no price list on the page
+    cost: not-stated
+    status: open
+    status_note: "request by email; the site says the process may change"
+    url: https://www.hammerhai.eu/get-started/
+    verified: 2026-12-10
+
+  - id: es-bsc-aif
+    name: BSC AI Factory One-Stop Shop
+    provider: BSC AI Factory (Barcelona)
+    scope: ES
+    audience: [startup, sme, academia, public]
+    eligibility: "Startups, SMEs, public bodies and researchers; main focus on companies in Spain, Portugal, Türkiye and Romania; fully funded"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: free
+    status: open
+    status_note: "pilot requests through the contact form"
+    machines: [MareNostrum 5]
+    url: https://bsc-aifactory.eu/
+    verified: 2026-12-10
+
+  - id: fi-lumi-aif
+    name: LUMI AI Factory national access
+    provider: LUMI AI Factory (Finland)
+    scope: FI
+    audience: [startup, sme, industry, academia, public]
+    eligibility: "Startups, SMEs, large companies, public bodies and research organisations, mainly from Czechia, Denmark, Estonia, Finland, Norway and Poland; free for startups and SMEs for R&D, large companies pay"
+    gpu_hours: "not stated; usually starts with a small pilot, then sized with the team"
+    duration: "not stated"
+    cost: free
+    status: open
+    status_note: "contact form; customers from other countries are sent to the EuroHPC calls"
+    machines: [LUMI]
+    url: https://lumi-ai-factory.eu/pricing-and-eligibility/
+    verified: 2026-12-10
+
+  - id: fr-genci-dynamic
+    name: GENCI Dynamic Access (eDARI)
+    provider: GENCI (France)
+    scope: FR
+    audience: [academia, industry]
+    eligibility: "Academic or industrial research by teams in or associated with a French research organisation; results must be published"
+    gpu_hours: "up to 50,000 V100-equivalent GPU hours (1 H100 = 4 V100)"
+    duration: "1 year"
+    time_to_access: "a few days to a few weeks"
+    # eDARI states no price; the conditions are research leading to publication and an activity report
+    cost: free-for-open-research
+    status: open
+    status_note: "open all year"
+    # "ouvertes en permanence ... quelques jours à quelques semaines ... pour une durée d'un an":
+    # https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te (Calendrier des Allocations Dynamiques)
+    machines: [Jean Zay, Adastra, Joliot Curie, Dalia]
+    url: https://www.edari.fr/
+    verified: 2026-12-10
+
+  - id: fr-genci-regular
+    name: GENCI Regular Access (eDARI)
+    provider: GENCI (France)
+    scope: FR
+    audience: [academia, industry]
+    eligibility: "Academic or industrial research by teams in or associated with a French research organisation; results must be published"
+    gpu_hours: "above 50,000 V100-equivalent GPU hours; projects average 250,000 normalised GPU hours"
+    duration: "1 year"
+    time_to_access: "even-numbered allocations start in May, odd-numbered in November"
+    cost: free-for-open-research
+    status: open
+    status_note: "applications all year, evaluated twice a year; this round is allocation A22"
+    # "Clôture de l'appel pour les demandes Accès Réguliers (AR) le 08/02/2027 à 09h00"
+    cutoffs: [2027-02-08]
+    cutoff_time: "09:00 (time zone not stated)"
+    machines: [Jean Zay, Adastra, Joliot Curie, Dalia]
+    url: https://www.edari.fr/
+    verified: 2026-12-10
+
+  - id: lu-laif
+    name: Luxembourg AI Factory
+    provider: Luxembourg AI Factory (LuxProvide, Luxinnovation)
+    scope: LU
+    audience: [startup, sme, industry]
+    eligibility: "Businesses of all sizes, with dedicated pathways for SMEs and startups"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: not-stated
+    status: open
+    status_note: "contact form; businesses can use the existing MeluXina now, MeluXina-AI is 'scheduled to go live in 2026'"
+    machines: [MeluXina, MeluXina-AI]
+    url: https://aifactory.lu/about/meluxina-ai
+    verified: 2026-12-10
+
+  - id: pl-piast
+    name: PIAST-AI Factory
+    provider: PIAST-AI (PCSS, Poznań)
+    scope: PL
+    audience: [startup, sme, academia]
+    eligibility: "SMEs and startups (business offer) and researchers (science offer); 'free or low-cost access'"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: not-stated
+    status: open
+    status_note: "contact PCSS; starts with a workshop and a proof of concept"
+    url: https://www.psnc.pl/piast-ai/business/
+    verified: 2026-12-10
+
+  - id: se-sweden-aif
+    name: Sweden AI Factory application support
+    provider: Sweden AI Factory (MIMER)
+    scope: SE
+    audience: [startup, sme, industry, academia, public]
+    eligibility: "Organisations that need national or European compute; the factory helps choose the call and prepare the application"
+    gpu_hours: "through the EuroHPC AI Factories calls (Playground to Large Scale) or national calls"
+    duration: "depends on the call"
+    time_to_access: "depends on the call"
+    # the factory only advises; every "Apply" button leads to a EuroHPC call, which is free for eligible users
+    cost: free
+    status: open
+    status_note: "advice and onboarding through the contact form; no own allocation"
+    url: https://swedenaifactory.se/all-services/access-to-compute-resources/
+    verified: 2026-12-10
+
+  # ---- AI Factories without a way to apply yet (EuroHPC pages, 2026-12-10) ----
+
+  - id: bg-brain
+    name: BRAIN++ AI Factory
+    provider: BRAIN++ (Sofia Tech Park, INSAIT)
+    scope: BG
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "EuroHPC lists the service start as 'NA'; access to Discoverer++ once fully operational"
+    machines: [Discoverer++]
+    url: https://eurohpc-ju.europa.eu/ai-factories/bulgaria_en
+    verified: 2026-12-10
+
+  - id: cz-czai
+    name: Czech AI Factory (CZAI)
+    provider: CZAI (VSB-Technical University of Ostrava, IT4Innovations)
+    scope: CZ
+    audience: [industry, academia, public]
+    eligibility: "'designed to serve all Czech and European AI industrial, academic, and public institutions'"
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "no way to apply yet; will be linked to the new KarolAIna supercomputer"
+    machines: [KarolAIna]
+    url: https://eurohpc-ju.europa.eu/czechia_en
+    verified: 2026-12-10
+
+  - id: es-1healthai
+    name: 1HealthAI Factory
+    provider: 1HealthAI (CESGA, CSIC, Galicia)
+    scope: ES
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "no way to apply yet; focus on human, animal and environmental health"
+    url: https://eurohpc-ju.europa.eu/spain-1health-ai_en
+    verified: 2026-12-10
+
+  - id: gr-pharos
+    name: Pharos AI Factory
+    provider: Pharos AI Factory (GRNET)
+    scope: GR
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "EuroHPC lists the service start as 'NA'; no compute call on the factory's home page"
+    url: https://pharos-aifactory.eu/
+    verified: 2026-12-10
+
+  - id: lt-litai
+    name: LitAI Factory
+    provider: LitAI Factory (Vilnius University)
+    scope: LT
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "no way to apply yet; to be hosted at the LRTC VDC3 data centre in Vilnius"
+    url: https://eurohpc-ju.europa.eu/lithuania_en
+    verified: 2026-12-10
+
+  - id: nl-nlaif
+    name: Dutch AI Factory (NLAIF)
+    provider: AIFNL Foundation (with SURF, Samenwerking Noord, TNO, AIC4NL)
+    scope: NL
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "no way to apply yet; the consortium 'would host' a new AI-optimised supercomputer"
+    url: https://eurohpc-ju.europa.eu/netherlands_en
+    verified: 2026-12-10
+
+  - id: pl-gaia
+    name: Gaia AI Factory
+    provider: Gaia AI Factory (Poland)
+    scope: PL
+    audience: [startup, academia, public]
+    eligibility: "aims to give 'startups, researchers, and institutions' access to computing"
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "EuroHPC lists the service start as 'To be confirmed soon'"
+    url: https://gaia.plgrid.pl/en
+    verified: 2026-12-10
+
+  - id: ro-roaif
+    name: RO AI Factory
+    provider: ICI Bucharest with University Politehnica of Bucharest
+    scope: RO
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "no way to apply yet; plans to acquire an AI-optimised supercomputer"
+    url: https://eurohpc-ju.europa.eu/romania_en
+    verified: 2026-12-10
+
+  - id: si-slaif
+    name: Slovenian AI Factory (SLAIF)
+    provider: SLAIF (IZUM, Jožef Stefan Institute, ARNES)
+    scope: SI
+    audience: []
+    gpu_hours: "not published yet"
+    duration: "not published yet"
+    cost: not-stated
+    status: upcoming
+    status_note: "EuroHPC lists the service start as 'NA'; new supercomputer near Maribor"
+    url: https://eurohpc-ju.europa.eu/ai-factories/slovenia_en
+    verified: 2026-12-10

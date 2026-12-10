@@ -1,0 +1,35 @@
+Demande de ressources ou demande d'accès
+Demande de ressources à GENCI (porteur de projet)
+Schéma explicatif
+Clôture de l’appel pour les demandes A ccès R éguliers (AR) le 08/02/2027 à 09h00 soit dans :
+- Allocation A22 ( détails )
+- Demandes complémentaire A21 ( détails )
+Demander un Accès Dynamique ou un Accès Régulier
+Demande d'accès aux ressources d'un projet (utilisateur)
+Schéma explicatif
+Faire une demande de compte sur les calculateurs
+Pour qui, quel usage et quelles conditions ?
+Recherche académique ou industrielle
+Calcul haute performance, intelligence artificielle, traitement de données
+Conditions
+Appartenir ou être associé à une structure de recherche française
+Faire de la recherche donnant lieu à publication
+Déposer un rapport d'activités à la fin de la période d'attribution de vos ressources.
+[image: /images/logo-hqi.gif]
+[image: /images/logo-ai2f.gif]
+Documents de référence
+Documentation complète
+Modalités d'allocation de ressources
+Modalités d'accès aux calculateurs
+Vie du projet
+Modèles pour la rédaction
+d'un dossier de demande
+d'un rapport d'activité
+Conditions Générales d'Utilisation (CGU) eDARI
+Contacts et FAQ
+Liste des Comités Thématiques
+Actualités
+Le seuil entre les Allocations Dynamiques et Régulières est normalisé, il est de 50 kh GPU V100 et de 500 kh cœur CSL. Pour information : 1 GPU MI300=1 GPU H100=2 GPU A100=2 GPU MI250=4 GPU V100. Ainsi, si vous demandez 30 kh A100, vous serez redirigé vers une Allocation Régulière lors de votre demande.
+Toute l'actualité en IA analysée par le support IA de l'IDRIS est à retrouver Ici
+Tous les appels d'EuroHPC ( AI and Data-Intensive Applications, Regular et Extreme Scale Access Mode) sont ouverts en permanence, n'hésitez pas à postuler sous ce lien
+Vidéos de la chaine GENCI et sur la chaine Canal-U et des deux forums utilisateurs de GENCI

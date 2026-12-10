@@ -109,3 +109,11 @@ Check the scheme's own page; the steps differ.
   justification.
 - `pt-inovia`: online form; pre-commercial, non-profit purposes; be ready to start within 3 months of
   approval; voucher size is fixed, so describe what you will do with it.
+- `fr-genci-dynamic` / `fr-genci-regular`: apply on eDARI as project lead; the request size decides the
+  route (above 50,000 V100-equivalent GPU hours goes to Regular Access). Describe the team, the code (GPUs
+  per run, memory, parallelism) and the scientific case; an activity report is due at the end.
+- National AI Factories with a contact form (`fi-lumi-aif`, `de-jaif`, `de-hammerhai`, `es-bsc-aif`,
+  `lu-laif`, `pl-piast`, `at-ai-at`, `se-sweden-aif`): there is no form to fill in advance. Prepare a
+  one-page brief for the first meeting: organisation and size, country, the AI use case, data and its
+  sensitivity, the run shape and a GPU-hour estimate (see above), when you need to start, and whether you
+  will use the results commercially. Ask about costs and State-aid rules before you rely on free access.

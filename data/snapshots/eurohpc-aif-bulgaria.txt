@@ -1,0 +1,19 @@
+Key Sectors
+LLMs for Bulgarian Language, Space Observation, Robotics, Consumer Goods,
+Agriculture and Food Production, Healthcare.
+Services Available from NA
+Contact brain
+[image: at /modules/contrib/spamspan/image.gif]
+sofiatech [dot] bg ( Send us an email )
+Services provided
+BRAIN++ offers a wide range of services to support AI innovation:
+Consultancy and Model Development: Guidance on all stages of AI model development, including code porting, containerized workflows, and use-case optimization.
+High-Performance Computing Access: Non-discriminatory access to the Discoverer++ supercomputer for training, fine-tuning, and inference tasks.
+Data Management: Access to high-quality datasets through a federated AI data lake with secure storage solutions.
+Open-Source Foundational Models: Hosting and development of models like BgGPT for Bulgarian language processing and other specialized applications.
+Trustworthy AI Compliance Tools: Frameworks like COMPL-AI to ensure alignment with EU regulations.
+Cloud-Based Development Environment: The BulgAI Sandbox provides SMEs with secure environments for rapid prototyping and testing.
+Training and Collaboration: Workshops, hackathons, and conferences to build skills and foster partnerships.
+The Bulgarian Robotics & AI Nexus (BRAIN++) represents a strategic AI initiative between the Bulgarian government and EuroHPC JU which is aimed at establishing Bulgaria as a regional leader in AI innovation. BRAIN++ is an independent initiative lead by Sofia Tech Park (STP) with the support of INSAIT (Institute for Computer Science, Artificial Intelligence, and Technology) and the Bulgarian supercomputer Discoverer’s team, which will contribute their specialized knowledge in AI research and high-performance computing infrastructure once the project is fully operational.
+BRAIN++ represents a big step toward creating an advanced AI ecosystem that emphasizes technological sovereignty while addressing critical societal and industrial challenges. The project focuses on transformative areas such as robotics, manufacturing, healthcare, agriculture, consumer goods, and large language models (LLMs) tailored for the Bulgarian language. By aligning with Bulgaria's National AI Strategy, BRAIN++ seeks to foster collaboration between academia, industry, and government while driving technological progress across the region. This initiative also underscores Bulgaria's commitment to developing trustworthy AI solutions that comply with EU regulations and promote ethical innovation.
+[image: Discoverer+ /sites/default/files/styles/oe_theme_medium_no_crop/public/2025-03/discoverer%20%2B.jpg]

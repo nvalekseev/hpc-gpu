@@ -22,8 +22,8 @@ SCOPE_NAMES = {
     "EU": "EU-wide",
     "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CZ": "Czechia", "DE": "Germany",
     "DK": "Denmark", "ES": "Spain", "FI": "Finland", "FR": "France", "GR": "Greece",
-    "HR": "Croatia", "IT": "Italy", "LU": "Luxembourg", "NL": "Netherlands", "NO": "Norway",
-    "PL": "Poland", "PT": "Portugal", "SE": "Sweden", "SI": "Slovenia",
+    "HR": "Croatia", "IT": "Italy", "LT": "Lithuania", "LU": "Luxembourg", "NL": "Netherlands",
+    "NO": "Norway", "PL": "Poland", "PT": "Portugal", "RO": "Romania", "SE": "Sweden", "SI": "Slovenia",
 }
 HEADER = "| Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |"
 RULE = "|---|---|---|---|---|---|---|"
@@ -42,6 +42,8 @@ def _cell(text: str | None) -> str:
 def who_can_apply(route: Route) -> str:
     if route.eligibility:
         return route.eligibility
+    if not route.audience:
+        return "Not stated yet"
     words = ", ".join(AUDIENCE_WORDS[a] for a in route.audience)
     return words[0].upper() + words[1:]
 
