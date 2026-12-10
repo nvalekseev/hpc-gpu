@@ -55,6 +55,8 @@ def test_missing_file_raises(tmp_path):
         (lambda d: d["routes"][1].update(id="test-eu-open"), "duplicate route id"),
         (lambda d: d["routes"][0].update(id="Test_EU"), "kebab-case"),
         (lambda d: d["routes"][0].update(cutoffs=["2027-01-04", "2026-12-15"]), "sorted"),
+        (lambda d: d["routes"][0].update(cutoffs=["2026-12-15", "2026-12-15"]), "listed twice"),
+        (lambda d: d["routes"][0].update(call_closes="2026-12-01"), "call_closes"),
         (lambda d: d["routes"][0].update(url="http://example.org"), "https"),
         (lambda d: d["routes"][0].update(scope="Italy"), "scope"),
         (lambda d: d["routes"][0].update(unexpected="x"), "unexpected"),
@@ -133,12 +135,12 @@ def test_display_status_appends_note(valid_routes_data, write_yaml):
 
 
 def test_display_status_closed_after_call_closes(valid_routes_data, write_yaml):
-    route = _route(valid_routes_data, write_yaml, status="open", call_closes="2026-12-01")
+    route = _route(valid_routes_data, write_yaml, status="open", cutoffs=["2026-11-01"], call_closes="2026-12-01")
     assert display_status(route, TODAY) == "Closed (call ended 2026-12-01)"
 
 
 def test_display_status_open_on_closing_day(valid_routes_data, write_yaml):
-    route = _route(valid_routes_data, write_yaml, status="open", status_note=None, call_closes="2026-12-09")
+    route = _route(valid_routes_data, write_yaml, status="open", status_note=None, cutoffs=["2026-11-01"], call_closes="2026-12-09")
     assert display_status(route, TODAY) == "Open"
 
 
@@ -154,3 +156,18 @@ def test_no_past_cutoff_warning_when_call_closes_ahead(valid_routes_data, write_
     valid_routes_data["routes"][0].update(cutoffs=["2026-11-01"], call_closes="2027-03-01")
     rf = load_routes(write_yaml(valid_routes_data))
     assert not any("no future cut-off" in w for w in route_warnings(rf, TODAY))
+
+
+def test_warning_verified_in_the_future(valid_routes_data, write_yaml):
+    valid_routes_data["routes"][0]["verified"] = "2030-01-01"
+    rf = load_routes(write_yaml(valid_routes_data))
+    assert any("test-eu-open" in w and "in the future" in w for w in route_warnings(rf, TODAY))
+
+
+def test_stale_routes_lists_ids(valid_routes_data, write_yaml):
+    from eugpu.routes import stale_routes
+
+    valid_routes_data["routes"][0]["verified"] = "2026-10-01"
+    rf = load_routes(write_yaml(valid_routes_data))
+    assert [r.id for r in stale_routes(rf, TODAY)] == ["test-eu-open"]
+    assert stale_routes(rf, date(2026, 10, 2)) == []

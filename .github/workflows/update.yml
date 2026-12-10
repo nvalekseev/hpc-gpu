@@ -1,8 +1,11 @@
 name: Update
 
-# Every day: re-render the README table so "Next cut-off" and "Closed" stay right.
-# Mondays (or a manual run): also check the source pages and open issues for changes.
-# Scheduled runs only happen on the default branch.
+# Every day: re-render the README table so "Next cut-off" and "Closed" stay right, and keep the
+# "Routes need a review" issue in step with stale or inconsistent rows.
+# Mondays (or a manual run): also check the source pages, open issues for changes, and add new
+# EuroHPC awarded projects to data/awards.csv.
+# Scheduled runs only happen on the default branch. Pushes made with GITHUB_TOKEN do not start other
+# workflows, so this job runs the same checks as CI before it commits.
 
 on:
   schedule:
@@ -13,6 +16,10 @@ on:
         description: "Also check the source pages"
         type: boolean
         default: true
+      awards:
+        description: "Also add new awarded projects"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,13 +32,14 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -e .
+      - run: pip install -e ".[dev]"
 
       - name: Rebuild the table
         run: python -m eugpu build
@@ -39,6 +47,13 @@ jobs:
       - name: Is it Monday?
         id: day
         run: echo "dow=$(date -u +%u)" >> "$GITHUB_OUTPUT"
+
+      - name: Keep the review issue current
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create data-review --color D93F0B --description "Rows in routes.yaml need a look" --force
+          python -m eugpu review
 
       - name: Check the source pages
         id: check
@@ -53,15 +68,34 @@ jobs:
           gh label create source-change --color FBCA04 --description "A watched page changed" --force
           python -m eugpu issues --report "$RUNNER_TEMP/report.json"
 
-      - name: Commit table and snapshots
+      - name: Add new awarded projects
+        if: (github.event_name == 'workflow_dispatch' && inputs.awards) || (github.event_name == 'schedule' && steps.day.outputs.dow == '1')
+        run: |
+          python -m eugpu awards
+          python -m eugpu awards --analyse
+
+      # a failed issue step must not lose the table, snapshots or awards; a failed test must stop the commit
+      - name: Run the tests on the result
+        id: tests
+        if: ${{ !cancelled() }}
+        run: |
+          pytest -q
+          python -m eugpu build --check
+
+      - name: Commit table, snapshots and awards
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md data/snapshots
+          git add README.md data/snapshots data/awards.csv data/awards_crawled.txt analyses
           if git diff --cached --quiet; then
             echo "Nothing to commit"
             exit 0
           fi
-          git commit -m "chore: daily update of table and page snapshots"
-          git pull --rebase
-          git push
+          git commit -m "chore: daily update of table, snapshots and awards"
+          for attempt in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            echo "push failed (attempt $attempt), retrying"
+            sleep 15
+          done
+          exit 1

@@ -6,7 +6,7 @@ Surveyed on 9 December 2026.
 
 EuroHPC lists awarded projects at
 [eurohpc-ju.europa.eu/results/awarded-projects_en](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en):
-496 projects on that day, 10 per page, `?page=0` to `?page=49`.
+497 entries on that day (496 projects: one award is published twice), 10 per page, `?page=0` to `?page=49`.
 
 The listing covers these access modes only:
 
@@ -53,7 +53,8 @@ hours" covers the peer-reviewed modes only, and must say so.
 The listing's filters (`?f[0]=access_mode_access_mode:162`, etc.) return
 "403 – Disallowed by robots.txt" to scripts. We do not work around this. Consequence: access mode, call
 cut-off and AI sectors are known only for awards that were in the feed when it was read. The dataset is
-built so the feed is read on every run (weekly), so these fields fill in for all new awards from now on.
+built so the feed is read on every run (Mondays, from `.github/workflows/update.yml`), so these fields fill
+in for new awards from now on.
 
 ## Mapping to `data/awards.csv`
 
@@ -69,12 +70,22 @@ built so the feed is read on every run (weekly), so these fields fill in for all
 | `access_mode`, `call_cut_off`, `domain`, `sectors` | RSS feed when available, matched on the full page path, else empty |
 
 Gaps: no access mode for most historical awards; resources are in three different units, so totals are
-always reported per unit, never summed across units. An award published twice (`<slug>_en` and
+always reported per unit, never summed across units; node hours are split into GPU and CPU partitions. An award published twice (`<slug>_en` and
 `<slug>-0_en`, same title, system, amount and PI) is kept once.
 
 ## Politeness
 
 - Respect robots.txt and the site's refusal of filtered URLs.
-- Generic `User-Agent: hpc-gpu-checker`, 3 s between requests, back off on 429/503.
+- Generic `User-Agent: hpc-gpu-checker`, 6 s between requests (`--pause`), back off on 429/503 and network
+  errors; a page that still fails is retried once after 2 minutes, then skipped until the next run.
 - About 550 requests for a full crawl (50 listing pages + ~500 project pages); later runs fetch only
-  projects not yet in `data/awards.csv`.
+  projects not yet in `data/awards.csv`. `data/awards_crawled.txt` holds the date of the last crawl.
+
+## Known anomalies in the source
+
+Kept as published, because the dataset copies EuroHPC and does not correct it:
+
+- *Scandinavian Language Models* (`scandinavian-language-models_en`) lists 50,000,000 node hours on
+  Leonardo Booster, more than the whole partition delivers in a year. Probably a unit or typing error on
+  the page; it dominates node-hour totals for Sweden and Leonardo Booster.
+- 13 project pages give no awarded amount; their `resources` cell is empty.

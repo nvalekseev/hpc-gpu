@@ -48,6 +48,9 @@ def build_parser() -> argparse.ArgumentParser:
     issues = sub.add_parser("issues", help="open or comment on GitHub issues from a check report")
     issues.add_argument("--report", type=Path, required=True, help="JSON report written by `check`")
 
+    review = sub.add_parser("review", help="keep one GitHub issue listing the routes data warnings")
+    common(review)
+
     return parser
 
 
@@ -115,12 +118,15 @@ def cmd_analyse(root: Path, today: date) -> int:
     overrides = load_overrides(root / "data" / "org_types.csv")
     rows = merge(read_rows(csv_path), [], {}, overrides, load_aliases(root / "data" / "org_aliases.csv"))
     write_rows(csv_path, rows)
-    for path in write_analyses(rows, root / "analyses", crawled_on=today):
+    crawled = root / "data" / "awards_crawled.txt"
+    # the date of the last crawl, so a later re-analysis does not claim fresh data
+    crawled_on = date.fromisoformat(read_text(crawled).strip()) if crawled.exists() else today
+    for path in write_analyses(rows, root / "analyses", crawled_on=crawled_on):
         print(f"wrote {path.relative_to(root).as_posix()}")
     return 0
 
 
-def cmd_awards(root: Path, pause: float, max_projects: int | None) -> int:
+def cmd_awards(root: Path, pause: float, max_projects: int | None, today: date) -> int:
     from collections import Counter
 
     from eugpu.awards.dataset import crawl, merge, read_rows, write_rows
@@ -144,6 +150,7 @@ def cmd_awards(root: Path, pause: float, max_projects: int | None) -> int:
         feed = {}
     rows = merge(existing, new_rows, feed, overrides, aliases)
     write_rows(csv_path, rows)
+    write_text(root / "data" / "awards_crawled.txt", f"{today.isoformat()}\n")
     print(f"{len(new_rows)} new project(s); {len(rows)} in data/awards.csv")
 
     unknown = Counter(r["organisation"] for r in rows if r["org_type"] == "unknown" and r["organisation"])
@@ -157,9 +164,20 @@ def cmd_awards(root: Path, pause: float, max_projects: int | None) -> int:
 def cmd_issues(report: Path) -> int:
     data = json.loads(read_text(report))
     actions = issuer.issue_actions(data, issuer.open_source_issues())
-    issuer.run_actions(actions)
-    print(f"{len(actions)} issue action(s)")
-    return 0
+    failures = issuer.run_actions(actions)
+    print(f"{len(actions) - len(failures)} of {len(actions)} issue action(s) done")
+    return 1 if failures else 0
+
+
+def cmd_review(root: Path, today: date) -> int:
+    rf = load_routes(root / "data" / "routes.yaml")
+    warnings = route_warnings(rf, today)
+    action = issuer.review_action(warnings, issuer.open_source_issues(issuer.REVIEW_LABEL))
+    if action is None:
+        print("no warnings, no open review issue")
+        return 0
+    failures = issuer.run_actions([action], label=issuer.REVIEW_LABEL)
+    return 1 if failures else 0
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -176,10 +194,12 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "awards":
             if args.analyse:
                 return cmd_analyse(args.root, today)
-            return cmd_awards(args.root, args.pause, args.max_projects)
+            return cmd_awards(args.root, args.pause, args.max_projects, today)
         if args.command == "issues":
             return cmd_issues(args.report)
-    except (RoutesError, SourcesError, MarkerError, OrgTypesError) as exc:
+        if args.command == "review":
+            return cmd_review(args.root, today)
+    except (RoutesError, SourcesError, MarkerError, OrgTypesError, issuer.GhError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
     return 2

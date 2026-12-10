@@ -189,3 +189,15 @@ def test_next_cutoff_dash_after_call_ended(valid_routes_data, write_yaml):
     valid_routes_data["routes"][0].update(cutoffs=["2026-11-01"], call_closes="2026-11-30")
     route = load_routes(write_yaml(valid_routes_data)).routes[0]
     assert next_cutoff_cell(route, TODAY) == "—"
+
+
+def test_table_flags_stale_rows(valid_routes_data, write_yaml):
+    valid_routes_data["routes"][0]["verified"] = "2026-10-01"
+    rf = load_routes(write_yaml(valid_routes_data))
+    table = render_table(rf, TODAY)
+    assert "not re-checked for more than 30 days" in table and "Test EU Open Route" in table.split("not re-checked")[1]
+
+
+def test_table_has_no_stale_note_when_fresh(fixtures_dir):
+    rf = load_routes(fixtures_dir / "routes_valid.yaml")
+    assert "not re-checked" not in render_table(rf, TODAY)

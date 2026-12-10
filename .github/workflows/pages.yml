@@ -1,7 +1,7 @@
 name: Publish calendar
 
-# Builds public/cutoffs.ics and serves it on GitHub Pages.
-# GitHub Pages needs a public repository on the free plan, so the job is skipped while the repo is private.
+# Builds public/cutoffs.ics and serves it on GitHub Pages: https://nvalekseev.github.io/hpc-gpu/cutoffs.ics
+# GitHub Pages needs a public repository on the free plan; the job is skipped if the repo is made private.
 
 on:
   push:
@@ -9,6 +9,7 @@ on:
     paths:
       - "data/routes.yaml"
       - "src/**"
+      - "pyproject.toml"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

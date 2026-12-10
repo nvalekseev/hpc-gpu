@@ -24,7 +24,9 @@ Ask only what you need, at most five questions in one message, and skip anything
 
 ## 2. Read the data
 
-Read `data/routes.yaml`. For each route use `status`, `status_note`, `cutoffs`, `cutoff_time`,
+Read `data/routes.yaml`. If it is not in the current directory (the skill was copied elsewhere), read the
+published copy at https://raw.githubusercontent.com/nvalekseev/hpc-gpu/main/data/routes.yaml instead.
+For each route use `status`, `status_note`, `cutoffs`, `cutoff_time`,
 `call_closes`, `gpu_hours`, `duration`, `time_to_access`, `eligibility`, `audience`, `url` and `verified`.
 
 - Work out the next cut-off from today's date: the first date in `cutoffs` on or after today, else
@@ -41,14 +43,20 @@ reason each. General rules, always confirmed against the route's `eligibility` t
 - **Companies with an AI project** look at the AI Factories industrial modes:
   `eurohpc-aif-playground` (entry level, small, fast), `eurohpc-aif-fast-lane` (up to 50,000 GPU hours,
   short projects, HPC experience expected), `eurohpc-aif-large-scale` (over 50,000 GPU hours, peer reviewed,
-  cut-offs). These are free of charge for AI SMEs and startups for innovation; for larger companies, tell
-  them to check the call page for the commercial terms.
+  cut-offs). Under the AI Factories Terms of Reference access is free for eligible companies established in
+  the EU or an associated country, but only SMEs and startups may use the results commercially; results
+  must be published (confidential parts excepted) and a final report is due 3 months after the allocation.
+  The hosting AI Factory's own terms prevail where they differ, so tell larger companies to check them.
 - **Researchers and public bodies** look at `eurohpc-ai-for-science` for AI work, and at
   `eurohpc-regular` / `eurohpc-extreme-scale` for very large allocations. `eurohpc-development` and
   `eurohpc-benchmark` are for porting, optimising and scaling tests before a big proposal.
 - **A company inside an EU-funded R&I project** may use `eurohpc-ai-for-science`.
-- **National schemes** only apply to organisations in that country: in Italy `it-it4lia` (companies) and
-  `it-iscra` (PI at an Italian research institution); in Portugal `pt-inovia` (pre-commercial, non-profit
+- **A company with non-AI work** (simulation, CFD, materials, engineering) is not served by the AI Factory
+  modes: point it to the industry track of `eurohpc-regular` or `eurohpc-extreme-scale`, with
+  `eurohpc-development` or `eurohpc-benchmark` first to port and scale the code.
+- **National schemes** only apply to organisations in that country: in Italy `it-it4lia` (startups and
+  MSMEs with an operational unit in Italy; free as State aid), `it-iscra` (Class B and D calls) and
+  `it-iscra-class-c` (monthly, small projects), both for a PI at an Italian research institution; in Portugal `pt-inovia` (pre-commercial, non-profit
   purposes only).
 - Size: compare their GPU hours with `gpu_hours`. Over 50,000 GPU hours rules out Fast Lane; a first test
   of a few thousand hours points to Playground or a national scheme.

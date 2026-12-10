@@ -108,19 +108,24 @@ def parse_amount(text: str) -> int | None:
 
 
 def normalize_unit(unit: str) -> str:
+    """Name a unit by what it counts: 'GPU node hours' are node hours, 'GPU hours' are GPU hours."""
     unit = " ".join(unit.replace("-", " ").split())
-    for prefix, name in (("gpu", "GPU hours"), ("node", "node hours"), ("core", "core hours")):
-        if unit.lower().startswith(prefix):
+    low = unit.lower()
+    for word, name in (("node", "node hours"), ("core", "core hours"), ("gpu", "GPU hours")):
+        if word in low:
             return name
     return unit
 
 
-PARTITIONS = [
-    "Leonardo Booster", "Leonardo DCGP", "LUMI-G", "LUMI-C", "MareNostrum 5 ACC", "MareNostrum 5 GPP",
-    "MeluXina GPU", "MeluXina CPU", "MeluXina FPGA", "MeluXina", "Vega CPU", "Vega GPU", "Karolina CPU",
-    "Karolina GPU", "Discoverer CPU", "Discoverer GPU", "Deucalion ARM", "Deucalion x86", "Deucalion GPU",
-    "JUPITER Booster", "Arrhenius GPU", "Daedalus GPU", "Alice Recoque",
+GPU_PARTITIONS = [
+    "Leonardo Booster", "LUMI-G", "MareNostrum 5 ACC", "MeluXina GPU", "Vega GPU", "Karolina GPU",
+    "Discoverer GPU", "Deucalion GPU", "JUPITER Booster", "Arrhenius GPU", "Daedalus GPU",
 ]
+CPU_PARTITIONS = [
+    "Leonardo DCGP", "LUMI-C", "MareNostrum 5 GPP", "MeluXina CPU", "Vega CPU", "Karolina CPU",
+    "Discoverer CPU", "Deucalion ARM", "Deucalion x86",
+]
+PARTITIONS = GPU_PARTITIONS + CPU_PARTITIONS + ["MeluXina FPGA", "MeluXina", "Alice Recoque"]
 
 
 def _partition_key(name: str) -> str:
@@ -183,6 +188,18 @@ def split_org_line(line: str, has_pi: bool) -> tuple[str | None, str | None, str
     return None, ", ".join(parts), country
 
 
+_PERSON_WORD = re.compile(r"^(?:[A-ZÀ-Ý][\w'’.-]*|[a-z]{1,3})$")  # "Jane", "O'Neil", "J.", "van", "de"
+_ORG_WORD = re.compile(r"univers|institu|cent(?:er|re|ro)|labor|\blab\b|national|school|college|academy|foundation|"
+                       r"hospital|company|gmbh|s\.p\.a|ltd|inc\b|\bag\b|\bsa\b", re.IGNORECASE)
+
+
+def names_a_person(entry: str) -> bool:
+    parts = [p.strip() for p in entry.split(",")]
+    words = parts[0].split()
+    return (len(parts) >= 3 and 2 <= len(words) <= 4 and not _ORG_WORD.search(parts[0])
+            and all(_PERSON_WORD.match(w) for w in words) and words[0][0].isupper())
+
+
 def parse_project(html: bytes | str) -> ProjectFacts:
     soup = BeautifulSoup(html, "html.parser")
     facts = ProjectFacts()
@@ -215,7 +232,9 @@ def parse_project(html: bytes | str) -> ProjectFacts:
             lines = [_text(item)]
         has_pi = "Investigator" in label
         entries = [part for line in lines for part in line.split(";") if part.strip()]
-        parsed = [split_org_line(entry, has_pi and i == 0) for i, entry in enumerate(entries)]
+        # the first entry names the PI; a later "Name, Organisation, Country" names a co-PI
+        parsed = [split_org_line(entry, has_pi and (i == 0 or names_a_person(entry)))
+                  for i, entry in enumerate(entries)]
         parsed = [p for p in parsed if p[1] or p[2]]
         if parsed:
             facts.pi, facts.organisation, facts.country = parsed[0]

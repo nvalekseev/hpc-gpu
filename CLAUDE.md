@@ -30,13 +30,14 @@ python -m eugpu build --check    # CI: README in sync with data
 python -m eugpu check --report report.json   # compare watched pages with data/snapshots/
 python -m eugpu awards           # add new EuroHPC awarded projects to data/awards.csv
 python -m eugpu awards --analyse # rewrite analyses/*.md
+python -m eugpu review           # keep the "Routes need a review" issue current (needs gh)
 ```
 
 ## Layout
 
 - `src/eugpu/`: `routes.py`, `sources.py` (schemas), `render.py` (README), `calendar.py`, `links.py`,
   `check.py` (page snapshots), `issues.py` (GitHub issues via `gh`), `awards/` (crawler, parsers, analyses)
-- `data/`: `routes.yaml`, `sources.yaml`, `snapshots/`, `awards.csv`, `org_types.csv`, `org_aliases.csv`
-- `.github/workflows/`: `ci.yml`, `pages.yml` (skipped while the repo is private), `update.yml` (daily
-  build, Monday page check)
+- `data/`: `routes.yaml`, `sources.yaml`, `snapshots/`, `awards.csv`, `awards_crawled.txt`, `org_types.csv`, `org_aliases.csv`
+- `.github/workflows/`: `ci.yml`, `pages.yml` (calendar feed on GitHub Pages), `update.yml` (daily build
+  and review issue; Mondays: page check and new awards)
 - Plan and progress: `docs/plans/`

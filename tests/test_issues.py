@@ -1,6 +1,6 @@
 import pytest
 
-from eugpu.issues import MAX_BODY_CHARS, IssueAction, issue_actions, issue_body
+from eugpu.issues import FOOTER, MAX_BODY_CHARS, IssueAction, issue_actions, issue_body
 
 
 def result(outcome, source_id="eurohpc-aif-fast-lane", diff=None, error=None):
@@ -64,7 +64,41 @@ def test_quiet_outcomes(outcome):
 def test_body_stays_under_github_limit():
     body = issue_body(result("changed", diff="+" + "x" * 100_000))
     assert len(body) <= MAX_BODY_CHARS < 65_536
-    assert body.rstrip().endswith("```") or "truncated" in body
+    assert "diff truncated" in body
+    assert body.rstrip().endswith(FOOTER)
+    fence = "\n```\n"
+    assert fence in body[body.index("diff truncated"):]  # the code block is closed after truncation
+
+
+def test_truncation_cuts_at_a_line_end():
+    diff = "\n".join("+" + "y" * 99 for _ in range(1000))
+    body = issue_body(result("changed", diff=diff))
+    kept = body.split("```diff\n", 1)[1].split("\n... diff truncated", 1)[0]
+    assert all(len(line) == 100 for line in kept.split("\n"))
+
+
+def test_backticks_in_the_page_do_not_close_the_block():
+    body = issue_body(result("changed", diff="-old\n+use ```code``` here"))
+    assert "````diff" in body and body.count("````") == 2
+
+
+def test_run_actions_reports_gh_errors_and_keeps_going(tmp_path):
+    from eugpu.issues import GhError, run_actions
+
+    calls = []
+
+    def gh(*args):
+        calls.append(args)
+        if args[1] == "create":
+            raise GhError("gh issue create: HTTP 401: Bad credentials")
+        return ""
+
+    actions = [IssueAction("create", "Source changed: a", "body"), IssueAction("comment", "Source changed: b", "body", 7)]
+    failures = run_actions(actions, gh=gh)
+    assert len(calls) == 2
+    assert failures == ["gh issue create: HTTP 401: Bad credentials"]
+    body_files = [a[a.index("--body-file") + 1] for a in calls]
+    assert not any(__import__("os").path.exists(f) for f in body_files)  # temp files removed
 
 
 def test_several_results():
@@ -77,3 +111,36 @@ def test_several_results():
         [],
     )
     assert [a.title for a in actions] == ["Source changed: a", "Source unreachable: c"]
+
+
+def test_review_issue_created_from_warnings():
+    from eugpu.issues import REVIEW_TITLE, review_action
+
+    action = review_action(["a: last verified 2026-10-01, more than 30 days ago"], open_issues=[])
+    assert (action.kind, action.title) == ("create", REVIEW_TITLE)
+    assert "- a: last verified 2026-10-01" in action.body
+
+
+def test_review_issue_edited_not_commented_daily():
+    from eugpu.issues import REVIEW_TITLE, review_action
+
+    action = review_action(["a: stale"], open_issues=[{"number": 9, "title": REVIEW_TITLE}])
+    assert (action.kind, action.number) == ("edit", 9)
+
+
+def test_review_issue_closed_when_all_clear():
+    from eugpu.issues import REVIEW_TITLE, review_action
+
+    action = review_action([], open_issues=[{"number": 9, "title": REVIEW_TITLE}])
+    assert (action.kind, action.number) == ("close", 9)
+    assert review_action([], open_issues=[]) is None
+
+
+def test_run_actions_edit_and_close():
+    from eugpu.issues import run_actions
+
+    calls = []
+    run_actions([IssueAction("edit", "t", "body", 9), IssueAction("close", "t", "All clear.", 9)],
+                gh=lambda *a: calls.append(a) or "")
+    assert calls[0][:3] == ("issue", "edit", "9") and "--body-file" in calls[0]
+    assert calls[1][:3] == ("issue", "close", "9") and "--comment" in calls[1]

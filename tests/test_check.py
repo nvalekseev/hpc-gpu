@@ -227,3 +227,43 @@ def test_bad_selector_is_reported_not_raised(tmp_path):
     result = check_source(bad, fetch_from("original"), tmp_path)
     assert result.outcome == "selector-missing"
     assert "main[" in result.error
+
+
+@pytest.mark.parametrize(
+    "error",
+    [urllib.error.URLError("temporary failure in name resolution"), TimeoutError("timed out"),
+     ConnectionResetError("reset by peer")],
+)
+def test_network_blips_are_retried(error):
+    slept = []
+    opener = scripted_opener(error, b"ok")
+    assert fetch_with_retry(URL, opener=opener, sleep=slept.append) == b"ok"
+    assert slept == [10.0]
+
+
+def test_network_error_raised_after_retries():
+    opener = scripted_opener(*[TimeoutError("timed out")] * 4)
+    with pytest.raises(TimeoutError):
+        fetch_with_retry(URL, opener=opener, sleep=lambda s: None)
+    assert len(opener.calls) == 4
+
+
+def test_negative_retry_after_does_not_crash():
+    slept = []
+    fetch_with_retry(URL, opener=scripted_opener(http_error(429, "-1"), b"ok"), sleep=slept.append)
+    assert slept == [0.0]
+
+
+def test_images_are_recorded_by_address():
+    html = """<main><p>The systems are:</p>
+      <div><img alt="Systems for Playground" src="https://x.eu/files/2026-09/Systems%20v2.png?itok=abc"></div>
+      <iframe title="Cookie widget" src="https://consent.example/"></iframe><p>Footnote</p></main>"""
+    text = normalize(html, "main", [])
+    assert text == "The systems are:\n[image: Systems for Playground /files/2026-09/Systems%20v2.png]\nFootnote\n"
+
+
+def test_new_image_version_is_a_change():
+    old = '<main><img alt="T" src="/f/2026-09/t%20v2.png?itok=a"></main>'
+    new = '<main><img alt="T" src="/f/2026-12/t%20v3.png?itok=b"></main>'
+    assert normalize(old, "main", []) != normalize(new, "main", [])
+    assert normalize(old, "main", []) == normalize(old.replace("itok=a", "itok=z"), "main", [])

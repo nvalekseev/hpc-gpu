@@ -22,6 +22,7 @@ Upon successfully passing the above steps, applications will be granted access t
 Academia and public sector users should target the AI for Science and Collaborative EU projects access mode.
 AI Factories Systems
 The supercomputer systems and their services provided for the Playground Access call by EuroHPC Hosting Entities are:
+[image: EuroHPC systems available for Playground Access /sites/default/files/styles/embed_large/public/2026-09/Systems%20available%20for%20AI%20Playground%20Access%20v2.png]
 (*The above EuroHPC systems are sorted in order to show the last available system that entered production. **Resources in the table are displayed in GPU hours .)
 Update: MareNostrum5 ACC, MeluXina GPU, Discoverer GPU and Jupiter Booster are currently unavailable for Playground Access due to high demand.
 Please note that the availability of certain partitions may be limited at the time of your application due to high demand. If the targeted partition is unavailable, we recommend selecting from those that are accessible.

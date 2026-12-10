@@ -6,17 +6,31 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from eugpu.awards.parse import LISTING_URL
+from eugpu.awards.parse import CPU_PARTITIONS, GPU_PARTITIONS, LISTING_URL
 
 NOT_STATED = "(not stated)"
 COMPANY_TYPES = ("company", "startup", "sme")
+
+
+_KIND = {**{p: "GPU" for p in GPU_PARTITIONS}, **{p: "CPU" for p in CPU_PARTITIONS}}
+
+
+def _unit_label(row) -> str:
+    """Node hours are kept apart by partition kind: a GPU node hour is worth far more than a CPU one."""
+    unit = row["resource_unit"]
+    if unit != "node hours":
+        return unit
+    kinds = {_KIND.get(p) for p in row["partition"].split(" / ")}
+    if len(kinds) == 1 and None not in kinds:
+        return f"{kinds.pop()} node hours"
+    return "node hours (mixed or unknown)"
 
 
 def _units(rows) -> dict[str, int]:
     totals: dict[str, int] = defaultdict(int)
     for r in rows:
         if r["resources"].isdigit() and r["resource_unit"]:
-            totals[r["resource_unit"]] += int(r["resources"])
+            totals[_unit_label(r)] += int(r["resources"])
     return dict(totals)
 
 
@@ -80,7 +94,8 @@ def _header(title: str, rows, crawled_on: date) -> list[str]:
         "",
         "Coverage: peer-reviewed access modes only (Regular, Extreme Scale, AI & Data-Intensive, AI for Science, "
         "AI Large Scale). Playground, Fast Lane, Development and Benchmark awards are not published. Resources "
-        "come in different units (node, core, GPU hours) and are never added across units. Organisation types "
+        "come in different units (node, core, GPU hours) and are never added across units; node hours are "
+        "kept apart for GPU and CPU partitions, because a GPU node hour is worth far more than a CPU one. Organisation types "
         "come from names and a hand-kept list; `unknown` means not classified yet. Access mode is known only for "
         "awards seen in the EuroHPC feed.",
         "",
@@ -116,7 +131,8 @@ def write_analyses(rows, out_dir: Path, crawled_on: date) -> list[Path]:
 
     italian = italy_projects(rows)
     italy = _header("Who got EuroHPC hours in Italy", rows, crawled_on)
-    italy += [f"{len(italian)} projects led from Italy.", "", "## By organisation type", ""]
+    italy += [f"{len(italian)} projects whose lead organisation is in Italy (partners elsewhere are not counted).",
+              "", "## By organisation type", ""]
     italy += _grouped_table("Type", by_org_type(rows, "Italy"))
     italy += ["## Projects", ""]
     italy += _table(

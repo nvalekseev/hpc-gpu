@@ -22,6 +22,7 @@ The Large Access call is continuously open with predefined cut-off dates (two pe
 Academia and public sector users should target the AI for Science and Collaborative EU projects access mode.
 AI Factories Systems
 The supercomputer systems and their services provided for the Fast Lane Access call by EuroHPC Hosting Entities are:
+[image: EuroHPC systems available for Large Scale Access /sites/default/files/styles/embed_large/public/2026-06/Systems%20available%20for%20AI%20Large%20Scale%20Access%20v4_0.png]
 (*The above EuroHPC systems are sorted in order to show the last available system that entered production. **Maximum resources available per month. ***Maximum and minimum resources available per proposal, overall.) All resources in the table are displayed in GPU hours .
 Update: Due to exceptionally high demand, Leonardo Booster and LUMI-G are unavailable for new allocations.
 Please note that the availability of certain partitions may be limited at the time of your application due to high demand. If the targeted partition is unavailable, we recommend selecting from those that are accessible.

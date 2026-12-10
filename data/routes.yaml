@@ -11,7 +11,7 @@ routes:
     provider: EuroHPC JU
     scope: EU
     audience: [startup, sme, industry]
-    eligibility: "Industry users, new or entry level; free of charge for AI SMEs and startups for innovation"
+    eligibility: "Industry users, new or entry level; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially"
     gpu_hours: "small allocations (per-system limits on the call page)"
     duration: "1, 2 or 3 months"
     time_to_access: "within 2 working days"
@@ -20,14 +20,14 @@ routes:
     status_note: "MareNostrum 5 ACC, MeluXina GPU, Discoverer GPU and JUPITER Booster unavailable due to demand"
     machines: [single system per application]
     url: https://eurohpc-ju.europa.eu/playground-access-ai-factories_en
-    verified: 2026-12-09
+    verified: 2026-12-10
 
   - id: eurohpc-aif-fast-lane
     name: AI Factories Fast Lane
     provider: EuroHPC JU
     scope: EU
     audience: [startup, sme, industry]
-    eligibility: "Industry users familiar with HPC; free of charge for AI SMEs and startups for innovation"
+    eligibility: "Industry users familiar with HPC; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially"
     gpu_hours: "up to 50,000"
     duration: "1, 2 or 3 months"
     time_to_access: "within 4 working days"
@@ -35,14 +35,14 @@ routes:
     status: open
     status_note: "MareNostrum 5 ACC, JUPITER Booster, Arrhenius GPU, MeluXina GPU and Discoverer GPU unavailable due to demand"
     url: https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en
-    verified: 2026-12-09
+    verified: 2026-12-10
 
   - id: eurohpc-aif-large-scale
     name: AI Factories Large Scale
     provider: EuroHPC JU
     scope: EU
     audience: [startup, sme, industry]
-    eligibility: "Industry users with high-impact AI work; peer reviewed; free of charge for AI SMEs and startups for innovation"
+    eligibility: "Industry users with high-impact AI work; peer reviewed; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially"
     gpu_hours: "over 50,000"
     duration: "3, 6 or 12 months"
     time_to_access: "within 10 working days of the cut-off"
@@ -54,7 +54,7 @@ routes:
               2026-09-30, 2026-10-15, 2026-10-30, 2026-11-13, 2026-11-30, 2026-12-15, 2027-01-04]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en
-    verified: 2026-12-09
+    verified: 2026-12-10
 
   # --- EuroHPC: science, public sector and EU-funded projects --------------------------------
   - id: eurohpc-ai-for-science
@@ -81,6 +81,7 @@ routes:
     eligibility: "Code, algorithm and AI-method development before applying for Regular or Extreme Scale"
     gpu_hours: "small number of node hours"
     duration: "1 year"
+    time_to_access: "up to 2-3 weeks after submission"
     cost: free
     status: open
     status_note: "monthly cut-offs; first come, first served within the monthly quota"
@@ -88,7 +89,7 @@ routes:
               2026-09-01, 2026-10-01, 2026-11-01, 2026-12-01]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en
-    verified: 2026-12-09
+    verified: 2026-12-10
 
   - id: eurohpc-benchmark
     name: EuroHPC Benchmark Access
@@ -98,6 +99,7 @@ routes:
     eligibility: "Scalability tests and AI application tests ahead of a Regular or Extreme Scale proposal"
     gpu_hours: "limited number of node hours"
     duration: "up to 3 months"
+    time_to_access: "up to 2-3 weeks after submission"
     cost: free
     status: open
     status_note: "monthly cut-offs; first come, first served within the monthly quota"
@@ -105,7 +107,7 @@ routes:
               2026-08-01, 2026-09-01, 2026-10-01, 2026-11-01, 2026-12-01]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en
-    verified: 2026-12-09
+    verified: 2026-12-10
 
   - id: eurohpc-regular
     name: EuroHPC Regular Access
@@ -143,36 +145,62 @@ routes:
 
   # --- National schemes -------------------------------------------------------------------------
   - id: it-it4lia
-    name: IT4LIA AI Factory access
+    name: IT4LIA AI Factory call (startups and MSMEs)
     provider: IT4LIA AI Factory (Cineca, Bologna)
     scope: IT
-    audience: [startup, sme, industry]
-    eligibility: "Companies, SMEs and startups with an AI project; starts with an orientation call with IT4LIA experts"
-    gpu_hours: "from 1,500"
-    duration: "1 to 12 months"
+    audience: [startup, sme]
+    eligibility: "Startups and MSMEs; a company based outside Italy needs an operational unit in Italy; free, granted as State aid (GBER or De Minimis)"
+    gpu_hours: "TRY 1,500; MEDIUM 10,000; LARGE 30,000 to 155,000 GPU hours"
+    duration: "TRY 3, MEDIUM 6, LARGE 12 months"
+    time_to_access: "TRY and MEDIUM first come, first served"
     cost: free
     status: open
-    machines: [Leonardo, LISA, GAIA]
-    url: https://it4lia-aifactory.eu/access-to-hpc-power/
-    verified: 2026-12-09
+    status_note: "applications since 16 Nov 2026, no closing date; LARGE evaluated monthly"
+    # LARGE cut-off: "submitted by 12:00 noon on the first Thursday of the month" (the page gives the rule)
+    cutoffs: [2027-01-07, 2027-02-04, 2027-03-04, 2027-04-01, 2027-05-06, 2027-06-03, 2027-07-01,
+              2027-08-05, 2027-09-02, 2027-10-07, 2027-11-04, 2027-12-02]
+    cutoff_time: "12:00 (time zone not stated)"
+    # machines named on the IT4LIA home page, https://it4lia-aifactory.eu/
+    machines: [Leonardo, LISA, GAIA, MEGARIDE]
+    url: https://it4lia-aifactory.eu/call-for-access-to-it4lia-ai-factory-services/
+    verified: 2026-12-10
 
   - id: it-iscra
-    name: ISCRA (Class B and D calls; Class C monthly)
+    name: ISCRA Class B and D calls
     provider: Cineca
     scope: IT
     audience: [academia]
     eligibility: "Researchers affiliated to an Italian research organisation; PI at an Italian institution"
     gpu_hours: "depends on project class (sizes on the Cineca ISCRA pages)"
     duration: "depends on project class"
-    time_to_access: "Class B/D accounts six months after the call deadline; Class C within 45 days of its cut-off"
+    time_to_access: "accounts six months after the call deadline"
     cost: free
     status: open
-    status_note: "Class B/D call open 7 Dec 2026 to 21 Jan 2027; Class C cut-off on the 15th of each month except August and December"
+    status_note: "call open 7 Dec 2026 to 21 Jan 2027; next call 24 May to 18 Jun 2027"
     cutoffs: [2027-01-21, 2027-06-18]
-    cutoff_time: "23:59"
+    cutoff_time: "23:59 (time zone not stated)"
     machines: [Leonardo, Galileo100]
     url: https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/
-    verified: 2026-12-09
+    verified: 2026-12-10
+
+  - id: it-iscra-class-c
+    name: ISCRA Class C (monthly)
+    provider: Cineca
+    scope: IT
+    audience: [academia]
+    eligibility: "Researchers affiliated to an Italian research organisation; PI at an Italian institution"
+    gpu_hours: "Class C size (on the Cineca ISCRA pages)"
+    duration: "depends on project class"
+    time_to_access: "within 45 days of the cut-off"
+    cost: free
+    status: open
+    status_note: "continuous submission; cut-off on the 15th of each month except August and December"
+    # the page gives the rule, not a list: the 15th of each month, excluding August and December
+    cutoffs: [2027-01-15, 2027-02-15, 2027-03-15, 2027-04-15, 2027-05-15, 2027-06-15, 2027-07-15,
+              2027-09-15, 2027-10-15, 2027-11-15]
+    machines: [Leonardo, Galileo100]
+    url: https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/
+    verified: 2026-12-10
 
   - id: pt-inovia
     name: InovIA vouchers

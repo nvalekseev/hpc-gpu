@@ -247,3 +247,23 @@ def test_resource_label_variants(label):
             '</div>186,484 / 3,505</div>')
     facts = parse_project(html)
     assert (facts.resources, facts.resource_unit) == (189989, "node hours")
+
+
+@pytest.mark.parametrize(
+    "raw, expected",
+    [("GPU node hours", "node hours"), ("Node hours (GPU)", "node hours"), ("GPU-hours", "GPU hours"),
+     ("GPU core hours", "core hours"), ("core-hours", "core hours"), ("TB", "TB")],
+)
+def test_unit_names_by_what_is_counted(raw, expected):
+    from eugpu.awards.parse import normalize_unit
+
+    assert normalize_unit(raw) == expected
+
+
+def test_co_pi_name_is_not_an_organisation():
+    html = """<main><details class="ecl-accordion__item"><summary>Principal Investigator(s)</summary>
+      <p>Jane Doe, University of Oslo, Norway; John Roe, KTH Royal Institute of Technology, Sweden;
+      Gran Sasso Science Institute, Italy</p></details></main>"""
+    p = parse_project(html)
+    assert (p.pi, p.organisation) == ("Jane Doe", "University of Oslo")
+    assert p.other_organisations == ["KTH Royal Institute of Technology", "Gran Sasso Science Institute"]

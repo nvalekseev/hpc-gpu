@@ -14,6 +14,7 @@ from eugpu.awards.parse import (
     LISTING_URL,
     FeedFacts,
     is_country,
+    names_a_person,
     normalize_country,
     normalize_partition,
     normalize_unit,
@@ -185,6 +186,8 @@ def clean_row(row: dict[str, str]) -> dict[str, str]:
     if row["partition"]:
         row["partition"] = normalize_partition(row["partition"])
     others = [o.strip() for o in row["other_organisations"].split(";")]
+    # "Name, Organisation": a co-PI read as a partner by an earlier parser
+    others = [o.split(",", 1)[1].strip() if "," in o and names_a_person(o + ", -") else o for o in others]
     row["other_organisations"] = "; ".join(o for o in others if o)
     return row
 

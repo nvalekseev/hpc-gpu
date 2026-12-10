@@ -51,12 +51,18 @@ sources:
     selector: "main"
     routes: [it-it4lia]
 
+  - id: it4lia-call
+    url: https://it4lia-aifactory.eu/call-for-access-to-it4lia-ai-factory-services/
+    selector: "main"
+    routes: [it-it4lia]
+
   - id: cineca-iscra-calendar
     url: https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/
     selector: "#main-content section.white-bg"
-    routes: [it-iscra]
+    routes: [it-iscra, it-iscra-class-c]
 
   - id: fct-inovia
     url: https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/
     selector: ".single-program__content"
     routes: [pt-inovia]
+    ignore: ['^\[image: (Facebook|Twitter|LinkedIn|link) /wp-content/themes/']  # share buttons

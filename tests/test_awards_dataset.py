@@ -300,3 +300,12 @@ def test_merge_keeps_same_title_with_different_awards():
     a = {**dict.fromkeys(COLUMNS, ""), "url": BASE_URL + "/x_en", "title": "Plasma", "resources": "140000"}
     b = {**a, "url": BASE_URL + "/results/awarded-projects/x_en", "resources": "37000000"}
     assert len(merge([a, b], [], {}, {})) == 2
+
+
+def test_clean_row_drops_co_pi_names_from_partners():
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), "other_organisations": "Ludwig Schmidt, LAION; Brookhaven National Lab, Riken"}
+    clean_row(r)
+    assert r["other_organisations"] == "LAION; Brookhaven National Lab, Riken"
+    assert clean_row(dict(r)) == r

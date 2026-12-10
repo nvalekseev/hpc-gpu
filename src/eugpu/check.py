@@ -7,6 +7,7 @@ import json
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -47,6 +48,14 @@ class CheckResult:
     error: str | None = None
 
 
+def _image(el: Tag) -> str:
+    # tables are sometimes published as pictures: record the address without host and cache-busting
+    # query, so a new version of the picture shows as a change
+    path = urllib.parse.urlsplit(el.get("src") or "").path
+    label = " ".join((el.get("alt") or "").split())
+    return f"[image: {label} {path}]" if label else f"[image: {path}]"
+
+
 def normalize(html: bytes | str, selector: str, ignore: Iterable[str]) -> str:
     """Text of the selected block: one line per block element, whitespace collapsed."""
     soup = BeautifulSoup(html, "html.parser")
@@ -74,6 +83,9 @@ def normalize(html: bytes | str, selector: str, ignore: Iterable[str]) -> str:
                     continue
                 if child.name == "br":
                     flush()
+                elif child.name == "img":
+                    flush()
+                    lines.append(_image(child))
                 elif child.name in BLOCK_TAGS:
                     flush()
                     walk(child)
@@ -103,7 +115,8 @@ def _open(url: str) -> bytes:  # pragma: no cover - network
 
 
 def fetch_with_retry(url: str, opener: Fetch = _open, sleep: Callable[[float], None] = time.sleep) -> bytes:
-    """Fetch, retrying on 429/503 (rate limits) with Retry-After or exponential backoff."""
+    """Fetch, retrying on 429/503 (rate limits, with Retry-After) and on network blips (timeouts,
+    resets, DNS) with exponential backoff. Other HTTP errors (404, 403) are raised at once."""
     for attempt in range(RETRIES + 1):
         try:
             return opener(url)
@@ -113,9 +126,13 @@ def fetch_with_retry(url: str, opener: Fetch = _open, sleep: Callable[[float], N
             retry_after = exc.headers.get("Retry-After") if exc.headers else None
             try:
                 wait = float(retry_after) if retry_after else BACKOFF_SECONDS * 2**attempt
-            except ValueError:
+            except ValueError:  # an HTTP date: use our own backoff
                 wait = BACKOFF_SECONDS * 2**attempt
-            sleep(min(wait, MAX_WAIT_SECONDS))
+            sleep(max(0.0, min(wait, MAX_WAIT_SECONDS)))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == RETRIES:
+                raise
+            sleep(BACKOFF_SECONDS * 2**attempt)
     raise AssertionError("unreachable")  # pragma: no cover
 
 

@@ -44,7 +44,7 @@ def test_format_units():
 
 def test_by_country(rows):
     result = by_country(rows)
-    assert result[0] == ("Italy", 3, {"GPU hours": 120000, "node hours": 50000})
+    assert result[0] == ("Italy", 3, {"GPU hours": 120000, "GPU node hours": 50000})
     assert result[1] == ("Germany", 1, {})
     assert result[2] == ("(not stated)", 1, {"core hours": 10})
 
@@ -52,13 +52,13 @@ def test_by_country(rows):
 def test_by_org_type_within_country(rows):
     assert by_org_type(rows, "Italy") == [
         ("company", 2, {"GPU hours": 120000}),
-        ("university", 1, {"node hours": 50000}),
+        ("university", 1, {"GPU node hours": 50000}),
     ]
 
 
 def test_by_partition(rows):
     result = dict((p, (n, u)) for p, n, u in by_partition(rows))
-    assert result["Leonardo Booster"] == (2, {"node hours": 50000, "GPU hours": 20000})
+    assert result["Leonardo Booster"] == (2, {"GPU node hours": 50000, "GPU hours": 20000})
     assert result["LUMI-G"][0] == 2
 
 
@@ -84,3 +84,22 @@ def test_write_analyses(tmp_path, rows):
     assert "| company | 2 | 120,000 GPU hours |" in italy
     for p in paths:
         assert b"\r" not in p.read_bytes()
+
+
+@pytest.mark.parametrize(
+    "partition, unit",
+    [("LUMI-G", "GPU node hours"), ("LUMI-C", "CPU node hours"), ("MareNostrum 5 GPP", "CPU node hours"),
+     ("LUMI-C / LUMI-G", "node hours (mixed or unknown)"), ("Some New System", "node hours (mixed or unknown)"),
+     ("", "node hours (mixed or unknown)")],
+)
+def test_node_hours_kept_apart_by_partition_kind(partition, unit):
+    from eugpu.awards.analyse import _units
+
+    assert _units([row(partition=partition, resources="10", resource_unit="node hours")]) == {unit: 10}
+
+
+def test_italy_wording(tmp_path, rows):
+    write_analyses(rows, tmp_path, crawled_on=date(2026, 12, 9))
+    italy = (tmp_path / "italy.md").read_text(encoding="utf-8")
+    assert "3 projects whose lead organisation is in Italy" in italy
+    assert "GPU node hours" in italy and "kept apart for GPU and CPU partitions" in italy

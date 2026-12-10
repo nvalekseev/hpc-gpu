@@ -39,5 +39,13 @@ def test_mentioned_route_ids_exist():
 
 def test_outline_covers_route_types():
     text = (SKILL_DIR / "application-outline.md").read_text(encoding="utf-8")
-    for heading in ["Playground", "Fast Lane", "Large Scale", "AI for Science", "National"]:
+    for heading in ["Playground", "Fast Lane", "Large Scale", "AI for Science", "Development and Benchmark",
+                    "Regular and Extreme Scale", "National"]:
         assert f"## {heading}" in text
+
+
+def test_every_route_is_mentioned():
+    """A route the skill never names is a route it can never recommend."""
+    text = "".join(f.read_text(encoding="utf-8") for f in FILES)
+    missing = sorted(i for i in load_routes(ROOT / "data" / "routes.yaml").ids() if f"`{i}`" not in text)
+    assert not missing, f"skill does not mention {missing}"

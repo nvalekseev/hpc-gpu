@@ -19,6 +19,7 @@ Industry Access – Intended for applications with Principal Investigator (PIs) 
 Public Administration Access – Intended for applications with PIs coming from the public sector.
 EuroHPC Systems
 The supercomputer systems and their operations provided for the Regular Access call by EuroHPC JU Hosting Entities are:
+[image: /sites/default/files/styles/embed_large/public/2026-08/Systems%20available%20for%20Regular%20Access%20v6.png]
 (* The above EuroHPC systems are sorted in order to show the last available system that entered production. **The resources are displayed in node hours. ***The node hours in braquets are the maximum allocation of ressources possible for respective systems. )
 For more technical details on our supercomputers, you can visit the documentation pages provided by Hosting Entities on the petascale systems MeluXina , Discoverer , Deucalion , on the midrange system Arrhenius , on the pre-exascale systems LUMI , Leonardo , and MareNostrum5 , and on the exascale system JUPITER , available for this call.
 Call details
@@ -29,6 +30,7 @@ Timeline :
 Communication of allocation decision: July 2026 / January 2027
 Allocation period for awarded proposals: August 2026 – August 2027 / February 2027 – February 2028
 Submission of Final Reports: Within three (3) months after the completion of the project (via the platform on the submission form)
+[image: Regular Access Cycle /sites/default/files/styles/embed_large/public/2026-03/Regular%20Access%20cycle%202026.png]
 The EuroHPC JU Access Resource Committee, composed of leading international scientists and engineers, ranks the proposals received and produces a recommendation to award EuroHPC JU resources based on scientific and technical excellence.
 More information on call details, eligibility, assessment criteria and obligations for applicants and for awarded projects of Regular Access Calls can be found in the Documents section below.
 APPLY NOW

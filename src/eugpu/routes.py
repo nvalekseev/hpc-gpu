@@ -67,7 +67,16 @@ class Route(BaseModel):
     def _sorted(cls, v: list[date]) -> list[date]:
         if v != sorted(v):
             raise ValueError("cutoffs must be sorted, earliest first")
+        twice = sorted({d for d in v if v.count(d) > 1})
+        if twice:
+            raise ValueError(f"cut-off {twice[0]} is listed twice (calendar UIDs must be unique)")
         return v
+
+    @model_validator(mode="after")
+    def _closes_after_cutoffs(self) -> Route:
+        if self.call_closes and self.cutoffs and self.call_closes < self.cutoffs[-1]:
+            raise ValueError(f"call_closes {self.call_closes} is before the last cut-off {self.cutoffs[-1]}")
+        return self
 
 
 class RoutesFile(BaseModel):
@@ -105,9 +114,15 @@ def route_warnings(rf: RoutesFile, today: date) -> list[str]:
             warnings.append(f"{route.id}: status is closed but it lists future cut-offs")
         if route.status in ("open", "continuous") and route.cutoffs and next_cutoff(route, today) is None:
             warnings.append(f"{route.id}: open but no future cut-off listed; check the official page for new dates")
-        if today - route.verified > STALE_AFTER:
+        if route.verified > today:
+            warnings.append(f"{route.id}: verified date {route.verified} is in the future (typo?)")
+        elif today - route.verified > STALE_AFTER:
             warnings.append(f"{route.id}: last verified {route.verified}, more than 30 days ago")
     return warnings
+
+
+def stale_routes(rf: RoutesFile, today: date) -> list[Route]:
+    return [r for r in rf.routes if today - r.verified > STALE_AFTER]
 
 
 def next_cutoff(route: Route, today: date) -> date | None:

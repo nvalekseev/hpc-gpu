@@ -36,9 +36,27 @@ def test_awards_csv_countries_are_known():
     from eugpu.awards.dataset import read_rows
     from eugpu.awards.parse import is_country
 
+    # clean_row leaves an unrecognised country in place (it never overwrites the organisation with it);
+    # this test is where it surfaces: add the spelling to COUNTRY_NAMES in eugpu/awards/parse.py
     rows = read_rows(DATA / "awards.csv")
     bad = sorted({r["country"] for r in rows if r["country"] and not is_country(r["country"])})
-    assert bad == []
+    assert bad == [], f"unknown country names, add them to COUNTRY_NAMES: {bad}"
+
+
+def test_awards_csv_has_no_duplicate_awards():
+    from eugpu.awards.dataset import _award_key, read_rows
+
+    rows = read_rows(DATA / "awards.csv")
+    keys = [_award_key(r) for r in rows if r["title"]]
+    assert len(keys) == len(set(keys))
+
+
+def test_awards_amounts_are_plausible():
+    """A joined-up list of amounts once produced 5,006,913,200,000 node hours."""
+    from eugpu.awards.dataset import read_rows
+
+    rows = read_rows(DATA / "awards.csv")
+    assert all(int(r["resources"]) < 10**9 for r in rows if r["resources"])
 
 
 def test_org_types_csv_loads():

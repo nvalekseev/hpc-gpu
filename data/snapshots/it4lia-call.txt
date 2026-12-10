@@ -1,0 +1,131 @@
+Home
+Call for Access to “IT4LIA” AI Factory Services
+Call for Access to “IT4LIA” AI Factory Services
+Access to IT4LIA AI Factory services for startups and MSMEs that develop, validate or scale AI-based solutions.
+Opening of the Call
+IT4LIA AI Factory is launching a call for free access to its services, aimed at startups and micro, small and medium-sized enterprises (MSMEs) seeking to develop, validate or scale AI-based solutions using advanced computing infrastructure , data and specialist support . Proposals must demonstrate a structured use case and consistency between project objectives, requested resources and expected results.
+Before submitting an application, it is strongly recommended to fill in the form available on the page “What we can do for you” to book a call with our experts for support with accessing the call.
+During the 30-minute online meeting, needs, use cases, challenges and objectives will be analysed. The outcome is a personalised guidance report.
+Book a call with our experts arrow_forward
+Applications can be submitted from 16 November 2026 by registering on the User Portal: https://userdb.hpc.cineca.it/ and then accessing the dedicated IT4LIA calls portal via the “IT4LIA Access” button.
+Applications submitted by any means other than the one indicated will not be accepted.
+Apply on the Cineca portal arrow_outward
+Who can apply
+Applications may be submitted by duly established startups and MSMEs , active and compliant with their social security, insurance, tax, anti-money laundering and occupational safety obligations and, where applicable, with the labour law provisions on the employment of persons with disabilities. Companies based outside Italy must have legal personality recognised in the State of establishment and an operational unit in Italian territory, at least at the time the service starts .
+The eligibility requirements, except the size requirement, must be maintained throughout the duration of the project. Proposals must also comply with the conditions of eligibility, ethics and compliance with the AI Act.
+What you can propose
+The call is open to projects that make qualified use of the resources and expertise of the IT4LIA ecosystem. By way of example, the following are eligible:
+Training of artificial intelligence models on HPC infrastructures, including in areas such as manufacturing, environment, land and territory, agrifood, healthcare, economics, finance and industrial simulation.
+Fine-tuning and adaptation of existing models for specific use cases or tasks.
+Processing, analysis and management of large volumes of data using supercomputing resources.
+Generation of synthetic datasets for training, validation and testing of AI models.
+Development, validation and optimisation of AI workflows and applications that require advanced computing, storage or specialist support resources.
+Specialist consulting for the design of AI solutions or for assessing their compliance, including through technical sandboxes.
+Proposals requesting compute hours must describe the application architecture and the computational workflow, justify the estimate of resources and storage, and indicate, where applicable, the technology readiness level (TRL) and the expected results. Consulting-only proposals, on the other hand, must demonstrate a business need, an idea or a structured use case, and, where necessary, have access to computing resources external to the project.
+Available service packages
+Access to AI Factory Services is free of charge and is provided through one of the following packages. The values indicated are illustrative flat-rate valuations, determined according to the valuation tables approved by the IT4LIA Partnership.
+Available service packages
+Package Intended for Main resources Term Indicative value
+TRY Exploratory activities, feasibility tests, first AI training or inference experiments Limited allocation of HPC/AI resources, access to front-end services, training and initial support 3 months From €3,630 to €37,575
+MEDIUM Industrial research or experimental development at intermediate maturity Significant allocation of HPC/AI resources, integrated access to HPC, cloud and storage, ongoing support 6 months From €19,395 to €52,875
+LARGE Projects with high computational intensity and high technical complexity High allocation of HPC/AI resources, full access to the IT4LIA compute continuum, advanced support 12 months From €50,460 to €285,975
+CONSULTING Complex projects with no request for computing resources Advanced specialist support and, where applicable, specialist training 3, 6 or 12 months From €12,555 to €294,500
+The TRY package includes 1,500 GPU hours or equivalent on CPU or cloud systems; MEDIUM 10,000 GPU hours; LARGE from 30,000 to 155,000 GPU hours. The CONSULTING package includes no compute hours, but at least 150 hours of support.
+Startups may request LARGE or CONSULTING packages of a value above the indicated ceilings, within the limits provided for by Article 22 of the GBER Regulation.
+How to apply
+Applications must be submitted exclusively online. Register on the User Portal https://userdb.hpc.cineca.it/ then click the “IT4LIA Access” button to access the dedicated portal, where you will find the application forms to complete.
+Before submitting an application, it is strongly recommended to fill in the form available on the page “What we can do for you” to book a call with our experts for support with accessing the call.
+Each application includes a technical description of the proposal, to be completed online, and the mandatory documentation provided in the templates attached to the notice. The documentation includes:
+Application form and self-declaration of compliance with the general requirements.
+Where applicable, the declaration form on aid received pursuant to Art. 28(2)(c) of the GBER Regulation.
+Worksheet for calculating the size parameters.
+Documents must be signed with a valid digital signature or qualified electronic signature by the legal representative or their delegate . PAdES and CAdES formats are accepted. Failure to comply with the submission procedures renders the application inadmissible.
+Apply on the Cineca portal arrow_forward
+Evaluation timeline and procedures
+Early Stage Track: applications for the TRY , MEDIUM and 3-month CONSULTING packages are handled on a first-come, first-served basis: after the technical-scientific eligibility check, they are processed in chronological order of submission.
+Implementation Track: Applications for the LARGE or 6- or 12-month CONSULTING packages are evaluated on a monthly cycle. For each monthly cut-off, the applications considered are those submitted by 12:00 noon on the first Thursday of the month . For LARGE and 6- or 12-month CONSULTING packages, a technical evaluation is carried out on four criteria — feasibility, consistency between resources and objectives, adequacy of the allocation plan and quality of the team’s skills — each scored from 0 to 5. The minimum threshold is 3 for each criterion and 12 overall. An impact assessment follows, covering originality, innovation, scientific and technological contribution, and social, economic or technological impact. The outcome is communicated through the portal. If positive, the applicant must confirm their interest within 5 working days ; Cineca then records the aid in the National State Aid Register and sends the contract for signature. Failure to sign within 20 days of its being sent results in the loss of the priority obtained.
+Aid schemes
+Access to the services is granted free of charge , in compliance with the GBER Regulation (EU) 651/2014 or the De Minimis Regulation (EU) 2023/2831. The applicant must select the aid scheme when submitting the application, within the ceiling available to them.
+Startups: aid under Art. 22 GBER, covering 100% of the cost, up to €0.5 million; the limit may rise to €0.75 or €1 million in the relevant assisted areas. For innovative start-ups the ceilings may be doubled.
+MSMEs: aid under Art. 28(4) GBER, with an intensity of 100% and an overall limit of €220,000 over three years.
+De Minimis: coverage of up to 100% of the service costs, within the limit of €300,000 per “single undertaking” over three years.
+Aid cannot be combined, for the same eligible costs, with other State aid, De Minimis aid or other public subsidies.
+Obligations of beneficiaries
+Beneficiaries must use the allocated resources efficiently, comply with the conditions of eligibility, ethics and compliance with the AI Act, and submit, within 30 days of the end of the allocation, a final report on the impact of the project and on the compute or consulting hours actually used.
+It is also mandatory to acknowledge EuroHPC JU and the IT4LIA AI Factory in all publications and communications relating to the results obtained. A second application may be submitted only after the services and the related contract have been completed, and must concern a different project proposal.
+Documents and forms
+The documents below are provisional and currently available in Italian only. They may be updated in the coming days.
+Notice for access to IT4LIA AI Factory Services (PDF, Italian) arrow_forward
+Draft contract (PDF, Italian) arrow_forward
+Application form for startups and MSMEs (PDF, Italian) arrow_forward
+Declaration form on aid received — Art. 28(2)(c), GBER (PDF, Italian) arrow_forward
+Worksheet for calculating the size parameters (PDF, Italian) arrow_forward
+Information and contacts
+For information about the call, write to: support-it4lia@cineca.it
+To submit applications: https://userdb.hpc.cineca.it/
+Participation in the call does not give an automatic right to receive the services: access depends on the evaluation of the proposal, on meeting the requirements, and on the availability of computing resources and experts and the remaining capacity of the selected aid scheme.
+Frequently asked questions — IT4LIA AI Factory Services
+Answers to the most common questions before submitting an application: who can participate, which services to request, how the incentives work and what happens after admission. The FAQs accompany the reading of the Notice and its annexes and do not replace their provisions.
+Who can participate
+1. Do I need to be an innovative startup or an IT company?
+No. Micro, small and medium-sized enterprises that are not startups can also participate: registration in the special section for innovative startups is not required. Envisaged applications include, for example, manufacturing, agrifood, environment, healthcare and services; you need to present a need or project consistent with the services requested and check the sector exclusions of the chosen aid scheme.
+2. What requirements must the company meet?
+The company must be duly established, registered in the Business Register and active, and meet all the requirements of Article 3 of the Notice: these include good standing with social security contributions, compliance with safety regulations and, where applicable, with the rules on the employment of persons with disabilities, as well as compliance with the obligation to insure against damage from natural disasters. Conditions relating to liquidation procedures, sanctions, anti-mafia checks and State aid also apply; the requirements, except the size requirement, must be maintained throughout the duration of the project.
+3. If the company belongs to a group, how is MSME size verified?
+It is not enough to consider the data of the applicant company alone: the attached worksheet distinguishes between autonomous, partner and linked enterprises and establishes how to aggregate headcount, turnover and balance sheet total. As a rule, data from the last financial year closed and approved before the application is used; the worksheet also contains guidance for companies that have not yet approved their first financial statements.
+4. Can a company based abroad participate?
+Yes, under the conditions of Article 3: it must have legal personality recognised in its Member State of residence and an operational unit in Italy at least at the time the service starts, without prejudice to the obligation to carry out the activity in a Member State. If the Italian operational unit is not yet in place at the time of application, the form allows the applicant to undertake to set it up by the time the service starts.
+Which services to request
+5. Does the call provide cash funding?
+No. The incentive consists of free access to computing services, specialist support and training, according to the approved proposal. The amounts expressed in euros indicate the value of the services and the corresponding State aid: they are not sums paid to the company.
+6. Can I participate starting from an idea, without already having an AI solution?
+Yes. For consulting only, an idea, a need or a specific business issue for which you want to explore AI application opportunities is also accepted, indicating the support requested and the expected results. For those who also request computing resources, the TRY package is designed for exploratory activities and entry-level users, but a structured use case and a justification of the requested resources are still required.
+7. Which package should I choose?
+The choice must be consistent with the state of the project, the activities to be carried out and the resources needed. It is strongly recommended that the company has carried out an assessment with our technical team BEFORE submitting a project proposal. The assessment can be requested by filling in this form .
+When to consider each package
+Package When to consider it Indicative duration and resources
+TRY Feasibility tests, first experiments and verification of models or approaches. 3 months; 1,500 GPU hours or economic equivalent on CPU or cloud systems.
+MEDIUM Development and optimisation of models, repeated training and tuning, structured data management. 6 months; 10,000 GPU hours or economic equivalent on CPU or cloud systems.
+LARGE Training of large models, highly compute-intensive projects and scale-up of validated solutions. 12 months; from 30,000 to 155,000 GPU hours or economic equivalent on CPU or cloud systems.
+CONSULTING Specialist support and, where provided, training, with no allocation of computing resources. 3, 6 or 12 months.
+The packages are illustrative configurations: the Notice also allows the resources and activities requested to be quantified individually, within the available aid ceiling.
+8. Can I request consulting only, using my own infrastructure?
+Yes. The CONSULTING package does not include compute hours and may concern, for example, the design of AI solutions or the validation of their compliance, including through technical sandboxes. If the activities require computing, the proposal must demonstrate the availability of adequate resources external to the IT4LIA Project.
+Free of charge and State aid
+9. Are the services completely free of charge?
+Yes: the approved services are provided free of charge, with 100% coverage of the related cost within the limits and under the conditions of the aid scheme applied. Being free of charge does not remove the need to check the availability of the ceiling: the value of the services is recorded as State aid.
+10. Does participation necessarily use the De Minimis allowance?
+No. When applying, you must choose one of the aid schemes provided for by the Notice and compatible with the company’s situation.
+Aid schemes
+Scheme Beneficiaries and main limits
+Article 28 GBER For MSMEs, 100% coverage provided that aid granted under the same provision does not exceed EUR 220,000 in total over three years.
+De Minimis Up to EUR 300,000 over three years per “single undertaking”, also taking into account other De Minimis aid granted; the sector exclusions provided for by the Notice apply.
+Article 22 GBER For companies that meet the Notice’s definition of startup; specific ceilings and possible increases apply.
+Exhaustion of the De Minimis allowance therefore does not automatically rule out participation: the requirements and available capacity under another scheme must be checked.
+11. Can I request a package of a value above my remaining ceiling?
+Access is permitted only within the ceiling available to the company. The Notice provides that, where the ceiling is insufficient, a discussion may be initiated, where possible, to adjust the proposal and the services requested: it is not an automatic adjustment.
+12. Does having already received public funding prevent me from participating?
+Not automatically: you need to check both the remaining capacity of the chosen scheme and the absence of cumulation on the same eligible costs. The services under the call cannot be combined, for the same costs, with other State aid, De Minimis aid or other public subsidies, even where these do not constitute State aid. For Article 28, the specific declaration on aid received is required, with a commitment to promptly report any further relevant aid for the same ceiling.
+How to apply
+13. When can I apply and what are the deadlines?
+Applications can be submitted from 16 November 2026 , exclusively on the portal https://userdb.hpc.cineca.it/ . TRY, MEDIUM and 3-month CONSULTING follow a first-come, first-served procedure, in chronological order of submission and subject to passing the technical-scientific eligibility check. For LARGE and 6- or 12-month CONSULTING, evaluation is monthly and considers applications submitted by 12:00 noon on the first Thursday of the month ; the Notice does not indicate a single final closing date.
+14. What documents are required and who must sign them?
+You must complete the technical description online and attach the application form with the self-declarations, the worksheet of size parameters and, where applicable, the declaration on aid received under Article 28. The application and declarations must be signed by the legal representative or a delegate with a valid digital or qualified electronic signature, in PAdES or CAdES format; in the case of a delegation, the relevant deed must be attached. Submission by any means other than the portal, and failure to comply with the prescribed procedures, render the application inadmissible.
+15. How detailed must the technical proposal be?
+To request computing, you must describe the application architecture and the flow of activities, justify the estimate of computing and storage resources, and indicate the support or training requested, the technology readiness level and the expected results. For consulting only, you must indicate the specialist or training services requested, the maturity of the project and the expected results, also demonstrating the availability of external resources if computing is needed. The TRL, i.e. the technology readiness level, should be indicated if possible: the Notice does not set a single minimum TRL for all proposals. These aspects can be discussed during the Assessment with our technical staff, which, as stated above, is strongly recommended.
+16. Can I submit more than one application or request more than one package at the same time?
+Proposals from the same entity relating to more than one type of package are not accepted; the form requires a single option to be chosen. In the case of multiple applications, the last one received in chronological order is processed. A second application for a different project proposal is possible after the services already assigned and the related contract have been completed (provided the company still has available capacity).
+Evaluation and start
+17. How is the application evaluated?
+For TRY, MEDIUM and 3-month CONSULTING, a technical-scientific eligibility check is carried out before first-come, first-served access. For LARGE and 6- or 12-month CONSULTING, feasibility, consistency between resources and objectives, the allocation plan and the team’s skills are evaluated: a minimum of 3 points out of 5 for each criterion is required, and therefore at least 12 out of 20 overall. An evaluation of impact and innovativeness follows, with no minimum thresholds; the overall score does not determine a ranking, but guides access together with the availability of resources.
+18. Does a positive evaluation guarantee an immediate start?
+No. Activation also depends on the actual availability of computing resources and experts, as well as on checks of the requirements and State aid. For the monthly procedure, applications that have been admitted but not activated due to temporary unavailability of resources are considered as a priority in the next cycle. The expected start date is communicated with the outcome of the assessment, while the contractual date is stated in the contract.
+19. What do I need to do after admission?
+The outcome is communicated on the portal: if positive, you must confirm your interest within 5 working days through the same portal. After confirmation, Cineca records the aid and sends the contract; failure to sign within 20 days of its being sent results in the loss of the priority obtained, while failure to confirm interest within the deadlines may result in forfeiture of access.
+Results and obligations
+20. Who owns the results? Can the company use them?
+The draft contract assigns to the beneficiary ownership of the results produced during the activities, defined as “Foreground”. Each party instead retains the rights to pre-existing knowledge and intellectual property, defined as “Background”, made accessible to the other only for the duration and purposes of the contract. Ownership of the results therefore does not automatically transfer to the company the rights to the pre-existing technologies of the other parties involved.
+21. Does company information remain confidential?
+The Notice guarantees the confidentiality of application information during receipt and evaluation; the draft contract also governs the protection of confidential information exchanged in the course of the activities. However, anonymity of participation is not provided for: the partnership reserves the right to publish the identifying details of beneficiaries and the amounts corresponding to the services provided.
+22. What obligations remain during and after the project?
+You must use the allocated resources efficiently and comply with the conditions of eligibility, ethics and compliance with the AI Act. Within 30 days of the end of the services a report on the impact of the results must be submitted to Cineca, indicating the compute and/or consulting hours actually used. EuroHPC JU and IT4LIA AI Factory must be acknowledged in publications and communications of the results, in accordance with further guidance that will be provided to beneficiaries.

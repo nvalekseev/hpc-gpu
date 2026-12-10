@@ -71,13 +71,41 @@ quality of implementation.
 4. Resources: [node hours per system, justified with the estimation table]
 5. Eligibility: [academic/public applicant, or company within an EU-funded project: name the project]
 
+## Development and Benchmark
+
+For `eurohpc-development` (code, algorithm and AI-method development; 1 year) and `eurohpc-benchmark`
+(scalability or AI application tests for a later Regular or Extreme Scale proposal; up to 3 months). Monthly
+cut-offs, first come, first served within the monthly quota; access up to 2-3 weeks after submission.
+
+1. Goal: [what will be ported, optimised or measured, and which later proposal it prepares]
+2. Code: [name, language, parallelisation (MPI, OpenMP, CUDA, HIP), current largest run]
+3. Plan: [tests to run, node counts, expected outputs such as a scaling curve]
+4. Resources: [node hours per system, justified with the estimation table]
+5. Team: [who does the work, HPC experience]
+
+## Regular and Extreme Scale
+
+For `eurohpc-regular` (large allocations, 1 year) and `eurohpc-extreme-scale` (extremely large
+allocations on pre-exascale and exascale systems, 1 year). Scientific, industry and public administration
+tracks; peer reviewed on excellence, innovation and impact, and quality of implementation; final report
+within 3 months of the end.
+
+1. Excellence: [question or product goal, state of the art, novelty]
+2. Innovation and impact: [expected results, who uses them, why the allocation size is needed]
+3. Quality of implementation: [method, work plan with milestones, risks]
+4. Technical readiness: [scaling evidence on the requested system, e.g. from Benchmark access]
+5. Resources: [node hours, storage and support per system, justified with the estimation table]
+6. Track: [scientific, industry or public administration, with the PI's affiliation]
+
 ## National
 
 Check the scheme's own page; the steps differ.
 
-- `it-it4lia`: start with the orientation call with IT4LIA experts; bring the project summary, the
-  GPU-hours estimate and the timeline from the sections above.
-- `it-iscra`: choose the class (B/D in the call window, C monthly); PI must be at an Italian research
-  institution; prepare the scientific case and the resource justification.
+- `it-it4lia`: book the orientation call with IT4LIA experts first; choose a package (TRY, MEDIUM, LARGE or
+  CONSULTING); apply on the Cineca user portal with the forms signed digitally by the legal representative;
+  pick the State-aid scheme (GBER or De Minimis). LARGE is evaluated monthly (first Thursday, 12:00).
+- `it-iscra` (Class B and D, in the call window) or `it-iscra-class-c` (monthly, the 15th except August and
+  December): PI must be at an Italian research institution; prepare the scientific case and the resource
+  justification.
 - `pt-inovia`: online form; pre-commercial, non-profit purposes; be ready to start within 3 months of
   approval; voucher size is fixed, so describe what you will do with it.

@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 from datetime import date
 
-from eugpu.routes import Route, RoutesFile, display_status, next_cutoff
+from eugpu.routes import Route, RoutesFile, display_status, next_cutoff, stale_routes
 
 START = "<!-- routes:start -->"
 END = "<!-- routes:end -->"
@@ -89,6 +89,10 @@ def render_table(rf: RoutesFile, today: date) -> str:
         f"Last reviewed: {rf.last_reviewed.isoformat()}. "
         "Always confirm on the official page before applying.",
     ]
+    stale = stale_routes(rf, today)
+    if stale:
+        names = "; ".join(r.name for r in stale)
+        lines += ["", f"⚠️ These rows were not re-checked for more than 30 days, so they may be out of date: {names}."]
     return "\n".join(lines)
 
 

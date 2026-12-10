@@ -16,6 +16,7 @@ The EuroHPC JU AI for Science and Collaborative EU Projects Access will support 
 This access mode covers all types of scientific users (whether funded or not by national or European programmes), users from public sector, as well as industrial users participating in R&I projects funded by EU Programmes such Horizon Europe or the Digital Europe Programme. All other types of industrial users should target the AI for Industrial Innovation Access modes .
 EuroHPC Systems
 The supercomputer systems and their operations provided for the AI for Science and Collaborative EU Projects Access call by EuroHPC JU Hosting Entities are:
+[image: EuroHPC systems available /sites/default/files/styles/embed_large/public/2026-07/AI%20for%20Science.png]
 (* The above EuroHPC systems are sorted in order to show the last available system that entered production. **The resources are displayed in node hours . )
 Please note that the availability of certain partitions may be limited at the time of your application due to high demand. If the targeted partition is unavailable, we recommend selecting from those that are accessible.
 For more technical details on our supercomputers, you can visit the documentation pages provided by Hosting Entities on the pre-exascale systems LUMI , Leonardo , MareNostrum5 and MeluXina available for this call.
@@ -24,6 +25,7 @@ Opening : The call is continuously open, with pre-defined cut-off dates that wil
 Start date : The maximum time-to-resources-access of one (1) month after the date of cut-off.
 Type of access : The allocations are granted for six (6) months.
 Workflow :
+[image: Workflow /sites/default/files/styles/embed_large/public/2024-06/Timeline%20for%20AI%20Access%20Call%20clean.png]
 The evaluation will be based on the technical review and expert peer-review of all proposals. Award decisions will follow a first-arrived-first-served order and will be assessed according to three criteria of: excellence, innovation and impact, and quality of implementation.
 More information on call details, eligibility, assessment criteria and obligations for applicants and for awarded projects for AI for Science and Collaborative EU Projects Access Mode can be found in the Documents section below.
 APPLY NOW
