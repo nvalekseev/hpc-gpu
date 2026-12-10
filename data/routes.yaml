@@ -117,8 +117,8 @@ routes:
     duration: "1 year"
     time_to_access: "about 4 months after the cut-off"
     cost: free
-    status: closed
-    status_note: "next cut-off not yet published"
+    status: open
+    status_note: "continuously open; cut-offs announced on the call page"
     cutoffs: [2026-03-30, 2026-09-04]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en
@@ -134,8 +134,8 @@ routes:
     duration: "1 year"
     time_to_access: "up to 6 months after the cut-off"
     cost: free
-    status: closed
-    status_note: "next cut-off not yet published"
+    status: open
+    status_note: "continuously open; cut-offs announced on the call page"
     cutoffs: [2026-05-04, 2026-10-26]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-extreme-scale-access-mode_en

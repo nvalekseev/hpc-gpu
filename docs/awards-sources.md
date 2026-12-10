@@ -60,16 +60,17 @@ built so the feed is read on every run (weekly), so these fields fill in for all
 | Column | From |
 |---|---|
 | `url` (key), `title` | listing |
-| `resources`, `resource_unit` | project page, `Awarded Resources (in …)` |
-| `partition` | project page; normalised to the feed's spelling (`MareNostrum 5 ACC`) |
+| `resources`, `resource_unit` | project page, `Awarded`/`Allocated Resources (in …)`; one amount per system (`42,500 / 49,000`) is added up |
+| `partition` | project page; one spelling per system (`MN5 ACC` → `MareNostrum 5 ACC`), several systems joined with ` / ` |
 | `allocation_period` | project page, verbatim |
 | `pi` | project page, when the label names a Principal Investigator |
-| `organisation`, `country` | project page; country normalised to English short names (`Turkey`) |
-| `org_type` | `data/org_types.csv` override, else legal-form heuristic, else `unknown` |
-| `access_mode`, `call_cut_off`, `domain`, `sectors` | RSS feed when available, else empty |
+| `organisation`, `country` | project page; country normalised to English short names (`Turkey`); other spellings of an organisation mapped by `data/org_aliases.csv`; the first of several institutions leads, the rest go to `other_organisations` |
+| `org_type` | `data/org_types.csv` override, else name words (university, research), else legal form (GmbH, S.p.A.), else `unknown` |
+| `access_mode`, `call_cut_off`, `domain`, `sectors` | RSS feed when available, matched on the full page path, else empty |
 
 Gaps: no access mode for most historical awards; resources are in three different units, so totals are
-always reported per unit, never summed across units.
+always reported per unit, never summed across units. An award published twice (`<slug>_en` and
+`<slug>-0_en`, same title, system, amount and PI) is kept once.
 
 ## Politeness
 

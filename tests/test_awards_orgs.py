@@ -48,6 +48,15 @@ from eugpu.awards.orgs import OrgTypesError, classify_org, load_overrides
         ("Valka AI s.r.o", "company"),
         ("LMU Munich", "university"),
         ("Ecole Centrale de Lyon", "university"),
+        ("Forschungszentrum Jülich GmbH", "research-centre"),
+        ("RISE Research Institutes of Sweden AB", "research-centre"),
+        ("VTT Technical Research Centre of Finland Ltd", "research-centre"),
+        ("Helmholtz-Zentrum hereon GmbH", "research-centre"),
+        ("Deutsches Klimarechenzentrum GmbH", "research-centre"),
+        ("University of Calgary, AB", "university"),
+        ("Chalmers University of Technology, SE", "university"),
+        ("Ergon Research S.r.l.", "company"),
+        ("Multiverse Computing Research SL", "company"),
         ("New Mind AI", "unknown"),
         ("", "unknown"),
     ],
@@ -76,3 +85,21 @@ def test_load_overrides_rejects_bad_type(tmp_path):
     path.write_text("organisation,org_type\nX,giant\n", encoding="utf-8")
     with pytest.raises(OrgTypesError, match="giant"):
         load_overrides(path)
+
+
+def test_load_aliases(tmp_path):
+    from eugpu.awards.orgs import load_aliases
+
+    p = tmp_path / "org_aliases.csv"
+    p.write_text("alias,organisation\nUniversità di Bolohna,University of Bologna\n", encoding="utf-8")
+    assert load_aliases(p) == {"Università di Bolohna": "University of Bologna"}
+    assert load_aliases(tmp_path / "missing.csv") == {}
+
+
+def test_alias_chains_are_rejected(tmp_path):
+    from eugpu.awards.orgs import load_aliases
+
+    p = tmp_path / "org_aliases.csv"
+    p.write_text("alias,organisation\nA,B\nB,C\n", encoding="utf-8")
+    with pytest.raises(OrgTypesError, match="chain"):
+        load_aliases(p)

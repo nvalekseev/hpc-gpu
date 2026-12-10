@@ -14,6 +14,7 @@ dependencies = [
     "pydantic>=2.6",
     "icalendar>=6",
     "beautifulsoup4>=4.12",
+    "soupsieve>=2.5",
 ]
 
 [project.optional-dependencies]

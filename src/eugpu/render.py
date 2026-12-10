@@ -52,6 +52,10 @@ def next_cutoff_cell(route: Route, today: date) -> str:
         never_scheduled = not route.cutoffs and route.call_closes is None
         if never_scheduled and route.status in ("open", "continuous"):
             return "Any time"
+        call_ended = route.call_closes is not None and route.call_closes < today
+        if route.cutoffs and not call_ended:
+            # the official page lists only past dates: say so rather than suggest there are none
+            return "Not yet published"
         return "—"
     if when in route.cutoffs:
         return f"{when.isoformat()} {route.cutoff_time}" if route.cutoff_time else when.isoformat()

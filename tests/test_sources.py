@@ -22,6 +22,7 @@ def test_route_ids_covered(fixtures_dir):
     [
         (lambda d: d["sources"][1].update(id="test-eu-page"), "duplicate source id"),
         (lambda d: d["sources"][0].update(selector="  "), "selector"),
+        (lambda d: d["sources"][0].update(selector="main["), "not a valid CSS selector"),
         (lambda d: d["sources"][0].update(routes=["no-such-route"]), "unknown route"),
         (lambda d: d["sources"][0].update(routes=[]), "routes"),
         (lambda d: d["sources"][0].update(url="http://example.org"), "https"),

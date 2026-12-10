@@ -220,3 +220,10 @@ def test_no_retry_on_404():
     with pytest.raises(urllib.error.HTTPError):
         fetch_with_retry(URL, opener=opener, sleep=lambda s: None)
     assert len(opener.calls) == 1
+
+
+def test_bad_selector_is_reported_not_raised(tmp_path):
+    bad = source().model_copy(update={"selector": "main["})  # skips validation, as a hand-built Source could
+    result = check_source(bad, fetch_from("original"), tmp_path)
+    assert result.outcome == "selector-missing"
+    assert "main[" in result.error

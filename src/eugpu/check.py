@@ -144,6 +144,8 @@ def check_source(source: Source, fetch: Fetch, snapshot_dir: Path) -> CheckResul
         text = normalize(html, source.selector, source.ignore)
     except SelectorMissing as exc:
         return CheckResult(**base, outcome="selector-missing", error=str(exc))
+    except Exception as exc:  # noqa: BLE001 - a bad selector must not stop the other sources
+        return CheckResult(**base, outcome="selector-missing", error=f"selector {source.selector!r}: {exc}")
 
     snapshot_dir = Path(snapshot_dir)
     snapshot_dir.mkdir(parents=True, exist_ok=True)

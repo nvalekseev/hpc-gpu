@@ -205,7 +205,6 @@ def test_clean_row_country_punctuation():
 @pytest.mark.parametrize(
     "fields, expected",
     [
-        ({"organisation": "Prof Colin Raffel", "country": "Hugging Face"}, ("Prof Colin Raffel", "Hugging Face", "")),
         ({"organisation": "Tinne Tuytelaars", "country": "KU Leuven Belgium"}, ("Tinne Tuytelaars", "KU Leuven", "Belgium")),
         ({"organisation": "Finland", "country": ""}, ("", "", "Finland")),
         ({"organisation": "Lindholmen Science Park AB - Sweden", "country": ""}, ("", "Lindholmen Science Park AB", "Sweden")),
@@ -227,3 +226,77 @@ def test_crawl_saves_in_batches():
     rows = crawl(fake_site(), known_urls=set(), pause=0, on_batch=lambda rs: saved.append(len(rs)), batch_size=2)
     assert len(rows) == 3
     assert saved == [2, 3]  # every 2 new rows, then once at the end
+
+
+def test_clean_row_normalises_partition():
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), "partition": "Leonardo BOOSTER, MN5 GPP"}
+    clean_row(r)
+    assert r["partition"] == "Leonardo Booster / MareNostrum 5 GPP"
+    assert clean_row(dict(r)) == r
+
+
+def test_unknown_country_never_replaces_the_organisation():
+    from eugpu.awards.parse import FeedFacts
+
+    r = {**dict.fromkeys(COLUMNS, ""), "url": "https://x/a_en", "pi": "Jane Doe",
+         "organisation": "National Taiwan University", "country": "Taiwan"}
+    feed = {"/a_en": FeedFacts(country="Taiwan")}  # url https://x/a_en
+    once = merge([r], [], feed, {})[0]
+    twice = merge([once], [], feed, {})[0]
+    assert (twice["pi"], twice["organisation"], twice["country"]) == ("Jane Doe", "National Taiwan University", "Taiwan")
+
+
+def test_clean_row_splits_multi_institution_cells():
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), "country": "Ireland",
+         "organisation": "Swansea University, United Kingdom; University of Liverpool, United Kingdom; "
+                         "Trinity College, Dublin, Ireland"}
+    clean_row(r)
+    assert (r["organisation"], r["country"]) == ("Swansea University", "United Kingdom")
+    assert r["other_organisations"] == "University of Liverpool; Trinity College, Dublin"
+    assert clean_row(dict(r)) == r
+
+
+def test_clean_row_strips_trailing_country_from_organisation():
+    from eugpu.awards.dataset import clean_row
+
+    r = {**dict.fromkeys(COLUMNS, ""), "country": "Italy",
+         "organisation": "Institute for Plasma Science and Technology, CNR, Milano, Italy"}
+    clean_row(r)
+    assert r["organisation"] == "Institute for Plasma Science and Technology, CNR, Milano"
+
+
+def test_aliases_merge_spellings():
+    r = {**dict.fromkeys(COLUMNS, ""), "url": "https://x/a_en", "organisation": "Barcelona Supercomputing Centr e"}
+    [out] = merge([r], [], {}, {}, aliases={"Barcelona Supercomputing Centr e": "Barcelona Supercomputing Center"})
+    assert out["organisation"] == "Barcelona Supercomputing Center"
+    assert out["org_type"] == "research-centre"
+
+
+def test_feed_facts_do_not_leak_to_a_same_named_older_award():
+    from eugpu.awards.parse import FeedFacts
+
+    new = {**dict.fromkeys(COLUMNS, ""), "url": BASE_URL + "/plasma_en"}
+    old = {**dict.fromkeys(COLUMNS, ""), "url": BASE_URL + "/results/awarded-projects/plasma_en"}
+    rows = merge([new, old], [], {"/plasma_en": FeedFacts(access_mode="Regular Access")}, {})
+    by_url = {r["url"]: r for r in rows}
+    assert by_url[new["url"]]["access_mode"] == "Regular Access"
+    assert by_url[old["url"]]["access_mode"] == ""
+
+
+def test_merge_drops_a_republished_duplicate():
+    base = {**dict.fromkeys(COLUMNS, ""), "title": "Improving the Accuracy", "partition": "Leonardo Booster",
+            "resources": "52704", "resource_unit": "node hours", "pi": "Stefan Vuckovic"}
+    dup = {**base, "url": BASE_URL + "/improving-accuracy-0_en"}
+    keep = {**base, "url": BASE_URL + "/improving-accuracy_en", "allocation_period": "February 2026 - August 2026"}
+    rows = merge([dup, keep], [], {}, {})
+    assert [r["url"] for r in rows] == [keep["url"]]
+
+
+def test_merge_keeps_same_title_with_different_awards():
+    a = {**dict.fromkeys(COLUMNS, ""), "url": BASE_URL + "/x_en", "title": "Plasma", "resources": "140000"}
+    b = {**a, "url": BASE_URL + "/results/awarded-projects/x_en", "resources": "37000000"}
+    assert len(merge([a, b], [], {}, {})) == 2

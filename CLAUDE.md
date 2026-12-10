@@ -36,7 +36,7 @@ python -m eugpu awards --analyse # rewrite analyses/*.md
 
 - `src/eugpu/`: `routes.py`, `sources.py` (schemas), `render.py` (README), `calendar.py`, `links.py`,
   `check.py` (page snapshots), `issues.py` (GitHub issues via `gh`), `awards/` (crawler, parsers, analyses)
-- `data/`: `routes.yaml`, `sources.yaml`, `snapshots/`, `awards.csv`, `org_types.csv`
+- `data/`: `routes.yaml`, `sources.yaml`, `snapshots/`, `awards.csv`, `org_types.csv`, `org_aliases.csv`
 - `.github/workflows/`: `ci.yml`, `pages.yml` (skipped while the repo is private), `update.yml` (daily
   build, Monday page check)
 - Plan and progress: `docs/plans/`

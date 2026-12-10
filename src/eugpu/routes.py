@@ -103,6 +103,8 @@ def route_warnings(rf: RoutesFile, today: date) -> list[str]:
     for route in rf.routes:
         if route.status == "closed" and any(c >= today for c in route.cutoffs):
             warnings.append(f"{route.id}: status is closed but it lists future cut-offs")
+        if route.status in ("open", "continuous") and route.cutoffs and next_cutoff(route, today) is None:
+            warnings.append(f"{route.id}: open but no future cut-off listed; check the official page for new dates")
         if today - route.verified > STALE_AFTER:
             warnings.append(f"{route.id}: last verified {route.verified}, more than 30 days ago")
     return warnings

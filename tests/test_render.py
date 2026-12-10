@@ -171,3 +171,21 @@ def test_check_readme_fails_on_hand_edit(rf):
 
 def test_check_readme_fails_without_stamp(rf):
     assert not check_readme(readme_with_markers(), rf)
+
+
+@pytest.mark.parametrize("status", ["open", "continuous", "closed"])
+def test_next_cutoff_not_yet_published_when_all_past(valid_routes_data, write_yaml, status):
+    from eugpu.render import next_cutoff_cell
+
+    valid_routes_data["routes"][0].update(status=status, cutoffs=["2026-11-01", "2026-12-01"])
+    valid_routes_data["routes"][0].pop("call_closes")
+    route = load_routes(write_yaml(valid_routes_data)).routes[0]
+    assert next_cutoff_cell(route, TODAY) == "Not yet published"
+
+
+def test_next_cutoff_dash_after_call_ended(valid_routes_data, write_yaml):
+    from eugpu.render import next_cutoff_cell
+
+    valid_routes_data["routes"][0].update(cutoffs=["2026-11-01"], call_closes="2026-11-30")
+    route = load_routes(write_yaml(valid_routes_data)).routes[0]
+    assert next_cutoff_cell(route, TODAY) == "—"

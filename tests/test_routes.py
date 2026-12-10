@@ -140,3 +140,17 @@ def test_display_status_closed_after_call_closes(valid_routes_data, write_yaml):
 def test_display_status_open_on_closing_day(valid_routes_data, write_yaml):
     route = _route(valid_routes_data, write_yaml, status="open", status_note=None, call_closes="2026-12-09")
     assert display_status(route, TODAY) == "Open"
+
+
+def test_warning_open_route_with_only_past_cutoffs(valid_routes_data, write_yaml):
+    valid_routes_data["routes"][0].update(cutoffs=["2026-11-01", "2026-12-01"])
+    valid_routes_data["routes"][0].pop("call_closes")
+    rf = load_routes(write_yaml(valid_routes_data))
+    warnings = route_warnings(rf, TODAY)
+    assert any("test-eu-open" in w and "no future cut-off" in w for w in warnings)
+
+
+def test_no_past_cutoff_warning_when_call_closes_ahead(valid_routes_data, write_yaml):
+    valid_routes_data["routes"][0].update(cutoffs=["2026-11-01"], call_closes="2027-03-01")
+    rf = load_routes(write_yaml(valid_routes_data))
+    assert not any("no future cut-off" in w for w in route_warnings(rf, TODAY))

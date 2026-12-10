@@ -22,7 +22,7 @@ _UNIVERSITY = re.compile(
 _UNIVERSITY_ABBREV = re.compile(r"\b(?:TU|KU|LMU|INSA|UPC|UPM|KIT|DTU|NTNU|UCL)\b")
 _RESEARCH = re.compile(
     r"consiglio nazionale|\bcnr\b|\bcnrs\b|\binria\b|\bcea\b|max[ -]planck|fraunhofer|helmholtz|"
-    r"forschungszentrum|\binfn\b|istituto|institut|institute|\bcent(?:re|er|ro|rum)\b|laborator|"
+    r"forschungszentrum|zentrum|\binfn\b|istituto|institut|institute|\bcent(?:re|er|ro|rum)\b|laborator|"
     r"fondazione|foundation|supercomputing|academy of sciences|akademie|research council|"
     r"\birccs\b|osservatorio|observatory|[ée]nergie atomique|\bcineca\b|\bembl\b|\bcern\b|\becmwf\b",
     re.IGNORECASE,
@@ -52,18 +52,33 @@ def load_overrides(path: Path) -> dict[str, str]:
     return overrides
 
 
+def load_aliases(path: Path) -> dict[str, str]:
+    """data/org_aliases.csv: other spellings of an organisation -> the spelling to use."""
+    path = Path(path)
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8", newline="") as f:
+        aliases = {row["alias"].strip(): row["organisation"].strip() for row in csv.DictReader(f)}
+    for alias, target in aliases.items():
+        if target in aliases:
+            raise OrgTypesError(f"{path}: alias chain {alias!r} -> {target!r} -> {aliases[target]!r}")
+    return aliases
+
+
 def classify_org(name: str, overrides: dict[str, str]) -> str:
     name = (name or "").strip()
     if name in overrides:
         return overrides[name]
     if not name:
         return "unknown"
-    if _COMPANY.search(name):
-        return "company"
+    # name words beat legal forms: "Forschungszentrum Jülich GmbH" is a research centre, and a trailing
+    # "AB" or "SE" may be a region or country code rather than a company form
     if _UNIVERSITY.search(name) or _UNIVERSITY_ABBREV.search(name):
         return "university"
     if _RESEARCH.search(name):
         return "research-centre"
+    if _COMPANY.search(name):
+        return "company"
     if _PUBLIC.search(name):
         return "public"
     return "unknown"

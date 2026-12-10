@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import re
 import sys
 import time
 from pathlib import Path
@@ -14,10 +15,12 @@ from eugpu.awards.parse import (
     FeedFacts,
     is_country,
     normalize_country,
+    normalize_partition,
     normalize_unit,
     parse_listing,
     parse_project,
-    slug,
+    split_org_line,
+    url_key,
     split_trailing_country,
 )
 
@@ -159,14 +162,28 @@ def clean_row(row: dict[str, str]) -> dict[str, str]:
     if not row["country"] and is_country(row["organisation"]):
         row["organisation"], row["country"] = "", normalize_country(row["organisation"])
     if row["country"] and not is_country(row["country"]):
-        # an earlier parser read "PI, Organisation[ Country]" as "Organisation, Country"
+        # an earlier parser read "PI, Organisation Country" as "Organisation, Country". Repair only when a
+        # known country can be split off; an unknown country is left for tests/test_data.py to flag.
         split = split_trailing_country(row["country"])
-        organisation, country = split if split else (row["country"], "")
-        if not row["pi"]:
-            row["pi"] = row["organisation"]
-        row["organisation"], row["country"] = organisation, country
+        if split:
+            if not row["pi"]:
+                row["pi"] = row["organisation"]
+            row["organisation"], row["country"] = split
+    if ";" in row["organisation"]:
+        # several institutions in one cell: the first leads, the rest join other_organisations
+        entries = [e for e in (split_org_line(part, False) for part in row["organisation"].split(";")) if e[1]]
+        if entries:
+            _, organisation, country = entries[0]
+            row["organisation"] = organisation
+            row["country"] = country or row["country"]
+            extra = [org for _, org, _ in entries[1:]]
+            row["other_organisations"] = "; ".join(extra + [row["other_organisations"]])
+    if row["country"] and row["organisation"].endswith(", " + row["country"]):
+        row["organisation"] = row["organisation"][: -len(", " + row["country"])]
     if row["resource_unit"]:
         row["resource_unit"] = normalize_unit(row["resource_unit"])
+    if row["partition"]:
+        row["partition"] = normalize_partition(row["partition"])
     others = [o.strip() for o in row["other_organisations"].split(";")]
     row["other_organisations"] = "; ".join(o for o in others if o)
     return row
@@ -177,6 +194,7 @@ def merge(
     new_rows: list[dict[str, str]],
     feed: dict[str, FeedFacts],
     overrides: dict[str, str],
+    aliases: dict[str, str] | None = None,
 ) -> list[dict[str, str]]:
     by_url = {r["url"]: {**_blank(), **r} for r in existing}
     for row in new_rows:
@@ -184,7 +202,11 @@ def merge(
 
     for row in by_url.values():
         clean_row(row)
-        facts = feed.get(slug(row["url"]))
+        if aliases:
+            row["organisation"] = aliases.get(row["organisation"], row["organisation"])
+            others = [aliases.get(o, o) for o in row["other_organisations"].split("; ") if o]
+            row["other_organisations"] = "; ".join(others)
+        facts = feed.get(url_key(row["url"]))
         if facts:
             for name in FEED_FIELDS:
                 value = getattr(facts, name)
@@ -193,4 +215,23 @@ def merge(
             if facts.sectors and not row["sectors"]:
                 row["sectors"] = "; ".join(facts.sectors)
         row["org_type"] = classify_org(row["organisation"], overrides)
-    return sorted(by_url.values(), key=lambda r: r["url"])
+    return sorted(_drop_duplicates(by_url.values()), key=lambda r: r["url"])
+
+
+def _award_key(row: dict[str, str]) -> tuple[str, ...]:
+    title = re.sub(r"[^a-z0-9]", "", row["title"].lower())
+    return (title, row["partition"], row["resources"], row["resource_unit"], row["pi"])
+
+
+def _drop_duplicates(rows) -> list[dict[str, str]]:
+    """The site sometimes publishes one award twice ('<slug>_en' and '<slug>-0_en'). Keep the fuller row,
+    then the shorter URL. Same title with a different system, amount or PI is a different award."""
+    def rank(row: dict[str, str]) -> tuple:
+        return (-sum(bool(v) for v in row.values()), len(row["url"]), row["url"])
+
+    best: dict[tuple[str, ...], dict[str, str]] = {}
+    for row in rows:
+        key = _award_key(row) if row["title"] else (row["url"],)
+        if key not in best or rank(row) < rank(best[key]):
+            best[key] = row
+    return list(best.values())

@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
+from urllib.parse import urlparse
 
 from bs4 import BeautifulSoup
 
@@ -82,16 +83,28 @@ def _text(el) -> str:
     return " ".join(el.get_text(" ").split())
 
 
-def slug(url: str) -> str:
-    return url.rstrip("/").rsplit("/", 1)[-1]
+def url_key(url: str) -> str:
+    """The URL path: the feed and the crawl agree on it. The last segment alone is not unique: an older
+    award under /results/awarded-projects/ can share it with a newer one at the root."""
+    return urlparse(url).path.rstrip("/")
+
+
+_NUMBERS = re.compile(r"\s*(\d[\d\s,.;/+\u00a0\u202f]*(?:\band\b[\d\s,.;/+\u00a0\u202f]*)*)")
+_AMOUNT_SEPARATOR = re.compile(r"\s*(?:;|/|\+|\band\b|,\s)\s*")
 
 
 def parse_amount(text: str) -> int | None:
-    match = re.match(r"\s*(\d[\d\s,.  ]*)", text)
+    """'80 000' -> 80000. A list of amounts, one per system ('500691, 3200000'), is added up:
+    the page gives a single unit for all of them."""
+    match = _NUMBERS.match(text)
     if not match:
         return None
-    digits = re.sub(r"\D", "", match.group(1))
-    return int(digits) if digits else None
+    total, found = 0, False
+    for part in _AMOUNT_SEPARATOR.split(match.group(1)):
+        digits = re.sub(r"\D", "", part)
+        if digits:
+            total, found = total + int(digits), True
+    return total if found else None
 
 
 def normalize_unit(unit: str) -> str:
@@ -102,8 +115,28 @@ def normalize_unit(unit: str) -> str:
     return unit
 
 
+PARTITIONS = [
+    "Leonardo Booster", "Leonardo DCGP", "LUMI-G", "LUMI-C", "MareNostrum 5 ACC", "MareNostrum 5 GPP",
+    "MeluXina GPU", "MeluXina CPU", "MeluXina FPGA", "MeluXina", "Vega CPU", "Vega GPU", "Karolina CPU",
+    "Karolina GPU", "Discoverer CPU", "Discoverer GPU", "Deucalion ARM", "Deucalion x86", "Deucalion GPU",
+    "JUPITER Booster", "Arrhenius GPU", "Daedalus GPU", "Alice Recoque",
+]
+
+
+def _partition_key(name: str) -> str:
+    key = re.sub(r"[\s\-_]", "", name.lower())
+    key = re.sub(r"^mn5", "marenostrum5", key)
+    return key.replace("accc", "acc")  # a typo seen on one page
+
+
+_PARTITION_BY_KEY = {_partition_key(p): p for p in PARTITIONS}
+
+
 def normalize_partition(name: str) -> str:
-    return re.sub(r"MareNostrum\s*5", "MareNostrum 5", " ".join(name.split()))
+    """One canonical spelling per system; several systems joined with ' / '."""
+    parts = re.split(r"\s*(?:/|,|;|\band\b)\s*", " ".join(name.split()))
+    canonical = [_PARTITION_BY_KEY.get(_partition_key(p), p) for p in parts if p]
+    return " / ".join(canonical)
 
 
 def normalize_country(name: str) -> str:
@@ -126,7 +159,7 @@ def parse_listing(html: bytes | str) -> tuple[list[ListingItem], int | None]:
     return items, (max(pages) if pages else None)
 
 
-def _split_org_line(line: str, has_pi: bool) -> tuple[str | None, str | None, str | None]:
+def split_org_line(line: str, has_pi: bool) -> tuple[str | None, str | None, str | None]:
     line = line.strip(" ;")
     if " - " in line:  # "Name, Organisation - Country"
         head, tail = line.rsplit(" - ", 1)
@@ -161,7 +194,7 @@ def parse_project(html: bytes | str) -> ProjectFacts:
         label = _text(title)
         title.extract()
         value = _text(block)
-        if label.startswith("Awarded Resources"):
+        if re.match(r"(?:Awarded|Allocated|Allocation) Resources", label):
             facts.resources = parse_amount(value)
             unit = re.search(r"\(in ([^)]+)\)", label)
             facts.resource_unit = normalize_unit(unit.group(1)) if unit else None
@@ -182,7 +215,7 @@ def parse_project(html: bytes | str) -> ProjectFacts:
             lines = [_text(item)]
         has_pi = "Investigator" in label
         entries = [part for line in lines for part in line.split(";") if part.strip()]
-        parsed = [_split_org_line(entry, has_pi and i == 0) for i, entry in enumerate(entries)]
+        parsed = [split_org_line(entry, has_pi and i == 0) for i, entry in enumerate(entries)]
         parsed = [p for p in parsed if p[1] or p[2]]
         if parsed:
             facts.pi, facts.organisation, facts.country = parsed[0]
@@ -192,7 +225,7 @@ def parse_project(html: bytes | str) -> ProjectFacts:
 
 
 def parse_feed(xml: bytes | str) -> dict[str, FeedFacts]:
-    """Feed entries keyed by project slug (the last URL segment)."""
+    """Feed entries keyed by url_key (the project page path)."""
     root = ET.fromstring(xml)
     entries: dict[str, FeedFacts] = {}
     for item in root.findall("./channel/item"):
@@ -214,5 +247,5 @@ def parse_feed(xml: bytes | str) -> dict[str, FeedFacts]:
                 facts.domain = value
             elif domain == "AI factory sectors":
                 facts.sectors.append(value)
-        entries[slug(link)] = facts
+        entries[url_key(link)] = facts
     return entries

@@ -10,7 +10,7 @@ from eugpu.awards.parse import (
     parse_feed,
     parse_listing,
     parse_project,
-    slug,
+    url_key,
 )
 
 F = Path(__file__).parent / "fixtures" / "awards"
@@ -97,20 +97,22 @@ def test_normalisers():
 def test_parse_feed():
     feed = parse_feed(read("feed.xml"))
     assert len(feed) == 3
-    entry = feed["scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en"]
+    entry = feed["/scaling-open-weights-hybrid-mamba-transformer-25t-tokens_en"]
     assert entry.access_mode == "AI Large Scale Access"
     assert entry.call_cut_off == "August 2026"
     assert entry.country == "Italy"
     assert entry.partition == "MareNostrum 5 ACC"
     assert entry.domain == "Engineering, Mathematics and Computer Sciences"
     assert entry.sectors == ["Language"]
-    lawtech = feed["ontology-grounded-environments-reliable-traceable-agentic-ai-turkish-legal-and-enterprise-work_en"]
+    lawtech = feed["/ontology-grounded-environments-reliable-traceable-agentic-ai-turkish-legal-and-enterprise-work_en"]
     assert lawtech.sectors == ["Language", "Lawtech"]
 
 
-def test_slug():
-    assert slug(BASE_URL + "/results/awarded-projects/abc_en") == "abc_en"
-    assert slug("https://eurohpc-ju.europa.eu/abc_en") == "abc_en"
+def test_url_key_keeps_the_path():
+    # two different awards can share the last segment under / and /results/awarded-projects/
+    assert url_key(BASE_URL + "/results/awarded-projects/abc_en") == "/results/awarded-projects/abc_en"
+    assert url_key(BASE_URL + "/abc_en") == "/abc_en"
+    assert url_key("https://eurohpc-ju.europa.eu/abc_en/") == "/abc_en"
 
 
 def test_country_punctuation_stripped():
@@ -198,3 +200,50 @@ def test_country_aliases():
     assert p.other_organisations == ["Ruhr-Universität Bochum"]
     assert normalize_country("USA") == "United States"
     assert normalize_country("The Netherlands") == "Netherlands"
+
+
+@pytest.mark.parametrize(
+    "text, expected",
+    [
+        ("500691, 3200000", 3700691),  # FORTRESS: one amount per partition
+        ("50 069; 13 200 000", 13250069),
+        ("100 000 / 50 000", 150000),
+        ("50,000,000", 50000000),
+        ("1,000, 2,000", 3000),
+        ("13 200 000", 13200000),
+    ],
+)
+def test_amount_lists_are_added(text, expected):
+    assert parse_amount(text) == expected
+
+
+@pytest.mark.parametrize(
+    "raw, expected",
+    [
+        ("Leonardo BOOSTER", "Leonardo Booster"),
+        ("Lumi G", "LUMI-G"),
+        ("Lumi-G", "LUMI-G"),
+        ("LUMI -G", "LUMI-G"),
+        ("MN5 ACC", "MareNostrum 5 ACC"),
+        ("MARENOSTRUM 5 ACC", "MareNostrum 5 ACC"),
+        ("Marenostrum 5 ACCC", "MareNostrum 5 ACC"),
+        ("MareNostrum5 GPP", "MareNostrum 5 GPP"),
+        ("Meluxina GPU", "MeluXina GPU"),
+        ("Meluxina", "MeluXina"),
+        ("LUMI-C / LUMI -G", "LUMI-C / LUMI-G"),
+        ("LUMI-C and LUMI-G", "LUMI-C / LUMI-G"),
+        ("Karolina CPU/ Karolina GPU", "Karolina CPU / Karolina GPU"),
+        ("Leonardo Booster, MareNostrum 5 GPP", "Leonardo Booster / MareNostrum 5 GPP"),
+        ("Some New System", "Some New System"),
+    ],
+)
+def test_partition_names_are_canonical(raw, expected):
+    assert normalize_partition(raw) == expected
+
+
+@pytest.mark.parametrize("label", ["Awarded Resources", "Allocated Resources", "Allocation Resources"])
+def test_resource_label_variants(label):
+    html = (f'<div class="ecl-fact-figures__value"><div class="ecl-fact-figures__title">{label} (in node hours)'
+            '</div>186,484 / 3,505</div>')
+    facts = parse_project(html)
+    assert (facts.resources, facts.resource_unit) == (189989, "node hours")

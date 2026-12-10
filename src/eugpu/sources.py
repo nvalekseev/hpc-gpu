@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+import soupsieve
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator, model_validator
 
 from eugpu._yaml import check_https, check_kebab, read_yaml
@@ -31,6 +32,10 @@ class Source(BaseModel):
     def _selector(cls, v: str) -> str:
         if not v.strip():
             raise ValueError("selector must not be empty")
+        try:
+            soupsieve.compile(v)
+        except soupsieve.SelectorSyntaxError as exc:
+            raise ValueError(f"selector {v!r} is not a valid CSS selector: {exc}") from exc
         return v
 
     @field_validator("ignore")
