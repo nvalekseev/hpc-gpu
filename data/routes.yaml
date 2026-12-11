@@ -71,7 +71,7 @@ routes:
     cutoffs: [2026-02-27, 2026-04-30, 2026-06-30, 2026-09-01, 2026-10-30, 2026-12-11]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en
-    verified: 2026-12-09
+    verified: 2026-12-11
 
   - id: eurohpc-development
     name: EuroHPC Development Access
@@ -89,7 +89,7 @@ routes:
               2026-09-01, 2026-10-01, 2026-11-01, 2026-12-01]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en
-    verified: 2026-12-10
+    verified: 2026-12-11
 
   - id: eurohpc-benchmark
     name: EuroHPC Benchmark Access
@@ -107,7 +107,7 @@ routes:
               2026-08-01, 2026-09-01, 2026-10-01, 2026-11-01, 2026-12-01]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en
-    verified: 2026-12-10
+    verified: 2026-12-11
 
   - id: eurohpc-regular
     name: EuroHPC Regular Access
@@ -124,7 +124,7 @@ routes:
     cutoffs: [2026-03-30, 2026-09-04]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en
-    verified: 2026-12-09
+    verified: 2026-12-11
 
   - id: eurohpc-extreme-scale
     name: EuroHPC Extreme Scale Access
@@ -141,7 +141,7 @@ routes:
     cutoffs: [2026-05-04, 2026-10-26]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-extreme-scale-access-mode_en
-    verified: 2026-12-09
+    verified: 2026-12-11
 
   # --- National schemes -------------------------------------------------------------------------
   - id: it-it4lia
