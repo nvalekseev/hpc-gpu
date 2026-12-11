@@ -38,6 +38,7 @@ python -m eugpu review           # keep the "Routes need a review" issue current
 - `src/eugpu/`: `routes.py`, `sources.py` (schemas), `render.py` (README), `calendar.py`, `links.py`,
   `check.py` (page snapshots), `issues.py` (GitHub issues via `gh`), `awards/` (crawler, parsers, analyses)
 - `data/`: `routes.yaml`, `sources.yaml`, `snapshots/`, `awards.csv`, `awards_crawled.txt`, `org_types.csv`, `org_aliases.csv`
-- `.github/workflows/`: `ci.yml`, `pages.yml` (calendar feed on GitHub Pages), `update.yml` (daily build
-  and review issue; Mondays: page check and new awards)
+- `.github/workflows/`: `ci.yml`, `pages.yml` (calendar feed on GitHub Pages), `update.yml` (build
+  and review issue at 06:17 UTC, backup at 18:17; Monday mornings also page check and new awards, chosen by
+  `github.event.schedule`, not the date, since GitHub can start a scheduled run many hours late)
 - Plan and progress: `docs/plans/`

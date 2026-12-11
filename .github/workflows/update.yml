@@ -2,15 +2,19 @@ name: Update
 
 # Every day: re-render the README table so "Next cut-off" and "Closed" stay right, and keep the
 # "Routes need a review" issue in step with stale or inconsistent rows.
-# Mondays (or a manual run): also check the source pages, open issues for changes, and add new
-# EuroHPC awarded projects to data/awards.csv.
+# Monday mornings (or a manual run): also check the source pages, open issues for changes, and add
+# new EuroHPC awarded projects to data/awards.csv.
 # Scheduled runs only happen on the default branch. Pushes made with GITHUB_TOKEN do not start other
 # workflows, so this job runs the same checks as CI before it commits.
 
 on:
+  # Minute 17, not 0: GitHub delays or drops scheduled runs at the top of the hour, its busiest time.
+  # The weekly steps test github.event.schedule, not today's date: a Monday run that GitHub starts
+  # after midnight is still the Monday run. If you change a cron, change the matching `if:` below.
   schedule:
-    # minute 17, not 0: GitHub delays or drops scheduled runs at the top of the hour, its busiest time
-    - cron: "17 6 * * *"
+    - cron: "17 6 * * 0,2-6" # mornings except Monday: table and review issue
+    - cron: "17 6 * * 1" # Monday morning: the same, plus page check and new awards
+    - cron: "17 18 * * *" # backup in case GitHub dropped the morning run; a no-op otherwise
   workflow_dispatch:
     inputs:
       check:
@@ -45,10 +49,6 @@ jobs:
       - name: Rebuild the table
         run: python -m eugpu build
 
-      - name: Is it Monday?
-        id: day
-        run: echo "dow=$(date -u +%u)" >> "$GITHUB_OUTPUT"
-
       - name: Keep the review issue current
         env:
           GH_TOKEN: ${{ github.token }}
@@ -58,7 +58,7 @@ jobs:
 
       - name: Check the source pages
         id: check
-        if: (github.event_name == 'workflow_dispatch' && inputs.check) || (github.event_name == 'schedule' && steps.day.outputs.dow == '1')
+        if: (github.event_name == 'workflow_dispatch' && inputs.check) || (github.event_name == 'schedule' && github.event.schedule == '17 6 * * 1')
         run: python -m eugpu check --report "$RUNNER_TEMP/report.json"
 
       - name: Open or update issues
@@ -70,7 +70,7 @@ jobs:
           python -m eugpu issues --report "$RUNNER_TEMP/report.json"
 
       - name: Add new awarded projects
-        if: (github.event_name == 'workflow_dispatch' && inputs.awards) || (github.event_name == 'schedule' && steps.day.outputs.dow == '1')
+        if: (github.event_name == 'workflow_dispatch' && inputs.awards) || (github.event_name == 'schedule' && github.event.schedule == '17 6 * * 1')
         run: |
           python -m eugpu awards
           python -m eugpu awards --analyse

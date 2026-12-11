@@ -38,3 +38,46 @@ def test_daily_update_avoids_the_top_of_the_hour():
     for entry in on["schedule"]:
         minute = entry["cron"].split()[0]
         assert minute.isdigit() and int(minute) not in (0, 30), entry["cron"]
+
+
+def _crons() -> list[str]:
+    return [entry["cron"] for entry in _load("update.yml")[True]["schedule"]]
+
+
+def _days(cron: str) -> set[int]:
+    # day-of-week field as a set of 0..6 (0 = Sunday); supports *, lists and ranges
+    field = cron.split()[4]
+    if field == "*":
+        return set(range(7))
+    days: set[int] = set()
+    for part in field.split(","):
+        lo, _, hi = part.partition("-")
+        days.update(range(int(lo), int(hi or lo) + 1))
+    return days
+
+
+def test_weekly_steps_follow_their_own_schedule_not_the_clock():
+    # a Monday run delayed past midnight saw "Tuesday" and skipped the week's page check;
+    # github.event.schedule names the cron that started the run, however late it starts
+    steps = _load("update.yml")["jobs"]["update"]["steps"]
+    text = yaml.safe_dump(steps)
+    assert "date -u +%u" not in text and "steps.day" not in text
+    weekly = [s for s in steps if s.get("name") in ("Check the source pages", "Add new awarded projects")]
+    assert len(weekly) == 2
+    for step in weekly:
+        crons = [c for c in _crons() if f"github.event.schedule == '{c}'" in step["if"]]
+        assert len(crons) == 1, step["if"]
+        assert _days(crons[0]) == {1}  # Mondays
+
+
+def test_every_day_has_one_morning_run_and_a_backup_later():
+    # GitHub may drop a scheduled run; a later run the same day keeps "Next cut-off" right
+    by_hour: dict[int, list[set[int]]] = {}
+    for cron in _crons():
+        by_hour.setdefault(int(cron.split()[1]), []).append(_days(cron))
+    assert len(by_hour) == 2, _crons()
+    for hour, day_sets in by_hour.items():
+        covered = [d for days in day_sets for d in days]
+        assert sorted(covered) == list(range(7)), (hour, day_sets)  # each day once, no double runs
+    morning, backup = sorted(by_hour)
+    assert backup - morning >= 6
