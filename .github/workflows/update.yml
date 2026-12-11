@@ -9,7 +9,8 @@ name: Update
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    # minute 17, not 0: GitHub delays or drops scheduled runs at the top of the hour, its busiest time
+    - cron: "17 6 * * *"
   workflow_dispatch:
     inputs:
       check:

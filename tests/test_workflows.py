@@ -29,3 +29,12 @@ def test_pages_deploy_retries_once():
     first, retry = deploys
     assert first.get("continue-on-error") is True
     assert retry["if"] == f"steps.{first['id']}.outcome == 'failure'"
+
+
+def test_daily_update_avoids_the_top_of_the_hour():
+    # GitHub delays or drops scheduled runs at minute 0, its busiest time: the 06:00 run of
+    # 2026-12-10 started at 21:51, and the one of 2026-12-11 had not started by 07:19
+    on = _load("update.yml")[True]  # PyYAML reads the bare key `on` as True
+    for entry in on["schedule"]:
+        minute = entry["cron"].split()[0]
+        assert minute.isdigit() and int(minute) not in (0, 30), entry["cron"]
