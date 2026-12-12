@@ -13,7 +13,7 @@ publish no hours or prices; "Upcoming" rows are AI Factories you cannot apply to
 EU-wide AI Factories calls.
 
 <!-- routes:start -->
-<!-- built: 2026-12-10 -->
+<!-- built: 2026-12-12 -->
 
 ### EU-wide
 
@@ -22,7 +22,7 @@ EU-wide AI Factories calls.
 | [AI Factories Playground](https://eurohpc-ju.europa.eu/playground-access-ai-factories_en) | Industry users, new or entry level; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | small allocations (per-system limits on the call page) | 1, 2 or 3 months | within 2 working days | Open (MareNostrum 5 ACC, MeluXina GPU, Discoverer GPU and JUPITER Booster unavailable due to demand) | Any time |
 | [AI Factories Fast Lane](https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en) | Industry users familiar with HPC; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | up to 50,000 | 1, 2 or 3 months | within 4 working days | Open (MareNostrum 5 ACC, JUPITER Booster, Arrhenius GPU, MeluXina GPU and Discoverer GPU unavailable due to demand) | Any time |
 | [AI Factories Large Scale](https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en) | Industry users with high-impact AI work; peer reviewed; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | over 50,000 | 3, 6 or 12 months | within 10 working days of the cut-off | Open (Leonardo Booster and LUMI-G unavailable for new allocations) | 2026-12-15 10:00 CET |
-| [AI for Science and Collaborative EU Projects](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en) | Scientific and public-sector users; industry only within EU-funded R&I projects (e.g. Horizon Europe, Digital Europe) | node hours, per-system limits on the call page | 6 months | within 1 month of the cut-off | Open | 2026-12-11 10:00 CET |
+| [AI for Science and Collaborative EU Projects](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en) | Scientific and public-sector users; industry only within EU-funded R&I projects (e.g. Horizon Europe, Digital Europe) | node hours, per-system limits on the call page | 6 months | within 1 month of the cut-off | Open | Not yet published |
 | [EuroHPC Development Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en) | Code, algorithm and AI-method development before applying for Regular or Extreme Scale | small number of node hours | 1 year | up to 2-3 weeks after submission | Open (monthly cut-offs; first come, first served within the monthly quota) | Not yet published |
 | [EuroHPC Benchmark Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en) | Scalability tests and AI application tests ahead of a Regular or Extreme Scale proposal | limited number of node hours | up to 3 months | up to 2-3 weeks after submission | Open (monthly cut-offs; first come, first served within the monthly quota) | Not yet published |
 | [EuroHPC Regular Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en) | All fields of science, industry and public sector; separate scientific, industry and public administration tracks | large allocations in node hours | 1 year | about 4 months after the cut-off | Open (continuously open; cut-offs announced on the call page) | Not yet published |
