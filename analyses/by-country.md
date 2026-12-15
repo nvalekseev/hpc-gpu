@@ -1,6 +1,6 @@
 # EuroHPC awards by country
 
-Source: [EuroHPC JU awarded projects](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en), crawled 2026-12-09, 496 projects. Data: [`data/awards.csv`](../data/awards.csv).
+Source: [EuroHPC JU awarded projects](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en), crawled 2026-12-15, 496 projects. Data: [`data/awards.csv`](../data/awards.csv).
 
 Coverage: peer-reviewed access modes only (Regular, Extreme Scale, AI & Data-Intensive, AI for Science, AI Large Scale). Playground, Fast Lane, Development and Benchmark awards are not published. Resources come in different units (node, core, GPU hours) and are never added across units; node hours are kept apart for GPU and CPU partitions, because a GPU node hour is worth far more than a CPU one. Organisation types come from names and a hand-kept list; `unknown` means not classified yet. Access mode is known only for awards seen in the EuroHPC feed.
 
