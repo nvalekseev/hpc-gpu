@@ -1,13 +1,13 @@
 # Organisations with the most EuroHPC awards
 
-Source: [EuroHPC JU awarded projects](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en), crawled 2026-12-15, 496 projects. Data: [`data/awards.csv`](../data/awards.csv).
+Source: [EuroHPC JU awarded projects](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en), crawled 2026-12-21, 504 projects. Data: [`data/awards.csv`](../data/awards.csv).
 
 Coverage: peer-reviewed access modes only (Regular, Extreme Scale, AI & Data-Intensive, AI for Science, AI Large Scale). Playground, Fast Lane, Development and Benchmark awards are not published. Resources come in different units (node, core, GPU hours) and are never added across units; node hours are kept apart for GPU and CPU partitions, because a GPU node hour is worth far more than a CPU one. Organisation types come from names and a hand-kept list; `unknown` means not classified yet. Access mode is known only for awards seen in the EuroHPC feed.
 
 | Organisation | Country | Type | Projects | Resources |
 |---|---|---|---|---|
+| Barcelona Supercomputing Center | Spain | research-centre | 14 | 284,413,465 core hours; 634,586 GPU node hours; 370,000 CPU node hours |
 | Sapienza University of Rome | Italy | university | 13 | 88,400,000 core hours; 2,545,969 GPU node hours; 153,000 CPU node hours |
-| Barcelona Supercomputing Center | Spain | research-centre | 12 | 284,413,465 core hours; 519,441 GPU node hours; 370,000 CPU node hours |
 | University of Bologna | Italy | university | 8 | 1,108,908 GPU node hours; 656,000 CPU node hours |
 | University of the Basque Country | Spain | university | 7 | 934,456 GPU node hours; 112,986 CPU node hours |
 | KTH Royal Institute of Technology | Sweden | university | 6 | 41,320,000 core hours; 265,992 CPU node hours; 189,989 node hours (mixed or unknown) |

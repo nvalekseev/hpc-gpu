@@ -1,10 +1,10 @@
 # Who got EuroHPC hours in Italy
 
-Source: [EuroHPC JU awarded projects](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en), crawled 2026-12-15, 496 projects. Data: [`data/awards.csv`](../data/awards.csv).
+Source: [EuroHPC JU awarded projects](https://www.eurohpc-ju.europa.eu/results/awarded-projects_en), crawled 2026-12-21, 504 projects. Data: [`data/awards.csv`](../data/awards.csv).
 
 Coverage: peer-reviewed access modes only (Regular, Extreme Scale, AI & Data-Intensive, AI for Science, AI Large Scale). Playground, Fast Lane, Development and Benchmark awards are not published. Resources come in different units (node, core, GPU hours) and are never added across units; node hours are kept apart for GPU and CPU partitions, because a GPU node hour is worth far more than a CPU one. Organisation types come from names and a hand-kept list; `unknown` means not classified yet. Access mode is known only for awards seen in the EuroHPC feed.
 
-107 projects whose lead organisation is in Italy (partners elsewhere are not counted).
+108 projects whose lead organisation is in Italy (partners elsewhere are not counted).
 
 ## By organisation type
 
@@ -14,6 +14,7 @@ Coverage: peer-reviewed access modes only (Regular, Extreme Scale, AI & Data-Int
 | research-centre | 27 | 120,500,000 core hours; 2,178,810 GPU node hours; 1,508,663 CPU node hours; 42,000 node hours (mixed or unknown) |
 | company | 18 | 17,405,000 GPU hours; 4,300,000 GPU node hours; 254,410 CPU node hours |
 | public | 1 | 100,000 GPU hours |
+| unknown | 1 | 40,000 GPU node hours |
 
 ## Projects
 
@@ -84,6 +85,7 @@ Coverage: peer-reviewed access modes only (Regular, Extreme Scale, AI & Data-Int
 | [Forward-Modeling the First Billion Years](https://www.eurohpc-ju.europa.eu/results/awarded-projects/forward-modeling-first-billion-years_en) | Scuola Normale Superiore | university | Vega CPU | 10,000,000 core hours | — | 1 November 2022 - 31 October 2023 |
 | [Multimodal Foundation Model for Structure-Aware Variant Effect Prediction](https://www.eurohpc-ju.europa.eu/multimodal-foundation-model-structure-aware-variant-effect-prediction_en) | Telethon Institute of Genetics and Medicine | research-centre | MeluXina | 42,000 node hours (mixed or unknown) | — | February 2026 - August 2026 |
 | [Design Principles for Non-Aromatic Fluorescence in Biology (DpNAFB)](https://www.eurohpc-ju.europa.eu/design-principles-non-aromatic-fluorescence-biology-dpnafb_en) | The Abdus Salam International Center for Theoretical Physics | research-centre | MareNostrum 5 ACC | 1,500,000 GPU node hours | — | 1 May 2024 - 30 April 2025 |
+| [Meetween: My Personal AI Mediator for Virtual Meetings](https://www.eurohpc-ju.europa.eu/meetween-my-personal-ai-mediator-virtual-meetings_en) | Translated Sr l | unknown | MareNostrum 5 ACC | 40,000 GPU node hours | AI for Science and Collaborative EU Projects | October 2026 - April 2027 |
 | [High-Fidelity Scale Resolving Simulations of an Axisymmetric Transonic Bump (HFATB)](https://www.eurohpc-ju.europa.eu/results/awarded-projects/high-fidelity-scale-resolving-simulations-axisymmetric-transonic-bump-hfatb_en) | University of Bergamo | university | Vega CPU | 12,000,000 core hours | — | 1 July 2022 - 30 June 2023 |
 | [From methane and iron nanoparticles to “Turquoise" H2 and carbon nanotubes: simulating the whole catalytic process inside a reactor](https://www.eurohpc-ju.europa.eu/methane-and-iron-nanoparticles-turquoise-h2-and-carbon-nanotubes-simulating-whole-catalytic-process_en) | University of Bologna | university | Leonardo Booster | 639,615 GPU node hours | — | 1 May 2024 - 30 April 2025 |
 | [GenAIDet](https://www.eurohpc-ju.europa.eu/genaidet_en) | University of Bologna | university | Leonardo Booster | 82,984 GPU node hours | — | December 2025 - June 2026 |
