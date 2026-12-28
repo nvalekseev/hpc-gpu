@@ -27,11 +27,11 @@ Showing results 1 to 3
 Status
 Upcoming and open
 Call status: Open
-Fast Lane Access to AI factories
-Fast Lane access is intended for SMEs and startups performing AI activities that require medium size allocations.
-Call status: Open
 Playground Access to AI factories
 Playground mode is intended for SMEs, startups and entry level users. It offers rapid, FIFO access to test technologies, including access within 2 working days and onboarding services for new users.
+Call status: Open
+Fast Lane Access to AI factories
+Fast Lane access is intended for SMEs and startups performing AI activities that require medium size allocations.
 Call status: Open
 EuroHPC JU Call for Proposals for AI for Science and Collaborative EU Projects
 This access mode covers all types of scientific users (whether funded or not by national or European programmes), users from public sector, as well as industrial users participating in R&I projects funded by EU Programmes such Horizon Europe or the Digital Europe Programme.
