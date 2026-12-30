@@ -325,6 +325,9 @@ routes fit and why, the eligibility rules, the next cut-offs, and drafts an appl
 
 ## Contributing a route or a correction
 
+Found a mistake or a missing route? [Fill in the short form](https://github.com/nvalekseev/hpc-gpu/issues/new?template=route-correction.yml);
+no code needed. To fix it yourself:
+
 1. Edit [`data/routes.yaml`](data/routes.yaml). Copy facts from the official page and set `verified` to
    today's date. Never guess a cut-off date.
 2. If the route has its own page, add it to [`data/sources.yaml`](data/sources.yaml) with a narrow CSS

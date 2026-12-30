@@ -1,0 +1,46 @@
+name: Wrong or missing route
+description: A date, status, rule or link in the table is wrong, or a public GPU route is missing.
+title: "Route: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every fact in the table comes from an official page, so the link below matters most.
+        This issue is public: please leave out personal or confidential details.
+  - type: input
+    id: route
+    attributes:
+      label: Which route?
+      description: The name in the table, or the name of the missing scheme and its country.
+      placeholder: e.g. NHR Large Project, Germany
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - Cut-off date
+        - Open or closed status
+        - Who can apply
+        - GPU hours, duration or cost
+        - Broken link
+        - Missing route
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official page that shows it
+      description: A link to the scheme's own page. If you know it only from an email or a call, say so here.
+      placeholder: https://
+    validations:
+      required: true
