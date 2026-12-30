@@ -1,0 +1,137 @@
+Procurement - Compute - Strategic Assets – Visa
+Offer Beyond Investment
+We don’t just invest. We provide access to the UK’s biggest AI supercomputers, R&D support to create strategic assets, and procurement opportunities. Tools only government can offer.
+↓
+Procurement
+↓
+compute
+↓
+Strategic Assets
+↓
+VISA
+Procurement
+Government as your customer
+The Sovereign AI R&D Procurement Scheme is a new route for Britain’s most ambitious AI companies to build novel AI capabilities to solve real challenges set by government.
+The Scheme is a core part of our integrated offer to back the UK’s most promising AI companies. It has been designed to help companies establish a direct supplier-customer relationship with public-sector organisations and to develop solutions that address government priorities and deliver public benefit. By becoming an early customer, government can help companies validate their technology in real-world settings and create a pathway to wider commercialisation.
+Up to £180 million is available over the lifetime of the scheme for UK-registered startups and SMEs building AI capabilities in the UK. The scheme has been deliberately designed to help innovative startups to participate in public procurement, removing the barriers typically faced.
+The scheme is challenge-led, with four launched today and more coming over time. Suppliers retain ownership of their intellectual property and are encouraged to commercialise the capabilities developed through the scheme.
+Apply now
+Budget
+£180M available
+Up to £180 million available for government contracts to purchase novel AI solutions.
+Required Reading
+Competition Guidance
+Read the competition guidance before applying, which includes eligibility requirements, the assessment process, and competition dates.
+download pdf
+Initial Challenge Areas
+01 / 04
+AI for a more productive NHS
+Build systems that unlock NHS productivity at scale, whether automating workflows, coordinating care, or supporting decision-making across services. Reduce cost, free capacity, and improve staff experience while delivering measurable system-wide efficiency gains, aligned to the ambition of the NHS 10 Year Health Plan.
+01
+NHS
+02 / 04
+Integrate AI at pace across Defence mission environments
+Develop open, secure, and modular-by-design AI capabilities that can operate on platform, in the field, and by dismounted forces in close combat. Defence’s competitive edge is defined by its ability to integrate emerging technologies at speed, with a high tolerance for the rapid employment of low-TRL technologies. Defence operates concurrently from enterprise to edge, across disconnected and distributed environments at every classification, but has critical gaps in edge AI deployment now.
+02
+Defence
+03 / 04
+Increase compute efficiency
+Drive efficiency and effectiveness in public compute infrastructure, to help deliver expansion of the AI Research Resource (AIRR), through trialling and deploying novel hardware or software supporting compute efficiency and heterogeneous systems development.
+Compute
+03
+04 / 04
+Enabling safe AI agent adoption
+Produce an evidence-based, operational, and ideally automated risk management approach for CISOs to support risk-based decision-making for specific agents in specific contexts. The risk management approach should include both resilience and cyber security risks. Alternatively, or in addition, develop an evidence-based approach to reducing operational risk of specific agents through architecture, monitoring, and controls, while supporting agentic adoption and innovation at pace. Solutions that support wide-scale adoption, such as those built on open-source frameworks, will be preferred.
+04
+AI Agents
+Compute
+AI Research Resource (AIRR)
+Sovereign AI provides high-potential UK startups with a route to access the AI Research Resource (AIRR).
+AIRR is the UK’s national AI compute capability, powered by the country’s most advanced supercomputers, including Isambard and DAWN. Capability is available to a small number of strategically significant AI companies.
+For founders building at the frontier, compute is often a defining constraint. The ability to train models, run experiments, and iterate quickly can determine whether a company leads or falls behind.
+Sovereign AI unlocks access to this infrastructure, giving startups the tools they need to build, scale and compete globally.
+Key Details
+Initial round now closed.
+Companies receiving equity investment through Sovereign AI or accessing
+the AI Research Resource undergo due diligence and are expected to
+comply with all applicable laws, including UK copyright law
+Eligibility
+UK-based AI R&D
+Applicants must demonstrate substantive AI research and development activity in the United Kingdom.
+Focus Areas
+Strategically significant AI
+Compute efficiency, next-gen models, health & life sciences, scientific discovery, trust & assurance, and dual-use systems.
+Assessment
+Four core criteria
+Strategic relevance to UK capability, scaling pathway, technical quality and research ambition, and material compute requirement.
+Who can apply for AIRR access?
+Applications will only be considered if all of the following conditions are met:
+The applicant demonstrates substantive AI research and development activity in the United Kingdom.
+The proposed project constitutes a clearly defined AI research or development programme, rather than routine product deployment.
+The project requires access to large-scale GPU compute, and AIRR access would materially accelerate the work.
+The project aligns with the purpose of the programme: supporting strategically significant AI research and development in the United Kingdom.
+Priority Focus Areas
+We are particularly interested in companies building in strategically significant areas of the AI ecosystem:
+01
+Compute Efficiency & Sovereign Architecture
+02
+Next-generation AI Labs & Model Development
+03
+Health & Life Sciences AI
+04
+AI for Scientific Discovery
+05
+AI Trust, Integrity & Assurance
+06
+Dual-use & National Security AI Systems
+Assessment Criteria
+Applications will be assessed against four core criteria, with strategic relevance to UK capability as the primary consideration:
+Strategic Relevance to UK Capability
+Including alignment with priority areas.
+Scaling Pathway
+Potential to translate technical progress into globally competitive technology.
+Technical Quality & Research Ambition
+‍ Material Compute Requirement
+Whether AIRR access would materially accelerate the work.
+Final allocation decisions will be made by the Sovereign AI Unit.
+Strategic Assets PROGRAMMES
+Strategic Assets
+We don’t just invest. We offer what no other VC can. Access to procurement opportunities, funding for AI datasets and lab infrastructure, and levers to turn breakthrough ideas into global companies.
+Strategic Assets Funding
+Some of the most important inputs for AI startups don't exist yet. These are the things that shape how fast you can move, what you can build, and whether you can do it in the UK.
+The Strategic Assets Programme is how we fix that. It sits alongside our fund, and provides R&D support for pre-competitive projects that help prospective portfolio companies move faster, go further, and build from here.
+Right now we're focused on two types of asset:
+• High-quality AI datasets
+• Autonomous lab infrastructure
+You can build the asset yourself. You can work as part of a consortium with universities, research organisations or other partners. In some cases, others might be best placed to build it. What matters is that the asset gets built, that it's accessible to the founders and firms who need it, and that it makes the UK the best place to scale.
+This is part of how we back founders — not just with capital, but by building the infrastructure around you that helps you win.
+Status
+Initial round now closed
+Required Reading
+Competition Guidance
+Read the full competition guidance before applying, including eligibility requirements, assessment process and key dates.
+download pdf
+Visa
+Visa Reimbursement Scheme
+Access to world-class talent is critical to building and scaling globally competitive AI companies. For many UK AI startups, recruiting specialist talent internationally is essential, but visa costs and the complexity of the process can often act as a barrier.
+Our Visa Reimbursement Scheme is removing these barriers by reimbursing eligible visa-related costs when supported companies recruit international talent into UK-based R&D roles.
+The scheme is part of our wider offer to help strategically significant AI companies build, scale and anchor their businesses in the UK. By making it easier for companies to bring leading researchers, engineers and other technical specialists to the UK, we want to support the growth of high-value AI R&D and strengthen the UK's position as a global centre for AI.
+The scheme currently covers a range of visa routes, including Skilled Worker, Scale-up Worker, Global Talent, Graduate, High Potential Individual and Innovator Founder visas.
+This scheme is designed to complement our investment, compute, procurement and other support - helping companies access the talent they need to start here, scale here and win everywhere.
+Apply now
+Required Reading
+Scheme Guidance
+Read the scheme guidance before applying, which includes eligibility requirements and assessment processes.
+download pdf
+Eligibility
+Who is eligible?
+The scheme is available to:
+Sovereign AI portfolio companies, following completion of their equity investment; and
+Other UK AI companies receiving a form of Sovereign AI support, such as compute, Strategic Assets or R&D procurement, where they meet our strategic eligibility criteria.
+Eligible costs
+Eligible costs can include:
+Visa application fees
+Certificate of Sponsorship fees
+Immigration Health Surcharge
+Immigration Skills Charge
+Priority and super-priority processing fees, where used.

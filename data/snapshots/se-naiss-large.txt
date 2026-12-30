@@ -1,0 +1,45 @@
+[image: NAISS /static/supr/img/NAISS_supr_blue.svg]
+[image: SUPR /static/supr/img/SUPR_trimmed.svg]
+Start
+Rounds
+Resources
+Support
+Login
+Not logged in.
+Show or hide menu
+Start
+Rounds
+NAISS Large Spring 2027
+NAISS Large Spring 2027
+This Round is Pending
+To apply, you must be at least an assistant professor at an eligible Swedish institution. NAISS is financed by Swedish tax payers with the objective to strengthen science and research in Sweden. To apply for these resources, you must therefore hold an appointment of at least 60 percent at a Swedish university or research institution recognized by the Swedish Research Council and have been the Principal Investigator of a NAISS Medium project or similar.
+This round will open in March 2027.
+Resources
+The following resources are planned to be included in this round. This may change before the round is opened.
+Resource Centre Note
+Show/hide information about Arrhenius CPU Arrhenius CPU NAISS
+Arrhenius CPU contains two CPU node types, 192 thin nodes, and 20 fat nodes. Each node have 256 cores split between two CPU:s. The thin nodes have 768 GB RAM and the fat nodes have 3072 GB RAM. There is a 1.92 TB local SSD on each node. It is accompanied with the Arrhenius Disk and Arrhenius Flash storage systems.
+Arrhenius CPU is primarily intended for work that cannot be moved to the much more powerful accelerated computational resource, the Arrhenius GPU. Projects with such needs will be prioritized on Arrhenius CPU.
+Show/hide information about Arrhenius GPU Arrhenius GPU NAISS
+Arrhenius GPU contains 382 GPU nodes. Each GPU node have 4x Nvidia GH200 GPU:s with 96GB HBM and 128 GB LPDDR Modules. There is a 1.92 TB local SSD on each node. Arrhenius GPU is accompanied with the Arrhenius Disk and the Arrhenius Flash storage systems.
+Arrhenius GPU provide the main computational power in the Arrhenius HPC system.
+Show/hide information about Arrhenius SENS Compute Arrhenius SENS Compute NAISS
+Arrhenius SENS Compute is a resource suitable for projects requiring an increased security level, notably sensitive personal data such as whole human genomes associated with living individuals.
+The resource includes CPU and GPU hardware. To simplify administration, GPU usage will be accounted in core-hours at a rate of 50 core-hours per GPU-hour for an Nvidia L40S and 200 core-hours per GPU-hour for an Nvidia H100.
+It contains:
+Small CPU nodes, each with 2x 128-core AMD EPYC 9745 at 2.4 GHz and 768 GB RAM.
+17 Large CPU nodes, each with 2x 128-core AMD EPYC 9745 at 2.4 GHz and 3072 GB RAM.
+20 Small GPU nodes, each with 4x Nvidia L40S 48GB GPU's and 2x 32-core AMD EPYC 9335 at 3.0 GHz and 384 GB RAM.
+1 Large GPU node, with 4x Nvidia H100 80GB and 2x 32-core AMD EPYC 9335 at 3.0 GHz and 768 GB RAM
+Show/hide information about Arrhenius Disk Arrhenius Disk NAISS
+Project disk storage for projects with compute allocations on Arrhenius GPU and/or Arrhenius CPU.
+Using the Lustre parallel filesystem, it is designed for fast access from Arrhenius GPU and Arrhenius CPU. File contents are stored on spinning disks. The total size of Arrhenius Disk is 25 PB. There is no backup of Arrhenius Disk.
+Show/hide information about Arrhenius Flash Arrhenius Flash NAISS
+Project flash storage for projects with compute allocations on Arrhenius GPU and/or Arrhenius CPU.
+Using the Lustre parallel filesystem, it is designed for fast access from Arrhenius GPU and Arrhenius CPU. File contents are stored on NVMe SSDs, allowing for a higher small random IOPS compared to Arrhenius Disk. The total size of Arrhenius Flash is 2 PB. There is no backup of Arrhenius Flash.
+Arrhenius Flash is only for projects that benefit significantly from the higher small random IOPS.
+Show/hide information about Arrhenius SENS Storage Arrhenius SENS Storage NAISS
+Project storage for projects with compute allocations on the NAISS compute system for sensitive data, Arrhenius SENS Compute.
+This resource should only be requested in a proposal together with a request for Arrhenius SENS Compute. NAISS SENS Storage and Compute will only be allocated together in a project and they can only be used together within that project..
+The total size of Arrhenius SENS Storage is 10 PB. There is no backup on Arrhenius SENS Storage.
+Click Example button above to show more information about the resource.

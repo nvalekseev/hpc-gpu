@@ -158,3 +158,286 @@ sources:
     url: https://eurohpc-ju.europa.eu/ai-factories/slovenia_en
     selector: "main"
     routes: [si-slaif]
+
+  # National schemes
+  - id: at-asc
+    url: https://asc.ac.at/access/
+    selector: "main"
+    routes: [at-asc-projects, at-asc-pay-per-use]
+
+  - id: at-aureleo-booster
+    url: https://asc.ac.at/access/aureleo-austrian-users-at-leonardo-supercomputer
+    selector: "main"
+    routes: [at-aureleo-booster]
+
+  - id: be-vsc-tier1
+    url: https://www.vscentrum.be/tier-1
+    selector: "main"
+    routes: [be-vsc-tier1, be-vsc-tier1-starting]
+
+  - id: be-lumi-share
+    url: https://www.enccb.be/GettingAccess
+    selector: "main"
+    routes: [be-lumi-share]
+
+  - id: hr-srce-supek
+    url: https://www.srce.unizg.hr/en/advanced-computing
+    selector: "article"
+    routes: [hr-srce-supek]
+
+  - id: cy-cyi-hpcf
+    url: https://hpcf.cyi.ac.cy/access_policy.html
+    selector: "body"
+    routes: [cy-cyi-hpcf]
+
+  - id: cz-it4i-open-access
+    url: https://www.it4i.cz/en/for-users/open-access-competition
+    selector: "main"
+    routes: [cz-it4i-open-access]
+
+  - id: cz-it4i-fast-track
+    url: https://www.it4i.cz/en/for-users
+    selector: "main"
+    routes: [cz-it4i-fast-track]
+
+  - id: cz-metacentrum
+    url: https://metavo.metacentrum.cz/en/application/index.html
+    selector: "#content"
+    routes: [cz-metacentrum]
+
+  - id: dk-deic-national
+    url: https://www.deic.dk/en/supercomputing/Apply-for-HPC-resources
+    selector: "main"
+    routes: [dk-deic-national]
+
+  - id: dk-deic-sandbox
+    url: https://www.deic.dk/en/supercomputing-hpc/computing-power-through-deic/hpc-sandbox
+    selector: "main"
+    routes: [dk-deic-sandbox]
+
+  - id: ee-etais
+    url: https://etais.ee/en/prices/
+    selector: "main"
+    routes: [ee-etais]
+
+  - id: fi-lumi-extreme-scale
+    url: https://lumi-supercomputer.eu/finnish-lumi-extreme-scale-access-call-2027/
+    selector: "main"
+    routes: [fi-lumi-extreme-scale]
+
+  - id: fi-csc-lumi
+    url: https://research.csc.fi/lumi-access
+    selector: "article"
+    routes: [fi-csc-lumi]
+
+  - id: fi-csc-roihu
+    url: https://research.csc.fi/service/roihu/
+    selector: "article"
+    routes: [fi-csc-roihu]
+
+  - id: fi-lumi-accelerator
+    url: https://lumi-ai-factory.eu/accelerator-program/
+    selector: "main"
+    routes: [fi-lumi-accelerator]
+    ignore: ['^Questions: ']  # a named person's email
+
+  - id: fr-genci-strategic
+    url: https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te
+    selector: "[role=main]"
+    routes: [fr-genci-strategic]
+
+  - id: de-nhr
+    url: https://www.nhr-verein.de/access-support/hpc-access
+    selector: "main"
+    routes: [de-nhr-normal, de-nhr-large]
+
+  - id: de-gcs
+    url: https://www.gauss-centre.eu/for-users/hpc-access
+    selector: ".content"
+    routes: [de-gcs-large-scale, de-gcs-regular]
+
+  - id: de-kisski
+    url: https://docs.hpc.gwdg.de/start_here/kisski_application_process/index.html
+    selector: "main"
+    routes: [de-kisski]
+
+  - id: gr-aris-production
+    url: https://www.hpc.grnet.gr/en/21st-call-for-proposals-for-production-projects/
+    selector: "article"
+    routes: [gr-aris-production]
+
+  - id: gr-aris-preparatory
+    url: https://www.hpc.grnet.gr/en/preparatory-access/
+    selector: "article"
+    routes: [gr-aris-preparatory]
+
+  - id: hu-komondor
+    url: https://docs.hpc.kifu.hu/calls/index.html
+    selector: "[role=main]"
+    routes: [hu-komondor-research, hu-komondor-preparatory, hu-komondor-test-before-invest]
+
+  - id: hu-hun-ren-cloud
+    url: https://science-cloud.hu/en/gpu-eroforras-gazdalkodasi-szabalyzat
+    selector: "main"
+    routes: [hu-hun-ren-cloud]
+
+  - id: is-irei
+    url: https://irhpcwiki.hi.is/docs/intro
+    selector: "main"
+    routes: [is-irei]
+
+  - id: ie-ichec
+    url: https://www.ichec.ie/node/171
+    selector: "main"
+    routes: [ie-ichec-class-c, ie-ichec-class-ab]
+
+  - id: lv-rtu-hpc
+    url: https://hpc.rtu.lv/hpc/hpc-services/using-hpc/?lang=en
+    selector: "main"
+    routes: [lv-rtu-hpc]
+
+  - id: lu-luxprovide
+    url: https://www.luxprovide.lu/programs/
+    selector: "main"
+    routes: [lu-luxprovide-initiate, lu-luxprovide-cashback]
+
+  - id: nl-nwo-large
+    url: https://www.nwo.nl/en/calls/computing-time-on-national-computing-facilities
+    selector: "main"
+    routes: [nl-nwo-large]
+
+  - id: nl-surf-small
+    url: https://www.surf.nl/en/small-compute-applications-nwo
+    selector: "main"
+    routes: [nl-surf-small]
+
+  - id: no-sigma2-national
+    url: https://www.sigma2.no/apply-e-infrastructure-resources
+    selector: "main"
+    routes: [no-sigma2-national]
+
+  - id: no-sigma2-ssew
+    url: https://www.sigma2.no/node/27
+    selector: "main"
+    routes: [no-sigma2-ssew]
+
+  - id: pl-plgrid-grant
+    url: https://guide.plgrid.pl/en/portal-for-science/grants/plgrid
+    selector: "main"
+    routes: [pl-plgrid-grant]
+
+  - id: pl-lumi-regular
+    url: https://guide.plgrid.pl/en/portal-for-science/grants/lumi/computing
+    selector: "main"
+    routes: [pl-lumi-regular]
+
+  - id: pl-lumi-test
+    url: https://guide.plgrid.pl/en/portal-for-science/grants/lumi/test
+    selector: "main"
+    routes: [pl-lumi-test]
+
+  - id: pt-fct-a0-a1
+    url: https://www.fct.pt/en/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-/
+    selector: "main"
+    routes: [pt-fct-a0-a1]
+
+  - id: pt-fct-a2-a3
+    url: https://www.fct.pt/en/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a2-a3-lote-b-via-rapida/
+    selector: "main"
+    routes: [pt-fct-a2-a3]
+
+  - id: sk-hpc-standard
+    url: https://hpc.sav.sk/pre-pouzivatelov/vyzvy-pre-projekty/
+    selector: "[role=main]"
+    routes: [sk-hpc-standard]
+
+  - id: sk-hpc-testing
+    url: https://hpc.sav.sk/en/for-users/calls-for-hpc-projects/
+    selector: "[role=main]"
+    routes: [sk-hpc-testing]
+
+  - id: si-sling-calls
+    url: https://www.sling.si/en/calls-for-open-access-and-use-of-resources/
+    selector: "main"
+    routes: [si-sling-test-development, si-sling-research]
+
+  - id: si-sling-pilot-business
+    url: https://www.sling.si/pilotni-projekt/
+    selector: "main"
+    routes: [si-sling-pilot-business]
+
+  - id: es-res-hpc-ai
+    url: https://www.res.es/en/services/access-and-calls
+    selector: "[role=main]"
+    routes: [es-res-hpc-ai]
+
+  - id: es-res-fast-track
+    url: https://www.res.es/en/services/fast-track-access
+    selector: "[role=main]"
+    routes: [es-res-fast-track]
+
+  - id: se-naiss-small
+    url: https://user.naiss.se/allocations/small/
+    selector: "article"
+    routes: [se-naiss-small]
+
+  - id: se-naiss-medium
+    url: https://user.naiss.se/allocations/medium/
+    selector: "article"
+    routes: [se-naiss-medium]
+
+  - id: se-naiss-large
+    url: https://supr.naiss.se/round/spring2027large/
+    selector: "body"
+    routes: [se-naiss-large]
+
+  - id: se-berzelius
+    url: https://hpc.pages.naiss.se/user-documentation/berzelius-docs/access/
+    selector: "article"
+    routes: [se-berzelius]
+
+  - id: ch-cscs-production
+    url: https://www.cscs.ch/user-lab/allocation-schemes/production-projects
+    selector: "main"
+    routes: [ch-cscs-production]
+
+  - id: ch-cscs-chronos
+    url: https://www.cscs.ch/user-lab/allocation-schemes/chronos-tier-0-projects
+    selector: "main"
+    routes: [ch-cscs-chronos]
+
+  - id: ch-cscs-small
+    url: https://www.cscs.ch/user-lab/allocation-schemes/small-projects
+    selector: "main"
+    routes: [ch-cscs-small]
+
+  - id: ch-swiss-ai
+    url: https://www.swiss-ai.org/compute-grants
+    selector: "main"
+    routes: [ch-swiss-ai-small, ch-swiss-ai-flagship]
+
+  - id: tr-truba-mn5
+    url: https://indico.truba.gov.tr/event/166/
+    selector: "#main-content"
+    routes: [tr-truba-mn5]
+
+  - id: gb-airr-rapid
+    url: https://www.ukri.org/opportunity/isambard-ai-and-zenith-airr-supercomputers-rapid-access-route/
+    selector: "main"
+    routes: [gb-airr-rapid]
+
+  - id: gb-airr-gateway
+    url: https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/
+    selector: "main"
+    routes: [gb-airr-gateway]
+
+  - id: gb-sovereign-ai-airr
+    url: https://www.sovereignai.gov.uk/compute-strategic-assets
+    selector: "main"
+    routes: [gb-sovereign-ai-airr]
+
+  - id: gb-dirac-seedcorn
+    url: https://dirac.ac.uk/getting-access/
+    selector: "body"
+    routes: [gb-dirac-seedcorn]
+    ignore: ['please email DiRAC.s Director']  # a named person's email

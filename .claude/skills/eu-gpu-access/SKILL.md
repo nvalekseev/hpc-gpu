@@ -54,23 +54,40 @@ reason each. General rules, always confirmed against the route's `eligibility` t
 - **A company with non-AI work** (simulation, CFD, materials, engineering) is not served by the AI Factory
   modes: point it to the industry track of `eurohpc-regular` or `eurohpc-extreme-scale`, with
   `eurohpc-development` or `eurohpc-benchmark` first to port and scale the code.
-- **National schemes** only apply to organisations in that country: in Italy `it-it4lia` (startups and
+- **National schemes** normally only apply to organisations in that country: in Italy `it-it4lia` (startups and
   MSMEs with an operational unit in Italy; free as State aid), `it-iscra` (Class B and D calls) and
   `it-iscra-class-c` (monthly, small projects), both for a PI at an Italian research institution; in
   Portugal `pt-inovia` (pre-commercial, non-profit purposes only); in France `fr-genci-dynamic` (up to
   50,000 V100-equivalent GPU hours, any time) and `fr-genci-regular` (larger, twice-yearly cut-offs), both
   for open research by teams in or associated with a French research organisation.
+- **More national schemes**, by country. Read the row for conditions; most need an institution in the country:
+  - Researchers: `de-nhr-normal`, `de-nhr-large`, `de-gcs-regular`, `de-gcs-large-scale`, `de-kisski`,
+    `ch-cscs-small`, `ch-cscs-production`, `ch-cscs-chronos`, `ch-swiss-ai-small`, `ch-swiss-ai-flagship`,
+    `at-asc-projects`, `at-aureleo-booster`, `be-vsc-tier1-starting`, `be-vsc-tier1`, `be-lumi-share`,
+    `nl-surf-small`, `nl-nwo-large`, `ie-ichec-class-c`, `ie-ichec-class-ab`, `fr-genci-strategic`,
+    `es-res-hpc-ai`, `es-res-fast-track`, `pt-fct-a0-a1`, `pt-fct-a2-a3`, `gr-aris-production`,
+    `gr-aris-preparatory`, `cy-cyi-hpcf`, `tr-truba-mn5`, `hr-srce-supek`, `gb-airr-gateway`,
+    `gb-dirac-seedcorn`, `se-naiss-small`, `se-naiss-medium`, `se-naiss-large`, `se-berzelius`,
+    `no-sigma2-national`, `no-sigma2-ssew`, `dk-deic-national`, `dk-deic-sandbox`, `fi-csc-lumi`,
+    `fi-csc-roihu`, `fi-lumi-extreme-scale`, `is-irei`, `ee-etais`, `lv-rtu-hpc`, `pl-plgrid-grant`,
+    `pl-lumi-test`, `pl-lumi-regular`, `cz-it4i-fast-track`, `cz-it4i-open-access`, `cz-metacentrum`,
+    `sk-hpc-testing`, `sk-hpc-standard`, `hu-komondor-preparatory`, `hu-komondor-research`,
+    `hu-hun-ren-cloud`, `si-sling-test-development`, `si-sling-research`.
+  - Companies: `fi-lumi-accelerator` (young AI startups and SMEs in ten countries), `gb-airr-rapid`,
+    `gb-sovereign-ai-airr`, `lu-luxprovide-initiate`, `lu-luxprovide-cashback`, `at-asc-pay-per-use`,
+    `hu-komondor-test-before-invest`, `si-sling-pilot-business`. Some researcher routes also list
+    companies in `audience`, so filter on that field too.
 - **National AI Factories** are a way in run by the host country's factory. Most work through a contact
   form and a first meeting rather than a dated call, and several publish no hours or prices, so say so
   rather than guess:
   - Own access, usually free for startups and SMEs: `fi-lumi-aif` (mainly Czechia, Denmark, Estonia,
     Finland, Norway and Poland; others are sent to the EuroHPC calls), `de-jaif`, `de-hammerhai`
     (organisations based in Germany), `es-bsc-aif` (focus on Spain, Portugal, Türkiye and Romania),
-    `lu-laif` and `pl-piast`.
+    `lu-laif`, `pl-piast` and `gr-pharos` (online form; EuroHPC still lists its service start as 'NA').
   - Help with the EuroHPC calls rather than an own allocation: `at-ai-at` (companies need a VAT number;
     no production hosting) and `se-sweden-aif`.
   - Not open yet (`status: upcoming`, nothing to apply to): `bg-brain`, `cz-czai`, `es-1healthai`,
-    `gr-pharos`, `lt-litai`, `nl-nlaif`, `pl-gaia`, `ro-roaif`, `si-slaif`. Mention them only to say the
+    `lt-litai`, `nl-nlaif`, `pl-gaia`, `ro-roaif`, `si-slaif`. Mention them only to say the
     country's factory is coming, and point to the EU-wide AI Factories calls meanwhile.
   - `cost: not-stated` means the page gives no price: tell them to ask before relying on free access.
 - Size: compare their GPU hours with `gpu_hours`. Over 50,000 GPU hours rules out Fast Lane; a first test

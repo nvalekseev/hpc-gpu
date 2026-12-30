@@ -1,0 +1,67 @@
+CHRONOS ( C omputationally-Intensive, H igh-Impact R esearch O n N ovel O utstanding S cience) is an annual call for proposals launched by CSCS to support high-impact, computationally challenging and innovative research across all scientific disciplines.
+Researchers affiliated with academic institutions and research institutes are eligible to apply.
+Computational resources under the CHRONOS allocation scheme are awarded for a period of one year.
+Required documents
+The following documents must be submitted in PDF format:
+CHRONOS project proposal, prepared in accordance with the template provided below
+Curriculum vitae
+Publication list (publications must be limited to the last 5 years)
+Proposals must be submitted through the CSCS submission portal: projectoffice.cscs.ch .
+CHRONOS on Alps
+CHRONOS on Alps is an annual call for proposals. The next deadline for submission is Wednesday, 19 May 2027, at 17:00 CEST , for allocations starting on 1 October 2027 .
+CHRONOS on LUMI-G
+CHRONOS calls for proposals on LUMI-G may be launched twice a year, subject to resource availability. The next deadline for submission is Wednesday, 19 May 2027, at 17:00 CEST , for allocations starting on 1 October 2027 .
+Please note that the submission portal closes at 17:00 CEST on the submission deadline. After this time, it will no longer be possible to submit a proposal.
+Eligibility Criteria
+Proposers must hold at least a postdoctoral position at an academic institution .
+PhD students cannot apply independently and must submit proposals in consultation with and under the auspices of their supervisor. In such cases, the supervisor must be designated as the Principal Investigator (PI) of the project.
+International applications and collaborations will be considered only if the proposers and their teams are affiliated with academic institutions and the need for GPU resources is clearly demonstrated and substantiated by appropriate technical data.
+Each proposer may submit a maximum of two proposals per call .
+Double-awarding is not permitted. Proposals must neither be under simultaneous consideration by other HPC or AI programs nor cover research activities for which computational resources have already been allocated through another program.
+Successful proposers must retain an academic position throughout the entire duration of the project. CSCS reserves the right to terminate the project should this eligibility requirement no longer be met.
+Resource Requirements
+Principal Investigators must apply for resources on one of the following systems:
+LUMI-G at CSC (Swiss share): a minimum of 1 million GPU hours .
+HPC vCluster on the Alps infrastructure: a minimum of 250,000 node hours (equivalent to 1 million GPU hours).
+All mandatory benchmarks, performance and scaling tests must be performed on the system for which resources are requested, either LUMI-G or Alps (NVIDIA Grace Hopper GH200) .
+LUMI-G
+For proposals targeting LUMI-G, the minimum resource request is 1 million GPU hours .
+LUMI-G is configured with 64-core AMD Trento CPUs and four AMD MI250X GPUs per node. Further technical information is available on the LUMI system architecture webpage .
+HPC vCluster on Alps
+For proposals targeting the HPC vCluster on the Alps infrastructure, the minimum resource request is 250,000 node hours , equivalent to 1 million GPU hours.
+Preparatory access
+Applicants who do not already have access to the target system should contact projectoffice@cscs.ch to arrange preparatory access.
+Project Proposal Requirements
+CHRONOS project proposals are expected to address high-impact, computationally challenging and innovative research problems across all scientific disciplines, requiring highly parallel and scalable simulations and substantial allocations of computing resources.
+Formatting requirements
+The project proposal must comply with the following formatting requirements:
+Length: A maximum of 20 A4 pages, including figures, graphs and references
+Font: Arial or Times New Roman, font size 11, with single line spacing
+Margins: At least 2.54 cm on all sides
+These formatting requirements apply to all sections of the proposal.
+Proposal content and guidelines
+The project proposal must strictly adhere to the templates and guidelines provided below:
+CHRONOS_Tier-0_Technical_Guidelines »
+CHRONOS_Tier-0_Project_scope_and_plan »
+Required documents
+The following documents must be submitted in PDF format:
+Project proposal
+Curriculum vitae
+Publication list (publications must be limited to the last 5 years)
+Preparatory access
+All applicants must apply for a Preparatory Project unless they have already successfully benchmarked their codes on the target system and can provide the relevant performance and scaling data on the targeted system in support of their CHRONOS project proposal.
+Preparatory access enables applicants to port and test their codes, assess their performance and collect the technical information required to prepare a CHRONOS project proposal.
+All benchmark and performance data must be obtained on the system for which resources are requested.
+Resubmission of previously rejected proposals
+Proposals rejected in previous calls may only be reconsidered if they have been substantially revised and adequately address the concerns and recommendations raised during the previous review process. Applicants must clearly describe the changes made in response to the reviewers’ feedback in a separate document.
+Review Process
+Resource allocations are awarded on the basis of the scientific merit, quality and expected impact of the proposed research, as well as the technical suitability of the proposed simulations for the requested computing resources.
+Review process
+The review process is structured as follows:
+All complete proposals undergo a technical feasibility assessment conducted by CSCS experts
+Each proposal undergoes a scientific peer review conducted by three independent scientific experts drawn from an international pool of reviewers
+Based on the technical and scientific assessments, an independent committee of scientific experts evaluates and rates the proposals and formulates final resource allocation recommendations
+Applicants will not receive feedback during the review process. The outcome of the evaluation will be communicated to applicants within two to three weeks following the Scientific Advisory Committee (SAC) meeting.
+Deadline
+This is an annual call for proposals on Alps . The allocation period starts on October 1.
+The deadline for submission of proposals is May 19, 2026 at 17 CEST.

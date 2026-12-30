@@ -1,0 +1,46 @@
+Výzvy pre projekty
+Plán výziev na podávanie projektov pre prístup k HPC pre rok 2027:
+Výzva Otvorenie Uzávierka Rozhodnutie / pridelenie prístupu Poznámka
+DEVANA, PERUN
+Štandard 1/27 7. január 4. február 19. február
+Štandard 2/27 5. máj 2. jún 18. jún
+Štandard 3/27 2. september 30. september 15. október
+Testovanie, benchmarking kontinuálne – Priebežne,
+do 1 týždňa po podaní.
+ŠPECIFICKY ZAMERANÉ VÝZVY
+Physical AI & Robotics by SK:AI:AT Q2/2027 Plánované, TBD
+AKTUÁLNE OTVORENÉ VÝZVY
+TESTOVANIE A BENCHMARKING
+Výzva je kontinuálne otvorená, projekt je možné podať kedykoľvek v priebehu roka a to výhradne prostredníctvom používateľského portálu. Prístup pre testovanie a benchmarking slúži predovšetkým na získanie dát o výkonnostných parametroch aplikácií, paralelizácii, škálovaní a požiadavkách na veľkosť dátového úložiska pre nasledovné podanie žiadosti o štandardný prístup. Môže však tiež slúžiť pre menej časovo a výpočtovo náročné projekty.
+Prístup je bezplatný za predpokladu splnenia všetkých náležitostí definovaných v Podmienkach výzvy. V žiadosti musí byť jasne definovaná potreba využitia a testovania v HPC prostredí. Podané projekty vyhodnocuje interný tím HPC centra VS SAV.
+Dátum otvorenia výzvy: 31.3.2026
+Uzávierky pre žiadosti: Výzva je otvorená kontinuálne počas roka.
+Termín pre notifikácie o schválení projektu: Do 2 týždňov od podania projektu.
+Oprávnení žiadatelia: O prístup pre testovanie a benchmarking môžu žiadať vedci a výskumníci zo slovenských verejných vysokých škôl a Slovenskej akadémie vied, ako aj z organizácií verejnej a štátnej správy. Prístup je poskytovaný výhradne pre civilný a nekomerčný open-science výskum a vývoj.
+Maximálne trvanie projektov: 6 mesiacov
+Dostupná alokácia na projekt: 50 000 CPU core-hodín a 780 GPU-hodín na HPC Devana a súčasne 50 000 CPU core-hodín a 780 GPU-hodín na HPC Perun
+Dostupné systémy: HPC systém Devana, HPC systém Perun
+Podmienky výzvy
+Call conditions
+ŠTANDARDNÝ PRÍSTUP k HPC 3/26
+Štandardný prístup k vysokovýkonným výpočtovým prostriedkom je otvorený pre všetky oblasti vedy a výskumu a to predovšetkým pre projekty väčšieho rozsahu. Tieto projekty by mali preukázať excelentnosť v danej oblasti a jasný potenciál priniesť inovatívne riešenia súčasných spoločenských a technologických výziev. V žiadosti je potrebné demonštrovať efektívnosť a škálovateľnosť navrhovaných výpočtových postupov a metód v HPC prostredí. Potrebné dáta o výkone a parametroch zvažovaných algoritmov a aplikácií je možné získať v rámci Prístupu pre testovanie a benchmarking .
+Alokácie sa udeľujú na jeden (1) rok s možnosťou požiadať o pokračovanie, ak je to potrebné. Podané projekty vyhodnocuje po technickej stránke interný tím VS SAV a kvalitu vedecko-výskumnej časti hodnotia zvyčajne dvaja nezávislí externí hodnotitelia.
+Dátum otvorenia výzvy: 7.9.2026
+Uzávierky pre žiadosti: 5.10. 2026, 17:00 CET
+Termín pre notifikácie o vyhodnotení projektu: Do 2 týždňov od uzávierky.
+Termín začiatku čerpania pridelenej alokácie: približne 20.10. 2026
+Oprávnení žiadatelia:
+O bezplatný štandardný prístup k HPC môžu žiadať vedci a výskumníci zo slovenských verejných vysokých škôl a Slovenskej akadémie vied , ako aj z organizácií verejnej a štátnej správy . Prístup je poskytovaný výhradne pre civilný a nekomerčný open-science výskum a vývoj.
+Dostupné systémy:
+HPC systém Devana , univerzálny CPU modul a akcelerovaný GPU modul
+HPC systém Perun , univerzálny CPU modul, CPU modul s rozšírenou operačnou pamäťou, akcelerovaný GPU modul
+Celková dostupná alokácia vo výzve:
+Devana CPU: 22 M CPU core-hours
+Devana GPU: 83 220 GPU-hours
+Perun CPU: 35 M CPU core-hours
+Perun FAT CPU: 11 M CPU core-hours
+Perun GPU: 800k GPU-hours
+Podmienky výzvy
+Call conditions
+Plné znenie výzvy
+Call text

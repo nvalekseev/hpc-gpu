@@ -1,0 +1,88 @@
+Below you will find two separate price lists: one for the University of Tartu and one for TalTech. The University of Tartu price list is displayed first. Scroll down to find the TalTech price list or choose the right one by using the toggle below. Each price list is valid for the university’s structural units and for customers outside the university.
+For questions and price inquiries, please contact us at the following e-mail address: etais@etais.ee and indicate whether you are interested in the University of Tartu or TalTech service.
+UT Prices
+Taltech Prices
+UT Prices
+HPC Compute servers
+CPU €0.012/core h
+Memory €0.012/6 GB/h
+GPU from €0.5/GPU h
+Memory usage is calculated by 6 GB segments.
+When determining the order of starting compute jobs, jobs with higher priority are given preference.
+GPU servers
+A100 €0.5/GPU h
+L40S €0.5/GPU h
+RTX6000* €1.0/GPU h
+B200* €2.0/GPU/h
+H200 €2.0/GPU h
+* RTX6000 and B200 are only available for the Estonian public sector (including universities).
+HPC Storage space
+Storage €80/TB/year
+A copy stored on tape €30/TB/year
+High-speed GPFS file system attached directly to the HPC cluster. It is also exportable to other systems via NFS or Samba file sharing.
+S3 object storage
+Storage €160/TB/year
+NB! Data retrieval and data transfer are not charged!
+LUMI (Large Unified Modern Infrastructure)
+CPU €0.008/core h
+GPU €0.35/GPU h
+Project storage (persistent and scratch) €0.0106/TB/h
+Storage (flash based scratch storage) 10 x €0.0106/TB/h
+User home directory: free
+Virtual Machine (Cloud service)
+CPU €0.003/core h
+Memory €0.0013/GB/h
+GPU from €0.5/GPU h
+Storage SSD €0.138/TB/h
+Billing is the sum of resources booked for the virtual private cloud (VPC), which can contain 1 or more virtual machines (VM).
+SAPU
+One time set-up fee €500
+CPU €0.003/core h
+Memory €0.0013/GB/h
+Storage SSD €0.138/TB/h
+Logs €0.15/GB/month
+Logs cover logs storage and access (Elastic)
+Kubernetes container managed service
+CPU €0.015/core h
+Memory €0.003/GB/h
+GPU* from €1/GPU h
+Storage SSD €0.138/TB/h
+Accounting is by used or by requested resources, whichever is greater. Accounting resolution is usage per minute. GPU pricing depends on the model; please request a price proposal at etais@etais.ee .
+API access to AI models / inference
+input output cache
+deepseek-v4.1-flash-1214 and -1017 €0.3/1M tokens €1.2/1M tokens €0.006/1M tokens
+qwen3.8-27b €0.17/1M tokens €0.5/1M tokens €0.005/1M tokens
+whisper-large-v3 €0.0001/second
+qwen3-embedding-8B €0.01/1M tokens
+Token pricing and model availability may change over time.
+Server maintenance
+Rate €60/server/month
+Includes monitoring and installation of security updates.
+Administrator’s hourly rate
+Rate €60/h
+Will be applied in case the desired software requires unusually long and complicated installation process.
+Waldur hosting
+Small (<100 users) €99/month
+Medium (<500 users) €199/month
+Large (>500 users) €349/month
+Hosting includes backups, availability monitoring, upgrades and integration with UT HPC helpdesk. Billing is once a year at the beginning of the billing period (the minimum contract period is one year). If, during the billing period, the number of users increases, the next bill will include the additional fee from the past period (the difference between pricing tiers). There is no refund for unused seats.
+Website hosting
+Price for one domain €30/year
+Includes up to 200 GB storage space, technical support and monitoring
+Prices are established in accordance with University of Tartu Regulation No. 3-1/AT/108 and are valid from July 1st, 2026. The financial source of income for billing without VAT is ELTATHPC. The financial source of income for billing with VAT is WLTATHPC. The head of the HPC Centre, Ivar Koppel, is responsible for billing. Outside the University of Tartu, 24% VAT is added to the prices.
+TalTech Prices
+Using a GPU server
+TalTech internal 0.2 €/GPU h
+External 0.5 €/GPU h
+Use of computing servers
+TalTech internal 0,006 €/core h or 6 GB h
+External 0,012 €/core h or 6 GB h
+Virtual server hosting
+TalTech internal 0,002 €/core h or 0.001 €/1 GB h
+External 0,003 €/core h or 0.0013 €/ 1 GB h
+Storage usage
+TalTech internal 20 €/1 TB year
+External 80 €/1 TB year
+The basis for calculating the cost of the calculation is the resource that was used more.
+Outside TalTech, prices are subject to 24% VAT.
+The price list also applies to students. Student-related bills are paid by the faculty where the student studies or the institute that curates the relevant subject, student project or thesis.

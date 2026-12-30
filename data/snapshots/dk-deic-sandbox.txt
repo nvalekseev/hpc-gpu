@@ -1,0 +1,60 @@
+HPC sandbox
+To give as many people as possible access to HPC, and to increase the skills of new users, computing time is also offered on a so-called "sandbox" part of the national resources.
+The plan is for everyone affiliated with Danish universities to be able to access the various national HPC resources. The aim is to provide access to test runs, student projects, projects where you are preparing a major application for computing time and also access to computing time in connection with bachelor's and master's thesis projects and to teaching classes on a smaller scale. In this way, more people have the opportunity to get acquainted with HPC and gain an understanding of how it can be used in research. All to develop the HPC skills of potential users.
+To apply for computing time in the HPC Sandbox, please complete the application form in the DeiC Helpdesk. You can read more about the application process in the tabs below.
+Apply for HPC sandbox access
+FAQ
+What should your application contain?
+Who should have access? (Name and position, e.g. master student, PhD, assistant professor, professor, etc.)
+Where is the applicant from? (University and Department/Division)
+Which type of HPC do you want access to? (Type 1-5)
+How much CPU/GPU time is needed? (It can be CPU core hours or GPU core hours. If in doubt, contact your local Front Office who can help clarify this.)
+How much disk space do you need (in MB)? (Ask your local Front Office if in doubt).
+A brief description of the project.
+In total, the application must not exceed 750 characters including spaces.
+How will my application be processed?
+There will often be week-to-week processing of rain time requests on the "sandbox", so if you are interested, just write your application right away. It is possible to get help writing your application from the Front-Office at your university.
+What resources are in the HPC Sandbox?
+In the Danish national HPC resources, 5% is set aside on all facilities that can be used as a "sandbox" and can therefore be allocated for short-term projects, tests, student projects, one-off projects and the like.
+How are the remaining resources allocated?
+<45% of the resources are allocated to national applications and peer review. 50% is allocated to the eight (8) Danish universities and the distribution between them is set according to the annual call for resources and is estimated for each university individually.
+Contact us
+If you have any questions regarding the HPC sandbox, feel free to contact DeiC via the DeiC Helpdesk.
+DeiC Helpdesk
+Related content
+[image: HPC stock /sites/default/files/2026-12/01a82cf9-2024-4e86-8905-0ed1989109c0.jpg]
+08.12.2026
+Read more
+EPICURE
+GPU and CPU design differences in full program kernels
+Adapting scientific software for GPUs can require rethinking the underlying algorithms. This technical use case explores how optimising McStas for the LUMI supercomputer reduced memory usage and…
+Advanced course: LUMI Profiling and Optimization Workshop (On-site)
+Training course
+LUMI User Support Team (LUST) and University of Copenhagen, DeiC
+11.11 – 13.11.2026
+University of Copenhagen Panum and Mærsk Tower, Blegdamsvej 3B, 2200 Copenhagen, Denmark
+Introductory course: Moving your HPC workloads to LUMI (Hybrid)
+Training course
+LUMI User Support Team (LUST), University of Copenhagen, and DeiC
+09.11 – 10.11.2026
+University of Copenhagen Panum and Mærsk Tower, Blegdamsvej 3B, 2200 Copenhagen, Denmark
+Quantum
+2026: Access to quantum computing resources for researchers at Danish universities
+Call opens:
+17.09.2026
+Call closes:
+16.10.2026
+Call description
+Quantum
+2026: Access to the VLQ Quantum Computer
+Call opens:
+31.08.2026
+Call closes:
+16.10.2026
+Application Template
+Call Description
+24.06.2026
+Read more
+HPC
+Next Call for Access to National HPC Computing Resources Opens on 21 July 2026
+Researchers and PhD students at Danish universities can apply for access to computing resources on the national HPC facilities from 21 July 2026.

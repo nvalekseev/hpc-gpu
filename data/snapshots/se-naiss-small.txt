@@ -1,0 +1,48 @@
+Small allocations
+This page provides general information about the requirements for submitting small allocation request. Proposals are reviewed weekly throughout the year. Vacations and holidays may affect processing times. Read more information about how to register a proposal .
+Who is eligible to apply?
+The Principal Investigator (PI) is responsible for the proposal and usage of any resources granted.
+You must be at least a PhD student and hold an appointment of at least 20 percent at a Swedish university or research institution recognised by the Swedish Research Council, as NAISS is financed by Swedish tax payers with the objective to strengthen science and research in Sweden.
+Project information
+When registering a proposal in SUPR you have to provide the following information:
+Project title
+Affiliation name of university/institute or similar
+Abstract a scientific project abstract in English
+Requested duration and start date
+Classification according to Research Council classification codes
+Resource usage
+Explain how you have estimated your need for computing resources and justify the requested amounts for each resource. Provide motivation for the system specific information requested.
+There is an upper limits on the capacity you can request, both for individual resources and for the sum of compute resources .
+Computational resources
+The proposal must specify the computational resources needed, including the monthly corehour requirements and the systems on which the workloads will run. Specify the computational resources needed, including the estimated number of gpuhours and/or corehours per month and the systems on which the work will run. These estimates should be supported by calculations.
+Example 1: the expected number of jobs per month, the gpuhours required per job, and the anticipated runtime.
+gpuhour_per month = nodes x used_gpus_per_node x wall_time x number_jobs_month
+Example 2: the expected number of jobs per month, the corehours required per job, and the anticipated runtime.
+corehour_per_month = nodes x used_cores_per_node x wall_time x number_jobs_month
+Specify and describe the software that will be used, indicating whether it must be installed on the system or provided by the project members. Clarify all licensing requirements and confirm that the requested resources support the necessary licenses.
+Storage resources
+The storage section may be omitted if no storage, or only default storage, is requested. NAISS storage allocations are specified in terms of both size (GiB) and, for most resources, number of files (No.).
+Flash disk
+Flash disk storage is intended for high performance, temporary data access during active computations. It provides significantly higher input/output throughput and lower latency than traditional disk based storage and should therefore be used for workloads that are sensitive to storage performance.
+Appropriate use cases include:
+Temporary storage of input data needed during running jobs.
+Intermediate data generated during workflows and pipelines.
+Scratch space for applications performing intensive read/write operations.
+Databases, indices, and caches that benefit from fast storage access.
+Temporary staging of data between computational steps.
+Due to its limited capacity and premium cost, users should only request the amount of flash storage necessary to support their computational workflows.
+When requesting flash disk resources, users should clearly justify the performance requirements of their workload and demonstrate why standard project storage is insufficient.
+Data management plan (DMP)
+This section may be omitted if no storage, or only default storage, is requested. It should in particular describe how storage and backup of data and metadata are safeguarded during the research process, how long-term storage is safeguarded, and by whom. Users are encouraged to organise their data systematically and maintain clear documentation of file contents.
+Include at least the following:
+Please describe the downstream plan for your data. E.g. Where will you transfer the dataset at the end of the allocation? Describe the mechanism by which you will transfer data to external sites for further analysis or archival at the end of the allocation. Give an estimate of the amount of data that will be transferred in each transfer instance.
+NAISS strongly recommends keeping a copy of primary research data elsewhere, so briefly describe where primary data will be stored and how backup will be managed.
+Storage is intended only for active data used in analysis, therefore you should explain how outdated or unused data is routinely removed during the project.
+Sensitive data handling
+In order to comply with GDPR, we need the following information:
+Categories of data subjects (e.g. citizens, patients, students, etc.)
+Types of personal data (e.g. name, identifier, address, etc)
+Types of sensitive personal data (e.g. voice, genetic information, political opinions, etc.)
+Is this project covered by a Data Processing Agreement ?
+Activity report
+If you have previously been granted NAISS resources, you have to upload activity reports for those projects to be eligible for new allocations. Include an explanation for any major deviations from the originally planned usage.

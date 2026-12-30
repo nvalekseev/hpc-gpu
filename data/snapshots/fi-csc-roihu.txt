@@ -1,0 +1,27 @@
+Commercial user
+Compute & analyze
+Researcher
+Student
+Teacher
+Roihu
+Supercomputer
+Finland's national supercomputer
+Service description
+Roihu supercomputer is the national supercomputer of Finland, catering to a wide range of use cases such as numerical simulations, artificial intelligence (AI) and interactive data analysis. It supports small and medium sized workloads, with both CPU and GPU based resources. It also offers special nodes for high memory jobs and for visualization. Usage is possible via web interface, traditional terminal access as well as ReST APIs.
+Detailed service description
+Technical information
+Using the HPC environments requires elementary Linux skills, and a basic understanding of HPC environments. We recommend you are familiar with basics of Linux command line usage before starting to use Roihu, and have reviewed the material in Using CSC HPC Environment Efficiently online course.
+Protection level
+Minimum
+Restricted access
+You can decide who can access or download the data, and manage data sharing.
+Maximum
+Restricted access
+You can decide who can access or download the data, and manage data sharing.
+Read more about protection levels
+How to obtain the service
+To use the service the you must have a CSC user account and a CSC Project, which can be applied for research or education purposes via MyCSC. The service access also needs to be activated in MyCSC. Instructions in Docs CSC. Commercial users: please contact our Service desk.
+Service is free of charge for use cases defined in the CSC free of charge policy. For other users, please contact CSC's Service Desk. Roihu users need CPU and/or GPU Billing Units (BU), as well as Storage BUs to use services.
+User guide
+Pricing policy Roihu
+Link to service Roihu

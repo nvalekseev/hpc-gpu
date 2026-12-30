@@ -1,0 +1,42 @@
+Test grant
+Applying for the access service in the PLGrid Portal
+This service is required to ensure proper synchronization with the Puhuri Portal. Please apply for the Access to Supercomputer LUMI service once you have an active grant on the LUMI supercomputer.
+Registration to the PUHURI portal
+Puhuri AAI uses MyAccessID platform as an integration point for all IdPs. MyAccessID is published in eduGAIN as a Service Provider and will consume IdPs available in eduGAIN through the metadata exchange mechanism. MyAccessID can on request integrate IdPs in the case they are not available in eduGAIN.
+Request for LUMI test access
+Complete the application in English
+Registration to the PUHURI portal
+The user should register with PUHURI portal. https://puhuri-portal.neic.no/login/
+[image: Puhuri login /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/puhuri_login.en.png]
+Select the option Sign in with MyAccessID
+[image: MyAccessID /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/myaccessid_login.en.png]
+Then enter plgrid in the login field and select PLGrid IdP
+[image: PLGrid IdP /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/myaccessid_plgrid.en.png]
+Enter your PLGrid login details on the next page
+[image: PLGrid login /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/plgrid_sso.en.png]
+Make sure that the correct data is entered and check the required fields
+[image: MyAccessID registration /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/myaccessid_register.en.png]
+If registration is successful, you will receive confirmation.
+[image: MyAccessID registration - success /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/successful.en.png]
+duration: 1 month
+maximum resources available:
+10 000 CPU
+1 000 GPU
+Apply for a LUMI test grant
+Complete the application in English
+Next go to the PLGrid Portal and select the tile "LUMI test access".
+[image: Create LUMI test grant /user/pages/02.portal-for-science/05.grants/02.lumi/02.test/lumi_test_tile.en.png]
+To apply, complete all mandatory fields, including Research title and Grant ID. Select your PLGrid team and affiliation.
+Grant Resources
+As part of the test access, the user can use the LUMI CPU and GPU resources for 1 month (30 days). Test access provides 10,000 CPU and 1,000 GPU hours that can be used. If the limit is used, additional hours should be requested as a comment in the initial LUMI test access ticket.
+Settlement after the end of the test grant
+You are expected to submit the final grant settlement within one month of the project's completion. The settlement must include all publications resulting from the grant, or a formal declaration that they will be submitted within the following year. How to settle the LUMI grant?
+Last update: December 14, 2026
+Table of contents
+Applying for the access service in the PLGrid Portal
+Registration to the PUHURI portal
+Request for LUMI test access
+Registration to the PUHURI portal
+Apply for a LUMI test grant
+Grant Resources
+Settlement after the end of the test grant

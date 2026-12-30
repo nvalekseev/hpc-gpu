@@ -1,0 +1,74 @@
+[image: /img/arrow-white.svg]
+For users
+[image: /img/arrow-white.svg]
+Open Access Competition
+Open Access Competition
+Institutions can apply for computational resources within Open Access Grant Competitions. The grant competition is announced three times a year (February, June, October) for research, scientific and educational organisation employees.
+39 th OPEN ACCESS GRANT COMPETITION OF IT4INNOVATIONS
+This round of the Open Access Grant Competition is open until 24 November 2026. You can apply for computational resources on the Barbora NG, Karolina and LUMI supercomputers, as well as the VLQ quantum computer.
+Please read the Computing Time Allocation Rules .
+Computational resources to be distributed (up to 10% of the resource offered per request):
+Barbora NG: 203 000 node hours (max. per request: 20 300 node hours)
+Karolina CPU: 956 000 node hours (max. per request: 95 600 node hours)
+Karolina GPU: 103 000 node hours (max. per request: 10 300 node hours)
+Karolina FAT: 2 000 node hours (max. per request: 200 node hours)
+LUMI-C: 149 000 node hours (max. per request: 14 900 node hours)
+LUMI-G: 155 000 node hours (max. per request: 15 500 node hours)
+VLQ: 1 982 000 QPU seconds (max. per request: 198 200 QPU seconds)
+Technical parameters of the Barbora NG supercomputer:
+144 non-accelerated compute nodes, each node is a powerful x86-64 computer equipped with 192 cores (2x Intel Xeon 6952P with 96 CPU cores) and 768 GB RAM.
+Technical parameters of the Karolina supercomputer:
+720 compute nodes without accelerators, 72 compute nodes with 8x NVIDIA A100 GPU accelerators (40 GB HBM2), 1 FAT node for big data analytics with up to 24 TB shared memory, 2 visualization nodes, 36 nodes for cloud services.
+Technical parameters of the LUMI supercomputer:
+LUMI-G consist of 2560 nodes, each node with one 64 core AMD Trento CPU and four AMD MI250X GPUs.
+LUMI-C is using CPU only nodes, featuring 64-core 3rd-generation AMD EPYC™ CPUs, and between 256 GB and 1024 GB of memory.
+Technical parameters of the VLQ quantum computer:
+24 superconducting transmon qubits arranged in a unique star-shaped topology.
+Application deadline:
+4 October – 24 November 2026
+Eligible applicant: Employee of a Czech research organisation
+* New applicants (without previous experience with IT4Innovations computing systems) must have at least one successfully completed project under Fast Track Access (FTA).
+How to submit an application:
+Applications will only be accepted in English.
+The application form:
+DOCX format
+ODT format
+Please submit the form via the web portal .
+Date of announcement of results: 26 January 2027
+The period to use computational resources obtained:
+The drawdown will be granted for a period of 12 months from the start of the drawdown, which is expected to start on 29 January 2027.
+For multi-year projects, depending on the chosen project duration, the drawdown will be granted for 24 or 36 months from the start of the drawdown.
+Call type: Open
+Mandatory acknowledgement of the achieved R & D results:
+This work was supported by the Ministry of Education, Youth and Sports of the Czech Republic through the e-INFRA CZ (90254).
+For the correct assignment of e-INFRA CZ to the R&D results when exporting them to RIV, see USER 'S DUTIES .
+Date of announcement of the next open access competition: February 2027
+Multi-year approach
+You can also apply for projects in the form of "multi-year" open access, in which computing resources are provided for a period of 24 or 36 months. The purpose is to support long-term scientific grants.
+More about the multi-year approach
+Competition results
+38th call results
+37th call results
+36th call results
+35th call results
+34th call results
+33rd call results
+32nd call results
+31st call results
+30th call results
+Special Call on Important Societal Challenges: Access for AI and GPU Accelerated Applications
+29th call results
+Special Call: GPU TESTING AND BENCHMARKING LUMI-G
+28th call results
+27th call results
+Special Call: GPU TESTING AND BENCHMARKING
+26th call results
+25th call results
+Special Call: GPU TESTING AND BENCHMARKING
+24th call results
+23rd call results
+22nd call results
+LUMI pilot projects / CPU
+21st call results
+20th call results
+19th call results

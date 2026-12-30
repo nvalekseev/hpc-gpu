@@ -1,0 +1,48 @@
+General
+The National Infrastructures for Research and Technology (GRNET S.A.) provides resources on the ARIS supercomputing system for the execution of preparatory computational projects.
+The call for preparatory projects on the ARIS system is continuously open for proposals. These proposals are reviewed by GRNET’s technical committee.
+Note: The evaluation of proposals is a continuous process and researchers should expect results within 10 working days from the date of submission of their application.
+Start date
+Selected projects begin up to one month after their evaluation date.
+Objectives of the call
+The call for preparatory projects aims to give researchers working at Greek educational or research institutions access to the ARIS system for the purpose of:
+Conducting application scaling tests and potentially resolving related issues.
+Supporting porting and optimization tests of parallel application code.
+The primary objective of providing access for preparatory projects is to allow researchers to test their codes and applications in order to strengthen their applications for production project calls.
+Types of preparatory projects:
+Type A preparatory projects
+Type B preparatory projects
+Type A: Code scaling tests
+Type A preparatory projects aim to create performance graphs of code and data on the ARIS system, allowing researchers to use them in their applications for production projects.
+The maximum access duration for Type A projects is 2 months, while the maximum number of core hours provided is 50,000 core hours on the Thin node island, 25,000 core hours on the GPU island, and 25,000 core hours on the Fat Node Island. The total number of core hours that can be requested must not exceed 50,000 core hours. On all islands, core hours are counted at the CPU level .
+After the 2-month period, and within 30 days, researchers must send GRNET a report on the execution and results of the preparatory project, based on the procedure described here .
+Type B: Code porting and optimization
+Type B preparatory projects aim to give users access to the system for the purpose of porting and optimizing their code so that it operates efficiently on the ARIS system. Users must include in their application a detailed development plan, including information about the human resources available to the project and their technical skills.
+The maximum access duration for Type B projects is 4 months, while the maximum number of core hours provided is 50,000 core hours on the Thin node island, 25,000 core hours on the GPU island, and 25,000 core hours on the Fat Node Island. The total number of core hours that can be requested must not exceed 50,000 core hours. On all islands, core hours are counted at the CPU level.
+After the 4-month period, and within 30 days, researchers must send GRNET a development, execution, and results report for the preparatory projects, based on the procedure described here .
+Eligibility
+Eligible candidates are scientists and researchers working at academic or research institutions in Greece.
+Candidates must commit to using the resources allocated on the system, as well as to providing a report of their work in accordance with the proposed schedules (see above). In addition, users must acknowledge the use of GRNET’s ARIS system in all publications related to results obtained from the use of the allocated resources.
+An indicative acknowledgement format is the following:
+“ We acknowledge GRNET S.A. for awarding us access to the Greek national high performance systems, ARIS .”
+Users acknowledge GRNET’s right to publish the project summary as well as the technical performance results of the applications on the ARIS system.
+HPC Computing System – ARIS
+The ARIS infrastructure has been expanded and now consists of three islands of computing systems based on AMD x86 architecture, interconnected in a unified NVIDIA Infiniband HDR 100 Gbps network that offers multiple processing capabilities and architectures. In detail, the infrastructure consists of:
+A thin node island consisting of 48 Dell PowerEdge R6525 servers. Each server offers 2 AMD EPYC 7763 processors and 512 GB of main memory.
+A fat node island (large memory nodes) consisting of 16 Dell PowerEdge R6525 servers. Each server offers 2 AMD EPYC 7763 processors and 1 TB of main memory.
+A GPU accelerator node island consisting of 3 Dell PowerEdge XE8545 servers. Each server contains 2 AMD EPYC 7763 processors, 512 GB of memory, and 4 NVIDIA Ampere A100 cards.
+To optimize system usage, one of the three GPU servers with 4 NVIDIA A100 GPUs has been configured in MIG (Multi-Instance GPU) mode. This provides more but smaller GPU partitions for users who need less GPU memory, with the aim of serving more jobs simultaneously.
+Available GPU configurations:
+1g.10gb — up to 10 GB GPU memory, 4 CPU cores and 15.5 GB memory
+2g.20gb — up to 20 GB GPU memory, 8 CPU cores and 31 GB memory
+3g.40gb — up to 40 GB GPU memory, 16 CPU cores and 62 GB memory
+a100 — up to 80 GB GPU memory, 32 CPU cores and 124 GB memory
+In addition, the system offers 2.5 PB of storage space via IBM’s General Parallel File System (GPFS). The infrastructure is completed with an IBM TS4500 tape library with a maximum storage capacity of approximately 6 PB.
+Application procedure
+The application for access to the ARIS system for preparatory projects is available at the following link:
+Online Form
+Evaluation procedure
+The evaluation of proposals for preparatory projects includes their technical assessment by GRNET’s specialized staff. The evaluation results are forwarded to researchers within 10 days from the evaluation date.
+In the event of resource unavailability for project execution, ARIS resources will be allocated on a priority basis.
+Contact
+hpc-access at lists.grnet.gr

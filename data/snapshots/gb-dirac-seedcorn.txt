@@ -1,0 +1,319 @@
+Skip to content
+[image: /dirac.ac.uk/wp-content/uploads/2024/12/cropped-cropped-cropped-cropped-dirac-christmas-logo.png]
+News ⎜ Contact Us
+Newsletter
+Contact Us
+Newsletter
+Contact Us
+About Us
+Our Approach
+History of DiRAC
+Impact
+Our People
+DiRAC Consortium Sites
+DiRAC Science
+Science Highlights
+Building Novel Methods for Scientific Computing Community Workshop
+HPC Days: Building Community Workshop
+HPC-AI UK Conference 2026
+Featured Projects
+Featured Project: Going Beyond the Standard Model with Strongly Interacting Gauge Theories
+Featured Project EDGE: Engineering Dwarfs at Galaxy formation’s Edge
+Featured Project: Testing General Relativity to the Limit
+Featured Project: High Precision QCD (HPQCD)
+Featured Project: Deciphering Super-Earths Using Artificial Intelligence
+Research Image Competition
+Research Image Competition 2026
+Research Image Competition 2025
+Research Image Competition 2024
+Research Image Competition 2023
+Research Image Competition 2022
+DiRAC Day
+DiRAC Day 2026
+DiRAC Day 2025
+DiRAC Day 2024
+DiRAC Day 2023
+DiRAC Day 2022
+DiRAC-3 Launch Day 2021
+DiRAC Day 2020
+Our Services
+Getting Access
+User Guides
+Compute Resources
+Data Intensive Service: Cambridge
+Data Intensive Service: Leicester
+Memory Intensive Service: Durham
+Extreme Scaling Service: Edinburgh
+Project Allocations
+RAC19 Technical Guidance Webinar
+RSE Team
+Acknowledge DiRAC
+Digital Innovation
+Innovation Placements
+Our Work With Industry
+DiRAC Federation Project
+HPC-AI 7th Annual UK Conference
+Training
+Training Academy
+Hackathons
+Past Training Events
+GPU Performance Portability Workshop 2027
+About Us
+Our Approach
+History of DiRAC
+Impact
+Our People
+DiRAC Consortium Sites
+DiRAC Science
+Science Highlights
+Building Novel Methods for Scientific Computing Community Workshop
+HPC Days: Building Community Workshop
+HPC-AI UK Conference 2026
+Featured Projects
+Featured Project: Going Beyond the Standard Model with Strongly Interacting Gauge Theories
+Featured Project EDGE: Engineering Dwarfs at Galaxy formation’s Edge
+Featured Project: Testing General Relativity to the Limit
+Featured Project: High Precision QCD (HPQCD)
+Featured Project: Deciphering Super-Earths Using Artificial Intelligence
+Research Image Competition
+Research Image Competition 2026
+Research Image Competition 2025
+Research Image Competition 2024
+Research Image Competition 2023
+Research Image Competition 2022
+DiRAC Day
+DiRAC Day 2026
+DiRAC Day 2025
+DiRAC Day 2024
+DiRAC Day 2023
+DiRAC Day 2022
+DiRAC-3 Launch Day 2021
+DiRAC Day 2020
+Our Services
+Getting Access
+User Guides
+Compute Resources
+Data Intensive Service: Cambridge
+Data Intensive Service: Leicester
+Memory Intensive Service: Durham
+Extreme Scaling Service: Edinburgh
+Project Allocations
+RAC19 Technical Guidance Webinar
+RSE Team
+Acknowledge DiRAC
+Digital Innovation
+Innovation Placements
+Our Work With Industry
+DiRAC Federation Project
+HPC-AI 7th Annual UK Conference
+Training
+Training Academy
+Hackathons
+Past Training Events
+GPU Performance Portability Workshop 2027
+[image: /dirac.ac.uk/wp-content/uploads/2024/12/cropped-cropped-cropped-cropped-dirac-christmas-logo.png]
+GETTING ACCESS
+GETTING ACCESS
+Access to DiRAC resources is managed through the STFC’s independent Resource Allocation Committee (RAC), which issues an annual Call for full Proposals, allowing researchers to request time on the facility. Additionally, there are year-round opportunities through the Director’s Discretionary Application process and the Seedcorn Time program for smaller, ad-hoc requests, providing flexibility for researchers with specific needs or urgent projects. This multi-tiered approach ensures that researchers have varied avenues to access DiRAC resources based on the scale and urgency of their requirements.
+Call for proposals RSE Support Seedcorn Time Director's Discretionary Award resource allocation committee
+CALLS FOR PROPOSALS
+STFC’s Resource Allocation Committee puts out an annual invitation to the UK theory and modelling communities in astronomy and cosmology, astrophysics, solar system physic, particle astrophysics, particle physics and nuclear physics to apply for computational resources on the DiRAC HPC Facility.
+There is no current call for proposals. Details for previous calls can be found below for record.
+Each new Call for full Proposals is widely advertised amongst All DiRAC Users, through STFC’s mailing lists and via DiRAC’s social media channels. DiRAC welcomes applications from Early Career Researchers. Seedcorn applications can be made at any time, the information for which can be found in the tab above.
+19th Call for Proposals
+16th
+DiRAC Resource Allocation Committee Facility Time Opportunity: RAC19
+The DiRAC Resource Allocation Committee facility time opportunity (RAC19) is now open. The UK theory and modelling communities in astronomy and cosmology, astrophysics, solar system physics, particle astrophysics, particle physics and nuclear physics are invited to apply for computational resources on the STFC DiRAC HPC Facility.
+The deadline for submission of proposals is Thursday 17 th September 2026 at 16:00 UK time .
+The submission process is as follows:
+Proposals for Short and Thematic projects: applications must be submitted using The new UKRI Funding Service (TFS) – the replacement for JeS. Applicants are required to complete a technical application form which should be attached within TFS (instructions are provided on TFS). Please do not send the technical form directly to DiRAC. Applications will not be accepted without a completed technical form. The technical application form can be found under the Additional info section on the UKRI Funding Finder . Proposals must be submitted by the closing date of Thursday 17 th September 2026 16:00 UK time. The system will close at this time and it will not be possible to submit after this deadline. Please see the UKRI Funding Finder for full details including the link to begin your application.
+Applicants may discuss their request for resources with the DiRAC RSE Team in advance by emailing DiRAC support ( dirac-support@epcc.ed.ac.uk ) and adding the heading ‘RAC 19 technical enquiry’ into the subject of the email.
+Research Software Engineer (RSE) support: applicants must complete the RSE application form and attach it to their computing request on TFS. If applicants are requesting RSE support but no computing resources the RSE application form should be sent directly to DiRAC via email: dirac-support@epcc.ed.ac.uk by the closing date of Thursday 17 th September 2026 16:00 UK time.
+The RSE application form and guidance can be found on the UKRI Funding Finder under the Additional info section. Applicants are strongly encouraged to discuss RSE requests with the RSE team in advance of the closing date via email: dirac-support@epcc.ed.ac.uk .
+Discretionary and Seedcorn proposals can be submitted at any time; please see the DiRAC website .
+Please visit the UKRI website for full information regarding The new Funding Service including videos to show how to use the system.
+No single application can request more than 80% of the availability of a DiRAC machine within a given year. Availability figures are provided in the guidance notes at annex 1, which can be found on the UKRI Funding Finder. Please note the availability figures are provisional, and the resources which are allocated may be lower depending on confirmation of the levels of systems availability.
+Applicants should ensure they are aware of and follow any internal institutional deadlines that may be in place for the submission of their proposal. These deadlines may be similar to those for standard grant applications and it is the applicant’s responsibility to confirm this, as they may be significantly earlier than the STFC submission deadline of Thursday 17 th September 2026 16:00 UK time .
+Successful awards will be scheduled to begin on 1 st April 2027.
+Please be aware that applications will not be reviewed by external reviewers, therefore there will be no applicant response process.
+STFC welcomes applications from Early Career Researchers.
+Applicants are strongly advised to read the RAC guidance notes and information available on the UKRI Funding Finder under the Additional info section.
+Enquiries:
+Enquiries should be directed as follows:
+RAC process and remit: STFC Swindon Office: DiRACRAC@stfc.ac.uk
+Technical questions: RSE Team: dirac-support@epcc.ed.ac.uk
+Discretionary requests: DiRAC Director, Prof Mark Wilkinson
+UKRI Funding Service helpdesk: Email: support@funding-service.ukri.org
+Phone: 01793 547490
+Phone lines are open:
+Monday to Thursday 8:30am to 5:00pm
+Friday 8:30am to 4:30pm
+18th Call (Closed)
+16th
+18th call for proposals
+DiRAC Resource Allocation Committee Facility Time Opportunity: RAC18
+The DiRAC Resource Allocation Committee facility time opportunity (RAC18) is now open. The UK theory and modelling communities in astronomy and cosmology, astrophysics, solar system physics, particle astrophysics, particle physics and nuclear physics are invited to apply for computational resources on the STFC DiRAC HPC Facility.
+The deadline for submission of proposals is Thursday 18 th September 2025 at 16:00 UK time . The submission process is as follows:
+Proposals for Short and Thematic projects: applications must be submitted using The new UKRI Funding Service (TFS) – the replacement for JeS. Applicants are required to complete a technical application form which should be attached within TFS (instructions are provided on TFS). Please do not send the technical case directly to DiRAC as per previous calls. Applications will not be accepted without a completed technical case. The technical application form can be found under the Additional info section on the UKRI Funding Finder . Proposals must be submitted by the closing date of Thursday 18 th September 2025 16:00 UK time. The system will close at this time and it will not be possible to submit after this deadline. Please see the UKRI Funding Finder for full details including the link to begin your application.
+Applicants may discuss their request for resources with the DiRAC RSE Team in advance by emailing DiRAC support ( dirac-support@epcc.ed.ac.uk ) and adding the heading ‘RAC 18 technical enquiry’ into the subject of the email.
+Research Software Engineer (RSE) support: applicants must complete the RSE application form and attach it to their computing request on TFS. If applicants are requesting RSE support but no computing resources the RSE application form should be sent directly to DiRAC via email: dirac-support@epcc.ed.ac.uk by the closing date of Thursday 18 th September 2025 16:00 UK. Time.
+The RSE application form and guidance can be found on the UKRI Funding Finder under the Additional info section. Applicants are strongly encouraged to discuss RSE requests with the RSE team in advance of the closing date via email: dirac-support@epcc.ed.ac.uk .
+Discretionary and Seedcorn proposals can be submitted at any time; please see the DiRAC website .
+Please visit the UKRI website for full information regarding The new Funding Service including videos to show how to use the system.
+No single application can request more than 80% of the availability of a DiRAC machine within a given year. Availability figures are provided in the guidance notes at annex 1, which can be found on the UKRI Funding Finder. Please note the availability figures are provisional, and the resources which are allocated may be lower depending on confirmation of the levels of systems availability.
+Applicants should ensure they are aware of and follow any internal institutional deadlines that may be in place for the submission of their proposal. These deadlines may be similar to those for standard grant applications and it is the applicant’s responsibility to confirm this, as they may be significantly earlier than the STFC submission deadline of Thursday 18 th September 2025 16:00 UK time .
+Successful awards will be scheduled to begin on 1 st April 2025.
+Please be aware that applications will not be reviewed by external reviewers, therefore there will be no applicant response process.
+STFC welcomes applications from Early Career Researchers.
+Applicants are strongly advised to read the RAC guidance notes and information available on the UKRI Funding Finder under the Additional info section.
+Enquiries:
+Enquiries should be directed as follows:
+RAC process and remit: STFC Swindon Office: DiRACRAC@stfc.ac.uk
+Technical questions: RSE Team: dirac-support@epcc.ed.ac.uk
+Discretionary requests: DiRAC Director, Prof Mark Wilkinson
+UKRI Funding Service helpdesk: Email: support@funding-service.ukri.org Phone: 01793 547490
+Phone lines are open:
+Monday to Thursday 8:30am to 5:00pm Friday 8:30am to 4:30pm
+17th Call (Closed)
+16th
+17th call for proposals (CLOSED)
+The call is now closed.
+Proposals for Short and Thematic projects will not be accepted unless both a scientific application has been submitted via the UKRI Funding Service and a technical application has been submitted to DiRAC.
+Please refer to the UKRI Funding Finder for full instructions on how to submit proposals.
+Applicants are encouraged to visit the UKRI website to see information regarding the new funding service including videos to show how to use the system.
+Applicants should ensure they are aware of and follow any internal institutional deadlines that may be in place for the submission of their proposal. These deadlines may be similar to those for standard Je-S grant applications and it is the applicant’s responsibility to confirm this, as they may be significantly earlier than the STFC submission deadline.
+Successful awards will be scheduled to begin on 1 st April 2025.
+STFC welcomes applications from Early Career Researchers.
+No single application can request more than 80% of the availability of a DiRAC machine within a given year. Availability figures are provided in the guidance notes at annex 1, which can be found on the UKRI Funding Finder. Please note the availability figures are provisional, and the resources which are allocated may be lower depending on confirmation of the levels of systems availability.
+Applicants are strongly advised to read the RAC guidance notes and information available on the UKRI Funding Finder under the Additional info section.
+The submission process is the same as last year (RAC16), via the new UKRI Funding Service (TFS) as follows:
+scientific application
+technical application
+rse application
+enquiries
+scientific application
+Scientific proposals for Short and Thematic projects must be submitted using The new UKRI Funding Service (TFS), the replacement for Je-S. This will cover the information which in previous facility time opportunities (calls) would have been provided as part of the scientific application form, scientific case for support, and the project management and data management plans which were submitted as separate attachments via email to STFC.
+Applicants are no longer required to submit documents via email to STFC; any documents sent to STFC via email will not be accepted. Proposals must be submitted by the closing date.
+technical application
+A technical proposal form for Short and Thematic projects must be completed and sent directly to DiRAC via email: dirac-support@epcc.ed.ac.uk by the closing date. The technical form can be found on the UKRI Funding Finder. Applicants may discuss their request with the DiRAC RSE Team in advance of submitting a technical case by emailing DiRAC support ( dirac-support@epcc.ed.ac.uk ) and adding the heading ‘RAC 17 technical enquiry’ into the subject of the email.
+rse application
+Applicants requesting Research Software Engineer (RSE) support must complete the RSE application form and send it directly to DiRAC via email: dirac-support@epcc.ed.ac.uk by the closing date. The RSE application form and guidance can be found on the UKRI Funding Finder. Applicants are strongly encouraged to discuss RSE requests with the RSE team in advance of the closing date.
+enquiries
+Enquiries should be directed as follows:
+RAC process and remit: STFC Swindon Office: DiRACRAC@stfc.ac.uk
+Technical questions: RSE Team: dirac-support@epcc.ed.ac.uk
+Direct allocations or discretionary requests: DiRAC Director, Prof Mark Wilkinson
+UKRI Funding Service: Email: support@funding-service.ukri.org
+The team aims to respond to emails within 2 working days.
+Phone: 01793 547490
+Phone lines are open:
+Monday to Thursday 8:30am to 5:00pm
+Friday 8:30am to 4:30pm
+16th Call (Closed)
+16th
+16th call for proposals (closed)
+Proposals for both short and thematic projects are accepted. Applicants must submit both a scientific application via the UKRI Funding Service and a technical application directly to DiRAC in order to be considered. In addition, applicants requesting Research Software Engineer (RSE) support must complete the RSE application form and return it to DiRAC. More information on how to submit these applications can be found below.
+For the 16th call, there is now a new submission process which can be found below:
+scientific application
+technical application
+rse application
+enquiries
+scientific application
+Scientific proposals for short and thematic projects must be submitted using the new UKRI Funding Service (TFS), the replacement for Je-S (which was used in previous calls). This will cover the information that in previous facility time opportunities (calls) would have been provided as part of the scientific application form, scientific case for support, and the project management and data management plans which were submitted as separate attachments via email to STFC. Applicants are no longer required to submit documents via email to STFC; any documents sent to STFC via email will not be accepted. Proposals must be submitted by the closing date of Thursday 14 th September 2023 16:00 UK time. The system will close at this time and it will not be possible to submit after this deadline.
+No single application can request more than 80% of the availability of a DiRAC machine within a given year. Availability figures are provided in the guidance notes in annex 1, which can be found on the UKRI Funding Finder . Please note the availability figures are provisional, and the resources that are allocated may be lower depending on confirmation of the levels of systems availability.
+Please see the UKRI Funding Finder for full details including the link to begin your application. Applicants are strongly advised to read the RAC guidance notes and information available on the UKRI Funding Finder before submitting their applications.
+Please visit the UKRI website to see information regarding the new Funding Service including videos showing how to use the system.
+technical application
+A technical proposal form for short and thematic projects must be completed and sent directly to DiRAC via email: dirac-support@epcc.ed.ac.uk by the closing date of the call. The technical form can be found on the UKRI Funding Finder . Applicants may discuss their request with the DiRAC RSE Team in advance of submitting a technical case by emailing DiRAC support ( dirac-support@epcc.ed.ac.uk ) and adding the heading ‘Call technical application enquiry’ into the subject of the email.
+rse application
+Applicants requesting Research Software Engineer (RSE) support must complete the RSE application form and send it directly to DiRAC via email:
+dirac-support@epcc.ed.ac.uk by the closing date of the call. The RSE application form and guidance can be found on the UKRI Funding Finder . Applicants are strongly encouraged to discuss RSE requests with the DiRAC RSE team in advance of the closing date.
+enquiries
+Enquiries should be directed as follows:
+RAC process and remit: STFC Swindon Office: DiRACRAC@stfc.ac.uk
+Technical questions: RSE Team: dirac-support@epcc.ed.ac.uk
+Direct allocations or discretionary requests: DiRAC Director, Prof Mark Wilkinson
+UKRI Funding Service: Email: support@funding-service.ukri.org
+The team aims to respond to emails within 2 working days.
+Phone: 01793 547490
+Phone lines are open:
+Monday to Thursday 8:30am to 5:00pm
+Friday 8:30am to 4:30pm
+15th Call (Closed)
+15th Call for Proposals (closed)
+For each Call, the RAC produces a set of documentation that includes a number of forms that every applicant must complete. The RAC also provides a comprehensive set of guidance notes.
+Please note that all applicants must submit a technical case (technical application form) otherwise a full proposal submission will not be accepted.
+15th Call for Proposals Documentation
+The Announcement, Forms and Guidance Notes for the 15th Call can be accessed at the links below are below.
+15th Call announcement
+15th Call guidance notes for applicants
+15th Call Scientific application form
+15th Call Technical application form
+15th Call RSE support application form
+15th Call RSE guidance notes
+15th Call Equality and Inclusion Impact Assessment
+14th Call (Closed)
+14th Call for Proposals (closed)
+For each Call the RAC produces a set of documentation that includes a number of forms that every applicant must complete. The RAC also provides a comprehensive set of guidance notes.
+In addition to the scientific proposal application form, applicants must also submit a technical case (one per proposal) and an RSE Support application.
+14th Call for Proposals Documentation
+The Announcement, Forms and Guidance Notes for the 14th Call can be accessed at the links below are below.
+14th Call Announcement
+14th Call Guidance Notes
+14th Call Application Form
+14th Call Technical Application Form
+14th Call RSE Support Application Form
+14th Call RSE Support Guidance
+14th Call for Proposals Webinars
+RAC 14 Technical Application Webinar
+RAC 14 RSE Support Webinar
+rse support
+The DiRAC RSE team is a group of Research Software Engineers who have experience and training in all areas of HPC and Research software engineering methods, tools and techniques. Their mission is to help research groups to achieve good levels of development, management and coding practise in their research software. The RSE team can provide help with code optimisation, porting, re-factoring and performance analysis. Applications for Research Software Engineering Support time can be made via the DiRAC annual RAC process.
+SEEDCORN TIME PROJECT
+For researchers who would like to get a feel for HPC, test and benchmark codes, or see what DiRAC resources can do for you before making a full application, an application can be made for seedcorn time. Existing users may also apply for seedcorn allocations to enable code development/testing on a service that is not currently part of their project allocation. You can apply for Seedcorn Time at any time.
+Seedcorn applications are open on an ongoing basis
+APPLICATION FORM
+The maximum allocation of seedcorn time will be 100,000 x86 core hours or 1,000 GPU hours. Your hours can be used at any time within three months from the date it is allocated. If you require a larger seedcorn allocation in order to carry out the necessary testing of your code, please contact the DiRAC Director to discuss your requirements.
+An overview of the DiRAC hardware resources can be found here.
+If you would like to apply please fill in this simple DiRAC Seedcorn application form and send it to diracseedcorn@jiscmail.ac.uk
+You will need to provide your personal details, the codes that you intend to run and what libraries and tools are required for you to run the code, if known. We also would like to know what you intend to achieve with your allocation and of course which of the four DiRAC systems you would like to use.
+You should be able to complete the form in around 15 minutes.
+The decision process for Seedcorn applications is streamlined and should take no more that 1 week.
+DIRECTOR'S DISCRETIONARY AWARD
+From time to time the DiRAC Director invites the UK theory and modelling communities in astronomy and cosmology, astrophysics, solar system physics, particle astrophysics, particle physics and nuclear physics to apply for discretionary allocations of computational resources. Discretionary time can also be applied for if you find you will be using your code at a larger scale than was previously requested in a full call for proposals.
+STFC RESOURCE ALLOCATION COMMITTEE (RAC)
+The Resource Allocation Committee (RAC) is responsible for overseeing the allocation process on DiRAC Resources, including compute time, storage and Research Software Engineering effort. Following an annual Call for Proposals, STFC’s Resource Allocation Committee (RAC) oversees time allocations. The RAC has two sub-panels, one for Particle Physics & Nuclear Physics and one for Astronomy and Cosmology, each of which consider proposals within their respective remits. A RAC meeting with representatives from both sub-panels then determines the overall allocation of DiRAC time across the whole portfolio of proposals.
+CURRENT PROJECT ALLOCATIONS
+ASTRONOMY AND COSMOLOGY SUB-PANEL PARTICLE PHYSICS/NUCLEAR THEORY SUB-PANEL​
+﻿Title Name Host Institute
+Prof Baojiu Li (Chair) University of Durham
+Dr Daniel Verscharen Ruhr University Bochum
+Dr Freeke van de Voort Cardiff University
+Prof Radostin Simitev University of Glasgow
+Dr Vishnu Varma (Deputy Chair) Keele University
+Dr Miguel Bezares University of Nottingham
+Dr Martin Rey University of Bath
+Dr Prakriti Palchoudhury University of Oxford
+Dr Christopher Lovell University of Cambridge
+Dr Luca Franci University of Northumbria
+Dr Maria Zamyatina University of Exeter
+﻿Title Name Host Institute
+Prof Christopher Thomas (Chair) University of Cambridge
+Dr Vera Guelpers University of Edinburgh
+Prof Christoph Englert (Deputy Chair) University of Manchester
+Dr Matteo Vorabbi University of Surrey
+Prof Andrea Banfi University of Sussex
+Dr Davide Vadacchino University of Plymouth
+Joining the RAC
+For academics interested in playing a more active role in the UK’s research infrastructure, joining DiRAC’s Resource Allocation Committee (RAC) is a meaningful opportunity. The committee plays a vital part in shaping how computational resources are distributed to support leading-edge science across the country. In this conversation, Professor Rob Crain reflects on his six years of service—highlighting not only the impact RAC members have in shaping access to world-class computing resources, but also the personal and professional rewards of being involved. From influencing the direction of groundbreaking research to gaining unique insight into best practices, serving on the RAC is an opportunity to play an active role in advancing UK computational science.
+[image: /dirac.ac.uk/wp-content/uploads/2023/05/DIRAC-HPC-White.png]
+[image: /dirac.ac.uk/wp-content/uploads/2023/04/UKRI-STFC-white.png]
+About Us
+DiRAC Science
+Our Services
+Digital Innovation
+Training
+Linkedin
+News
+Contact Us
+© 2023 DiRAC || Events Code of Conduct || Data Privacy Policy

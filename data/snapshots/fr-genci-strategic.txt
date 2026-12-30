@@ -1,0 +1,886 @@
+Documentation complète
+De Documentation
+Espaces de noms
+Page
+Discussion
+Plus
+Plus
+Actions de la page
+Lire
+Voir le texte source
+Historique
+Ce livret a pour objectif de rassembler, en un document unique, les principales informations nécessaires à un utilisateur des moyens de GENCI avec ses calculateurs Adastra, Joliot-Curie et Jean Zay hébergés respectivement dans les centres nationaux de calcul du CINES, du TGCC et de l'IDRIS.
+Il décrit les services disponibles dans les centres autour des calculateurs de GENCI, les formations et les supports dispensés par les centres. Ce document détaille également les conditions d'éligibilité fixées par GENCI pour l'obtention d'accès et de ressources, mais également les différents types d'allocations et les procédures d'attribution.
+Cependant, pour des informations spécifiques à chaque centre, il est nécessaire de consulter leurs sites Web respectifs : CINES , IDRIS , TGCC .
+Chacun des centres nationaux a par ailleurs d’autres activités indépendantes de GENCI, qui n’entrent pas dans le périmètre de ce livret.
+Sommaire
+1 Nos offres
+1.1 Les moyens de GENCI dans les centres
+1.1.1 Services de calcul
+1.1.2 Services de pré/post-traitement et de visualisation
+1.1.3 Service de gestion de données
+1.1.3.1 Services de stockage
+1.1.3.2 Service de transfert des données entre centres nationaux
+1.1.3.3 Services d'accès à internet
+1.2 Le support des centres
+1.2.1 Services d’assistance aux utilisateurs
+1.2.2 Services de support applicatif
+1.2.3 Services de mise à disposition de logiciels
+1.2.4 Services de formation
+2 Conditions d'éligibilité pour une demande d'allocation de ressources
+2.1 Acteurs publics et privés
+2.2 Appartenance du porteur du projet et des utilisateurs
+2.3 Statut du porteur du projet et des utilisateurs des ressources
+2.4 Conditions sur les données (RGPD)
+2.5 Obligations et engagements des porteurs de projets et de GENCI
+3 Modalités d'allocation des ressources
+3.1 Les différents types d’allocation de ressources de GENCI
+3.2 Connexion au site Web de demande de ressources eDARI
+3.3 Dépôt d'un dossier de demande de ressources
+3.3.1 Description du projet (pour les AR)
+3.3.1.1 Informations générales
+3.3.1.2 Résumé
+3.3.1.3 Présentation générale
+3.3.1.4 Méthodes
+3.3.1.4.1 Méthodes numériques et implémentations
+3.3.1.4.2 Justification de l’usage des ressources
+3.3.1.5 Plan de gestion de données (DMP)
+3.3.1.6 Bibliographie
+3.3.2 Rapport d’activité (AD et AR)
+3.3.2.1 Informations générales
+3.3.2.2 Résultats scientifiques
+3.3.2.3 Bibliographie
+3.3.2.4 Conférences et posters
+3.4 Allocation Dynamique (AD)
+3.4.1 Rôle des Allocations Dynamiques
+3.4.2 Porteurs de projet et validations
+3.4.3 Calendrier des Allocations Dynamiques
+3.4.4 Éléments à fournir lors du dépôt de dossier
+3.4.5 Gestion d’un dossier d’Allocation Dynamique
+3.4.5.1 Dépôt d’un nouveau projet
+3.4.5.2 Renouvellement d’un dossier d’Allocation Dynamique
+3.4.6 Processus d'attribution
+3.5 Allocation Régulière (AR)
+3.5.1 Rôle des Allocations Régulières
+3.5.2 Porteurs de projet et validations
+3.5.3 Calendrier des Allocations Régulières
+3.5.4 Éléments à fournir lors du dépôt de dossier
+3.5.5 Gestion d’un dossier d’Allocation Régulière
+3.5.5.1 Dépôt d’un nouveau projet
+3.5.5.2 Les Allocations Dynamiques de Transition (ADT)
+3.5.5.3 Renouvellement d’un projet existant ou expiré depuis moins de 2 ans
+3.5.5.4 Complément de ressources « à mi-parcours » d’un projet en cours
+3.5.6 Processus d'attribution
+3.6 Allocation Stratégique (AS)
+3.6.1 Rôle des Allocations Stratégiques
+3.6.2 Porteurs de projet et validations
+3.6.3 Calendrier des Allocations Stratégiques
+3.6.4 Éléments à fournir lors du dépôt de dossier
+3.6.5 Gestion d’un dossier d’Allocation Stratégique
+3.6.5.1 Dépôt d’un nouveau projet
+3.6.5.2 Renouvellement d’un dossier d’Allocation Stratégique
+3.6.6 Processus d'attribution
+4 Modalités d'accès aux calculateurs
+4.1 Création d'une demande d'accès aux calculateurs
+4.2 Eléments à fournir pour la demande d'accès
+4.3 Conditions de sécurité
+4.4 Validation de la demande d'accès
+5 Vie du projet
+5.1 Suivi des consommations
+5.2 Complément de ressources « au fil de l'eau » d’un projet en cours (AR ou AR)
+5.3 Usage des ressources
+5.3.1 Modalités de consommation des ressources
+5.3.2 Restitution par les utilisateurs des heures allouées non consommées
+5.3.3 Restitution par les centres des heures perdues en cas d’incidents fortuits
+5.3.4 Suivi du bilan carbone du projet
+5.4 Communication GENCI/Centres/Utilisateurs
+6 Annexes
+6.1 Valorisation des ressources de GENCI et coefficients de normalisation
+6.1.1 Valorisation des heures de calcul
+6.1.2 Valorisation du stockage
+6.1.3 Puissances relatives des partitions ou des calculateurs
+6.1.4 Calcul des émissions de Gaz à Effet de Serre
+6.2 L'environnement EuroHPC
+6.2.1 Les calculateurs Européens d'EuroHPC
+6.2.2 Les types d'allocation sur EuroHPC
+6.2.3 Le support d'applications européen : EPICURE
+Nos offres
+Important
+Vous trouverez toutes les informations spécifiques à GENCI et à chaque centre et sur les sites Web respectifs
+GENCI : www.genci.fr
+CINES : www.cines.fr
+IDRIS : www.idris.fr
+TGCC :
+www-hpc.cea.fr : informations générales du TGCC ; présentation des machines, logiciels disponibles, etc.,
+www-tgcc.ccc.cea.fr : informations techniques et actualités du TGCC ; accès réservé aux utilisateurs disposant d’un login /mot de passe au TGCC.
+Pour toute assistance, contacter :
+le CINES : svp@cines.fr Tél : 04 67 14 14 99
+l’IDRIS :
+pour la gestion des dossiers d'accès : gestutil@idris.fr Tél : 01 69 35 85 12 et 85 13
+pour le support technique: assist@idris.fr Tél : 01 69 35 85 55
+le TGCC : hotline.tgcc@cea.fr Tél : 01 77 57 42 42
+GENCI : acces@genci.fr
+Les moyens de GENCI dans les centres
+Les moyens de GENCI sont répartis dans les 3 centres nationaux, une rapide description des 3 centres est disponible ici .
+Dans chacun des trois centres, GENCI fait héberger un calculateur composé de plusieurs partitions de génération et d'architectures différentes, scalaire ou accélérées, ayant des caractéristiques propres, mais également doté de fonctions spécifiques pour du pré/post-traitement ou visualisation.
+Note
+En dehors des périodes d’arrêts planifiés dans les centres, les machines sont disponibles 24 h/24 et 7 j/7. Le support est accessible pendant les heures de bureau de chaque centre (voir précisions sur les fiches "services" des centres).
+Services de calcul
+Important
+Le CINES exploite le calculateur Adastra : supercalculateur HPE Cray EX4000 de 91,6 Pflop/s. Les principales caractéristiques techniques sont les suivantes :
+Adastra GENOA : 544 nœuds biprocesseurs AMD EPYC Genoa 9654 (96 cœurs à 2,4 GHz) et à 768 Go de mémoire / nœud : 104 448 cœurs
+Adastra MI250x : 356 nœuds accélérés mono-processeur AMD EPYC Trento (3 e génération à 64 cœurs) avec 4 GPU AMD MI250X, 128 Go HBM2 par GPU et 256 Go de mémoire CPU : 1424 GPU
+Adastra MI300A : 28 nœuds accélérés (4 APU AMD MI300A) avec 512 Go de mémoire / nœud : 112 APU (GPU + CPU)
+Voir la description détaillée d'Adastra au CINES
+L’IDRIS exploite le calculateur Jean Zay : supercalculateur HPE-SGI 8600 et ATOS XH3000 de 125,9 Pflop/s. Les principales caractéristiques techniques sont les suivantes :
+Jean-Zay CSL : 720 nœuds biprocesseurs Intel Xeon Gold 6248 (20 cœurs à 2,5 GHz) avec 192 Go mémoire DDR4-2667 par nœud (soit 4,8 Go/cœur) : 28 800 cœurs
+Jean-Zay V100 : 396 nœuds quadri-GPU nVIDIA V100 (270 nœuds avec 32 Go de HBM et 126 nœuds avec 16 Go de HBM) pour un total de 1584 GPU et de 31 nœuds de calcul octo-GPU nVIDIA V100-32 Go pour un total de 248 GPU .
+Jean Zay A100 : 52 nœuds octo-GPU nVIDIA A100-80 Go avec 512 Go de mémoire par nœud et 2 processeurs AMD Milan de 32 cœurs et 3 nœuds octo-GPU nVIDIA A100-40 Go PCIe : 416 GPU
+Jean-Zay H100 : 364 nœuds quadri-GPU nVIDIA H100-80 Go avec 512 Go de mémoire par nœud et 2 processeurs Intel Sapphire Rapid 8468 (48 cœurs à 2,1 GHz) : 1 456 GPU
+Voir la description détaillée des machines à l'IDRIS
+L'IDRIS exploite également un calculateur plus petit appelé Dalia . Ce calculateur est composé d'une seule partition, un NVL72 équipé de 72 GPUs B200 interconnectés par un réseau NVLink.
+Le TGCC exploite le Joliot-Curie/Irene :supercalculateur ATOS X1000-XH2000 de 20 Pflop/s.
+Joliot-Curie/Irene Rome : 2292 nœuds biprocesseurs (AMD Rome Epyc (64 cœurs à 2,6 GHz) 256 Go de mémoire DDR4 / nœud : 293 376 cœurs
+Joliot-Curie/Irene V100 : 32 nœuds biprocesseurs (Intel Cascade Lake (20 cœurs à 2,1 GHz)) et 4 GPU nVIDIA V100 avec 16Go chacun : 128 GPU
+Voir la description détaillée de Joliot-Curie au TGCC
+Le TGCC exploite également un calculateur plus petit appelé Kelly . Ce calculateur est composé d'une seule partition, équipée de 8 noeuds biprocesseur (Nvidia Grace superchip).
+Le TGCC exploite également une Plateforme Quantique (prototypes) :
+QLM40 d'Atos : Un émulateur quantique capable de simuler jusqu'à 40 qubits parfaits et intriqués.
+Ruby de Pasqal : Ruby est un calculateur quantique analogique basé sur la technologie des atomes neutres. Cette machine utilise jusqu’à 100 qubits pour réaliser des calculs de manière analogiques.
+Lucy de Quandela & Attocube : Lucy est un calculateur quantique digital et universel de 12 qubits, fonctionnant grâce aux propriétés optiques des photons.
+Retrouvez plus d'informations sur les partitions quantiques ici
+Attention
+Usage des machines prototypes
+L'usage des machine prototypes est un cas particulier de l'usage classique des autres partitions car la demande de ressources sur ces machine est limitée et passe uniquement par une Allocation Dynamique (cf § 3.4 ) L'usage de la machine prototype ARM A64FX est limitée à une allocation de 5000 heures coeur. Quant à l'allocation sur la plateforme quantique, elle est limitée à 100 heures.
+Les services de calcul permettent l’exécution des codes utilisateurs. Ils sont destinés à des applications utilisant le plus souvent un fort parallélisme et répondant à des besoins en calcul intensif de niveau national.
+Les moyens nationaux de calcul proposent une puissance cumulée de plus de 237 Petaflop/s.
+Les projets retenus bénéficient d’une allocation d’heures sur un ou plusieurs calculateurs et peuvent calculer dans la limite de cette allocation. L’accès aux calculateurs est effectif après avoir rempli les formalités administratives du centre où est (sont) hébergé(s) le(s) calculateur(s) concerné(s).
+La soumission des calculs se fait par un système de files d’attente, prenant en compte les caractéristiques des travaux à exécuter, les disponibilités courantes du calculateur et une priorité propre au projet ( fair share ), ajustée dynamiquement tel que décrit ci-dessous.
+Les files d’attente sont gérées par un gestionnaire de « batch » qui permet de réserver les ressources pendant la durée de l’exécution du travail en gérant la disponibilité des ressources et les priorités des travaux en file d’attente. Les ressources réservées sont décomptées de l’allocation d’heures de l’utilisateur une fois l’exécution terminée.
+Les modalités et limites de réservation des ressources en nombre de cœurs et en durée de calcul peuvent différer suivant les centres et les partitions des supercalculateurs.
+L’accès en interactif aux supercalculateurs est possible, mais les ressources disponibles sont alors très limitées.
+Services de pré/post-traitement et de visualisation
+Les services de pré et post-traitement font référence à l’ensemble des activités de mise en forme des données en amont et en aval des services de calcul de production. Ils concernent les problématiques de reformatage de résultats, d’extraction de données, de génération de maillages, etc. Généralement, ils requièrent beaucoup de mémoire et/ou des entrées-sorties très intensives. Ces spécificités font que ces services de pré et post-traitement s’exécutent soit sur des machines particulières, soit sur des nœuds des machines de production.
+Les trois centres nationaux proposent également des moyens de visualisation efficaces, une aide au choix des solutions logicielles présentes sur leurs plate-formes et un support personnalisé à l’utilisation de ces logiciels. Les logiciels de visualisation disponibles sont : ParaView, VisIt, EnSight, … La liste détaillée est disponible sur les différents sites des centres.
+Important
+L’allocation d’heures disponibles par votre projet inclut ces ressources de pré/post-traitement et de visualisation. L’accès à ces nœuds spécifiques est possible sans demande particulière. Les heures utilisées dans ce cadre ne sont pas comptabilisées dans les heures de calcul consommées par le projet.
+Tout utilisateur ayant un compte ouvert sur un supercalculateur peut donc automatiquement bénéficier de ces services . Les modalités d’accès aux systèmes de fichiers des machines de calcul depuis les machines dédiées de pré et post-traitement et visualisation peuvent différer suivant les centres, une recopie manuelle des données sur un système de fichiers locaux à la machine pré-post étant parfois nécessaire. Suivant les centres, les utilisateurs disposent soit d'un quota, soit d'un accès illimité à ces systèmes de fichiers.
+Note
+CINES
+Le calculateur Adastra est équipé de nœuds de pré/post-traitement et de visualisation composés de 2 processeurs AMD Genoa 64 cœurs à 2,10 GHz, 2048 Go de mémoire DDR5-4800 par nœud, 2 NIC Slingshot 200 Gb/s et 3 SSD SAS MU de 3,2 To et 2 cartes graphiques NVIDIA A40.
+IDRIS
+Le calculateur Jean Zay est équipé de 4 nœuds à large mémoire, chacun avec 4 processeurs Intel Skylake 6132 de 12 cœurs à 3,2 GHz avec 3 To mémoire DDR4 2666 MT/s, un GPU NVIDIA V100 et un disque NVMe de 1,6 To le pré/post-traitement
+pour la visualisation distante, il dispose de 5 nœuds biprocesseurs Intel Cascade Lake 6248 de 20 cœurs à 2.5 GHz avec 192 Go de mémoire DDR4 et un GPU NVIDIA P6000.
+TGCC
+Le calculateur Joliot-Curie/Irene propose des nœuds pour le pré/post-traitement. Il s’agit de 5 nœuds à grosse mémoire de type Bull S6230 intégrant chacun 4 processeurs Intel Skylake 28 cœurs à 2,1 GHz, 1 GPU NVIDIA P100, 3 To de mémoire DDR 4 et 1 SSD NVMe de 1,6 To.
+pour la visualisation distante, il dispose de 20 nœuds de type bullx R421-E5 intégrant chacun 2 processeurs Intel Skylake 24 cœurs à 2,7 GHz, 1 GPU NVIDIA P100, 192 Go de mémoire DDR4 et 1 SSD NVMe de 800 Go.
+Service de gestion de données
+Services de stockage
+Les données pouvant être stockées dans les centres nationaux sont uniquement les données de calcul (Entrées/Sorties I/O) . Chaque centre de calcul dispose de plusieurs espaces de stockage pour héberger les différents types de données des utilisateurs. Une fois votre compte ouvert, il est impératif de prendre connaissance des pratiques propres à chacun des centres, qu’on peut trouver sur leurs sites Web respectifs. Cependant, dans chaque centre, on peut retrouver les espaces suivants :
+Important
+Un espace appelé « CCFRHOME » : espace personnel, permanent, sauvegardé, avec des quotas en volume assez limités. C’est l’espace où vous vous trouvez quand vous vous connectez. Il est utilisé pour stocker les données peu volumineuses, mais critiques comme : les fichiers de personnalisation de session, les codes sources, des fichiers de paramètres de calcul, etc.
+Un espace global « CCFRSCRATCH » : non sauvegardé, il dispose d’excellentes performances en lecture/écriture. C’est un espace semi-permanent : dans le CCFRSCRATCH , les fichiers peuvent être supprimés soit à la fin d’un job si vous le spécifiez, soit après un temps d’inutilisation (variable suivant les centres) .
+Un espace global « CCFRWORK » : permanent mais non sauvegardé, il dispose de bonnes performances en lecture/écriture. C’est un espace de travail, il est soumis à des quotas en volume mais assez larges en nombre d’inodes (fichiers et répertoires).
+Un espace de stockage , appelé « CCFRSTORE » : avec des capacités de stockage en volume très importants, il est bien adapté pour héberger de gros fichiers d’archive de résultats de calcul pour la durée du projet. Il s’appuie sur un système de gestion hiérarchique de données (HPSS, DMF) afin d’offrir des volumes de stockage très importants grâce à l’utilisation de bandes magnétiques. Il est donc soumis à des quotas larges en volume, mais stricts en nombre d’ inodes (fichiers et répertoires). Le CCFRSTORE bénéficie d’une sécurisation additionnelle.
+L’estimation du volume total de données générées par le projet ainsi que les principaux besoins en stockage dans les différents espaces doivent être précisés dans le cadre de la demande de ressources.
+Les projets qui n’auraient pas pu exprimer correctement leurs besoins dans leur dossier de ressources, ou qui voient ces besoins évoluer significativement en cours d’appel doivent prendre contact avec le support des centres de calcul.
+Attention
+Durée de conservation des données
+Lorsqu’un compte utilisateur n’est plus rattaché à un projet DARI (en cas de non-renouvellement du projet), le délai « garanti » d'utilisation du compte et la conservation des données associées est de 6 mois après la fin du projet . Lorsqu’un compte est rattaché à un projet DARI mais qu’il est inactif depuis plus de 6 mois (aucune connexion sur les frontales ni aucune soumission de job ), sans réponse de son titulaire ou du chef de projet, le compte et les données associées peuvent être détruits.
+GENCI n'offre pas de solution de stockage à long terme. Pour ce service, vous pouvez vous rapprocher du CINES : des informations complémentaires sont disponibles sur leur site.
+Service de transfert des données entre centres nationaux
+Le réseau des Centres de Calcul Français ( CCFR ) est un réseau dédié à très haut débit (100 Gb/s), qui interconnecte les trois centres de calcul nationaux CINES, IDRIS et TGCC. Ce réseau CCFR est mis à la disposition des utilisateurs pour faciliter les transferts de données entre les centres nationaux. Outre le transfert de données, l’accès interactif aux machines des centres via le réseau CCFR est proposé. Sont actuellement raccordées sur ce réseau les machines Joliot-Curie au TGCC, Jean Zay à l’IDRIS et Adastra au CINES.
+Pour bénéficier du réseau CCFR, une demande doit être formulée auprès de l’un des centres de calcul lors de la demande de création du compte utilisateur en cochant la case « Je souhaite utiliser le réseau CCFR » sur le portail Web eDARI. Cette demande peut également être réalisée ultérieurement auprès du support de l’un des centres de calcul par le responsable projet, pour les comptes utilisateurs rattachés à ce projet. Lorsqu’une demande est déposée auprès d’un centre de calcul, celle-ci est diffusée vers les autres centres et les autorisations d’accès sont automatiquement mises en cohérence dès lors qu’un compte valide existe pour un utilisateur sur plusieurs centres.
+Les accès aux ressources du réseau sont authentifiés au même titre que les accès aux centres de calcul. Deux modes d’authentification sont mis en œuvre : l’authentification unique ( Single Sign-On ) par certificat X509 (IDRIS et TGCC uniquement pour le moment) et l’authentification basique traditionnellement en vigueur entre les centres (mot de passe, etc.).
+La documentation complète concernant les prérequis, les méthodes d’authentification et l’utilisation du service CCFR est disponible sur les sites web des centres :
+https://dci.dci-gitlab.cines.fr/webextranet/data_storage_and_transfers/index.html#between-computing-site-ccfr
+http://www.idris.fr/docs/faq/faq/#transferts-de-donn%C3%A9es
+https://www-tgcc.ccc.cea.fr (authentification requise)
+Services d'accès à internet
+Les trois centres de calculs disposent chacun de règles spécifiques quant à l'accès à internet depuis le calculateur.
+Supercalculateur Accès à internet (http) Connexions et transferts en ssh depuis le supercalculateur vers l'extérieur
+Jean-Zay Autorisé depuis les noeuds de login pour tous les utilisateurs. Les flux ssh sont autorisés vers les IP déclarées par l'utilisateur lors de la création de compte.
+Adastra Autorisé depuis les noeuds de login pour tous les utilisateurs. Les flux ssh ne sont pas autorisé par défaut. Ils peuvent être autorisés sur demande auprès du support.
+Irène Joliot-Curie Autorisé depuis les noeuds de login uniquement sur demande auprès du support. Seul l'accès à des dépots authentifiés et hébergés en France est autorisé. Les flux ssh ne sont pas autorisé par défaut. Ils peuvent être autorisés sur demande auprès du support.
+Le support des centres
+Services d’assistance aux utilisateurs
+L’ assistance est le point de contact privilégié permettant d’apporter une aide aux utilisateurs, au quotidien. Chaque centre a mis en place un accueil centralisé pour la prise en compte et le suivi des demandes utilisateurs par téléphone, email ou autre moyen.
+L’assistance au quotidien comprend :
+un service bilingue (français, anglais) de hotline ou de niveau 1 , accessible par téléphone, email ou portail web, pendant les heures ouvrables. Il prend en charge les questions des utilisateurs tant sur la compréhension du contexte HPC-IA que sur l’utilisation de chacun des environnements disponibles. Il règle les problèmes qui sont de sa compétence et escalade au niveau 2 pour les demandes plus spécialisées.
+des services techniques de niveau 2 qui prennent le relais pour toute question non résolue par le niveau 1, exigeant des connaissances spécifiques.
+Chacun des centres dispose d’un système de gestion des requêtes via des tickets d’incidents qui permettent d’en assurer le suivi.
+Ce service d’assistance est complété par :
+des documentations en ligne ;
+des cycles de formations organisés par les centres ;
+un service d’expertise et d’accompagnement personnalisé pour l’évaluation et l’amélioration des codes de calcul.
+L’essentiel de ces informations est disponible sur le site Web de chaque centre.
+CINES
+Le point d’entrée de l’assistance aux utilisateurs des plates-formes du CINES est le service « svp » qui garantit une prise en compte rapide de la question et son suivi par la création d’un ticket, dans le respect des bonnes pratiques ITIL.
+Suivant la complexité et la spécificité du problème soulevé, svp en assure la résolution ou transmet le ticket à la liste d’experts adéquate.
+Par ailleurs, le CINES met à la disposition des utilisateurs une liste FAQ et un certain nombre de documents techniques en ligne permettant de comprendre les modalités d’accès et de mise en œuvre des moyens de calcul intensif du centre : https://www.cines.fr/calcul/
+Important
+Attribution et niveaux de service
+La permanence « svp » du CINES est assurée par téléphone au 04 67 14 14 14, ou par email : svp@cines.fr les jours ouvrés du lundi au jeudi de 7 h à 18 h et le vendredi de 7 h à 17 h.
+IDRIS
+Les équipes de supports aux utilisateurs (SU HPC et SU IA), composées au total de 24 ingénieurs, sont les interfaces privilégiées entre l'IDRIS et ses utilisateurs. Leur mission consiste à aider les utilisateurs HPC ou IA à adapter leurs exigences scientifiques (codes de calcul, applications) aux moyens de calcul intensif de l'IDRIS, à tous les niveaux.
+Important
+Attribution et niveaux de service
+Les équipes SU (HPC et IA) de l’IDRIS assurent une permanence par messagerie ( assist@idris.fr ) ou par téléphone au 01 69 35 85 55, du lundi au jeudi de 9 h à 18 h et le vendredi de 9 h à 17 h 30.
+TGCC
+Le TGCC offre un service d’accueil centralisé ou « hotline ». Cette hotline transmet ensuite les demandes, si elle ne peut pas les traiter, auprès des différentes équipes du TGCC en fonction des thématiques (système, stockage, applicatif, …).
+Des équipes d’experts CEA peuvent être mobilisées pour assurer le support niveau 3 en cas de besoin. De nombreuses recommandations et bonnes pratiques sont également disponibles sur le site web des utilisateurs https://www-tgcc.ccc.cea.fr
+Important
+Attribution et niveaux de service
+Il est accessible par téléphone de 8 h 30 à 17 h 30 les jours ouvrés au 01 77 57 42 42 ou par mail à hotline.tgcc@cea.fr .
+Services de support applicatif
+L’évolution des architectures et les exigences croissantes de performances impliquent l'adaptation des applications de façon à tirer parti de toute la puissance de calcul mise à disposition. Cette adaptation requiert technicité, compétences expertes et une grande expérience dans tous les domaines du calcul numérique intensif. Pour cela, les centres nationaux accompagnent les utilisateurs en leur proposant des services d’aide au développement et à l’optimisation de leurs applications sur les supercalculateurs.
+Le support applicatif recouvre les notions suivantes :
+conseil au niveau de la méthodologie d’optimisation à suivre ;
+conseil pour l’utilisation des outils de débogage ou d’analyse de performances au niveau de l’optimisation séquentielle ou parallèle du code (vectorisation, optimisation des accès mémoire, optimisation des communications MPI, des entrées-sorties, choix des bibliothèques scientifiques les plus performantes, optimisation algorithmique, etc.).
+CINES
+Le département calcul intensif du CINES met à disposition des moyens matériels et logiciels avancés et propose une assistance pour faciliter l’activité de modélisation des chercheurs. Le CINES propose également un support avancé et personnalisé pour les projets nécessitant une expertise spécifique afin de réaliser un passage à l’échelle ou une optimisation des performances.
+IDRIS
+Au-delà du support applicatif de base, assuré dans le cadre de l’assistance utilisateurs, l’IDRIS propose un support avancé aux utilisateurs pour les projets HPC ou IA qui auraient besoin d’une aide spécifique via des services à haute valeur ajoutée via ce lien . Cette aide permet d’exploiter efficacement les moyens de calcul disponibles (optimisation, passage à l’échelle, vectorisation, débogage, portage sur architecture hybride accélérée GPU, utilisation de l’IA dans les codes de calcul…).
+L’évaluation des demandes de support avancé se fait sur la base des aspects techniques du projet, de la capacité de l’IDRIS à fournir un support efficace, si nécessaire de l’avis du Comité Thématique concerné sur la pertinence scientifique du projet. Les projets sélectionnés reçoivent l'aide d'ingénieurs de l'IDRIS sur une période de temps déterminée (3 mois renouvelables).
+TGCC
+Au travers de son activité de support applicatif, le TGCC assure la prise en compte de demandes de soutien pour porter ou optimiser des codes applicatifs et de l’assistance aux utilisateurs dans ces opérations. En complément, un service de type « développement applicatif » peut être proposé suivant certaines modalités de financement, afin d’aider au développement des codes des utilisateurs.
+Pour le service de type « développement applicatif », organisé sur le mode « projet », le demandeur doit rédiger un cahier des charges. Ce document est ensuite validé et/ou complété par le centre puis donne lieu à une estimation financière (non prise en charge par le centre) et un planning de réalisation de la part du centre.
+Services de mise à disposition de logiciels
+En plus des compilateurs et des bibliothèques MPI indispensables pour compiler et exécuter des codes parallèles, des logiciels thématiques (principalement de chimie), des bibliothèques (scientifiques ou propres aux entrées-sorties) et des outils d’analyse de performance/profilage, de débogage (TotalView, DDT, etc.), de développement et de gestion de programmes-source sont mis à disposition des utilisateurs.
+Certains sont soumis soit à autorisation, soit à licence et nécessitent, dans ce cas, des droits particuliers. Ces logiciels sont généralement gérés avec la commande module qui permet, entre autres, de lister les différentes versions disponibles.
+Les utilisateurs souhaitant utiliser des logiciels spécifiques mis à disposition par les centres peuvent désormais l’indiquer dans le formulaire de demande d’heures DARI, en veillant à vérifier leur disponibilité sur la machine ciblée. Sur demande justifiée, les utilisateurs peuvent demander l’installation de nouvelles versions ou de nouveaux logiciels aux équipes d’assistance des centres.
+Cette liste est disponible ici : Liste des logiciels installés
+Important
+La liste des logiciels déjà installés et maintenus dans les centres est aussi consultable dans la FAQ ; elle est complétée en suivant les liens indiqués ci-dessous pour chaque centre.
+CINES
+La liste des logiciels installés sur Adastra est disponible ici: https://dci.dci-gitlab.cines.fr/webextranet/software_stack/index.html
+IDRIS
+L’IDRIS offre un large éventail de logiciels de Chimie , décrits sur : http://www.idris.fr/docs/jean-zay/logiciels_bibliotheques/simulato/
+Les piles logicielles spécifiques à l’intelligence artificielle (IA) sont disponibles sur : http://www.idris.fr/docs/jean-zay/logiciels_bibliotheques/logiciels_ia
+Les bibliothèques et les outils de gestion de codes, de débogage, de profilage et d’analyse de performances disponibles à l’IDRIS sont accessibles sur : http://www.idris.fr/docs/category/logiciels-et-biblioth%C3%A8ques
+TGCC
+La liste des logiciels proposés par le TGCC est disponible dans le lien "environnement logiciel" sur : https://www-hpc.cea.fr/fr/Form-Doc.html (accès public).
+Services de formation
+Pour faciliter le transfert de connaissance à destination de leurs utilisateurs, des programmes de formation sont mis en place, ouverts aussi bien à la recherche publique que privée, couvrant tous les aspects techniques relatifs au HPC ou à l’IA. Ces formations, à fort caractère appliqué, concernent aussi bien les langages de programmation scientifique que la parallélisation (MPI, OpenMP, hybride MPI+OpenMP), l’utilisation des accélérateurs (CUDA, OpenACC, OpenCL), l’optimisation et le débogage de codes, la visualisation, l’utilisation des ressources de calcul disponibles dans les centres, etc. Le programme et les modalités d’inscription à ces formations, propres à chacun des centres, sont disponibles sur leurs sites Web respectifs.
+Les besoins en formation peuvent être indiqués dans le cadre de la demande DARI, mais les modalités de délivrance du service sont régies par chacun des centres.
+Le CINES organise des formations et des hackathons pour la communauté des utilisateurs. Ces formations couvrent entre autres :
+l’introduction aux architectures parallèles et au supercalculateur ;
+l’optimisation de codes ;
+l’initiation à la parallélisation avec MPI et OpenMP ;
+pour tout contact et demande d'inscription : formation@cines.fr
+Des tutoriels pour la prise en main sur Adastra sont disponibles sur la chaîne de canal-u: https://www.canal-u.tv/chaines/cines
+L’ IDRIS propose un programme soutenu d’actions de formation , alliant cours magistraux et de nombreux TP d’application, dispensé sous forme de 60 journées de formation par an, réparties en une vingtaine de sessions.
+Ces sessions sont principalement axées sur :
+les langages de programmation scientifique (C/Fortran90/Fortran2003)
+le parallélisme (MPI, OpenMP, Hybride MPI+OpenMP, débogage à l’échelle, OpenACC-OpenMP/GPU, PETSc, vectorisation SIMD),
+l’intelligence artificielle (Introduction Pratique au Deep Learning (IPDL) et Deep Learning Optimisé sur Jean Zay (DLO-JZ).
+Les inscriptions à ces sessions de formation sont gratuites pour le personnel du CNRS et de l’enseignement supérieur, payante via CNRS Formation Entreprises sinon. Le calendrier prévisionnel, le contenu détaillé des formations ainsi que les modalités d’inscription sont disponibles sur le site : https://cours.idris.fr .
+Les supports de cours et des TP sont librement téléchargeables sur http://www.idris.fr/docs/formations/catalogue-formations .
+Pour contacter le service formation: e-cours@idris.fr
+Le TGCC organise des formations pour répondre aux besoins de ses utilisateurs. Ces formations portent sur :
+l’utilisation du TGCC et de son environnement pour de nouveaux utilisateurs ;
+la programmation MPI, OpenMP, hybride, etc. ;
+les environnements de développement : compilateurs Intel, Intel trace analyser, débogueur ;
+l’usage avancé de Joliot-Curie (dans le cadre de PRACE/PTC) ;
+elles peuvent aussi être organisées à la demande des représentants utilisateurs ;
+l'inscription à ces formations se fait via le support du TGCC par mail : hotline.tgcc@cea.fr
+Des séminaires, des journées thématiques d’information et de débat sont également régulièrement organisées par les centres pour mettre en exergue l’utilité du calcul haute performance et de l’intelligence artificielle, leurs spécificités, leurs problématiques et partager des retours d’expérience autour de certaines thématiques ciblées.
+Conditions d'éligibilité pour une demande d'allocation de ressources
+Un dossier de demande de ressources est déposé par le responsable du projet pour le compte d’un ou de plusieurs utilisateurs, selon les conditions décrites ci-après.
+Acteurs publics et privés
+Important
+Les moyens de calcul nationaux sont ouverts aux projets scientifiques émanant aussi bien de la sphère publique que de la sphère privée . L’attribution des heures de calcul se fait sur des critères d’excellence scientifique et technique . Les résultats des travaux réalisés grâce à l’allocation d’heures de calcul sur les moyens nationaux doivent donner lieu à publication (recherche ouverte) . L’utilisation des ressources de calcul et de stockage est gratuite ; une information sur le coût financier et l'impact CO 2 des ressources demandées et attribuées dans le cadre du projet est fournie à titre indicatif.
+Concernant la sphère publique, les moyens de calcul nationaux dont dispose GENCI sont ouverts à tous les travaux scientifiques relevant d’une mission de service public de recherche ou d’enseignement supérieur. Peuvent notamment recevoir des allocations d’heures au titre de la présente procédure les chercheurs relevant des structures publiques présentes dans le Répertoire National des Structures de Recherche (RNSR) .
+Dans le cas des EPIC, ne sont éligibles que les seuls projets relevant de la recherche sur financement public, à l’exclusion de ceux relevant de l’activité commerciale de l’établissement : les ressources de GENCI ne peuvent être valorisées par un tiers à des fins commerciales.
+Concernant la sphère privée, les moyens nationaux de calcul de GENCI sont aussi accessibles aux entreprises françaises et même étrangères qui disposent d’une activité de R&D en France (TPE, PME, ETI et grands groupes), pour des travaux de recherche ouverte impliquant la publication des résultats obtenus .
+Appartenance du porteur du projet et des utilisateurs
+On entend ici par « porteur de projet » celui qui dépose un dossier de demande de ressources et par « utilisateur » celui qui accède aux supercalculateurs pour consommer les ressources attribuées. Le porteur de projet lui-même peut être utilisateur des ressources qui lui ont été attribuées.
+Important
+Le porteur du projet doit :
+appartenir à une des structures citées ci-dessus, y compris les Unités Mixtes Internationales,
+ou appartenir à une entreprise française ou étrangère, mais justifiant d’une activité de recherche en France.
+Les utilisateurs obéissent aux mêmes conditions, mais en sus, un utilisateurs peut également appartenir à un laboratoire étranger, mais qui participe à un projet associé à un organisme de recherche français (par exemple, un projet ANR ou des projets européens et internationaux).
+Les statuts autorisés des utilisateurs sont: ingénieur, chercheur, professeur, post-doctorant ou étudiant (Doctorant ou stagiaire M2 uniquement).
+Attention
+Le porteur du projet est responsable du respect de ces conditions par les utilisateurs dont il aura accepté le rattachement à son projet.
+Statut du porteur du projet et des utilisateurs des ressources
+Le porteur de projet doit être un membre permanent d’une structure de recherche, enseignant , chercheur , post-doctorant ou ingénieur (en CDD ou CDI).
+Attention
+Dans le cas particulier des Allocation Dynamiques , le porteur de projet peut également être un doctorant , ou un étudiant en stage de Master 2 dans un laboratoire.
+En cas d’utilisation non conforme ou de négligence avérée du porteur de projet, GENCI se réserve la possibilité d’annuler l’attribution de ressources au projet et, suivant les cas, de saisir les autorités de sécurité ou judiciaires compétentes.
+Quant à l'utilisateur de ressources rattaché à un dossier, sont autorisés les chercheurs, post-doctorants, ingénieurs, doctorants et stagiaires de Master 2, respectant les conditions de sécurité à l'accès aux calculateurs mentionnées au chapitre Modalités d'accès aux calculateurs. Les étudiants hors doctorants et Master 2 ne sont pas autorisés à utiliser ces ressources.
+Conditions sur les données (RGPD)
+Comme décrit dans le document des « CGU des ressources de GENCI » , l’utilisateur s’engage à ne pas déposer, stocker et/ou utiliser sur les équipements de calcul et de stockage nationaux des données à caractère personnel au sens du Règlement Général sur la Protection des Données (RGPD), dont la collecte ou le traitement ne serait pas conforme à la réglementation applicable à la protection des données à caractère personnel. Par exemple : les données de santé à caractère personnel recueillies à l’occasion d’activités de prévention, de diagnostic, de soin ou de suivi social et médico-social, qui nécessitent des conditions particulières de traitement en vertu de l’article L.1111-8 du Code de la Santé publique.
+En effet, aucun centre de calcul national n’est certifié HDS (Hébergeur de Données de santé). L’utilisateur, entendu comme le responsable du traitement sur les données, s’engage à cet égard à valider auprès de son Délégué à la Protection des Données (DPD) l’ensemble des informations qu’il déclare dans le cadre de sa demande de ressources.
+Pour plus de détails, vous pouvez consulter le chapitre sur les « CGU des ressources de GENCI » dans les annexes ci-dessous.
+Obligations et engagements des porteurs de projets et de GENCI
+En contrepartie des ressources allouées, il est demandé au porteur du projet de:
+Fournir un rapport d'activité en fin d’allocation ou lors du renouvellement du projet ; un modèle de rapport est fourni, et un guide est disponible au chapitre Dépôt d'un dossier . En l’absence de ce rapport, aucun renouvellement de ressources ne sera possible ;
+Indiquer dans ce rapport l’ensemble des publications réalisées grâce aux ressources attribuées par GENCI. Elles doivent toutes êtres importées dans la plateforme d'archivage HAL
+Si l'allocation a donné lieu à des publications, renseigner leur identifiant HAL (type hal-XXXXXXX) dans l'encart de dépôt prévu à cet effet (Le fichier déposé peut mettre quelques minutes à être pris en compte sur la plateforme d'archivage). Vous avez la possibilité de ne pas déposer de publication si c'est justifié dans le rapport
+[image: /documentation/images/9/9d/Identifiant_Hal.png]
+;
+L'application valide l'importation de la publication si elle contient:
+GENCI dans la métadonnée de l'Infrastructure de recherche (IR), comme ci-dessous:
+[image: /documentation/images/a/ab/Infrastructure_de_recherche_meta_hal.png]
+Pour plus de détails sur comment associer une infrastructure de recherche à votre publications, veuillez vous référer à la documentation de HAL: Documentation Hal
+La mention ci-après dans les remerciements des publications , dans le but d’améliorer la visibilité des moyens nationaux de calcul intensif mis à la disposition de la communauté scientifique :
+Important
+Version française :
+Ces travaux ont bénéficié de ressources de calcul en [HPC/IA/Quantique] et de stockage au [CINES/IDRIS/TGCC] au travers de l'allocation de ressources 20XX-[numéro de dossier] attribuée par GENCI sur la partition [SKL/ROME/CSL/GENOA/V100/A100 /H100/MI250x/MI300] du calculateur [Jean Zay/Joliot Curie/Adastra].
+Version anglaise :
+This project was provided with computing [HPC/AI/Quantum] and storage resources by GENCI at [CINES/IDRIS/TGCC] thanks to the grant 20XX-[project number] on the supercomputer [Jean Zay/Joliot Curie/Adastra]'s [SKL/ROME/CSL/GENOA/V100/A100/ H100/ MI250x/MI300] partition .
+Note
+Retrouver les publications liées aux ressources de GENCI recensées sur Hal depuis 2007 ICI
+Pour la même raison, GENCI s’est engagé auprès de ses tutelles à rendre publique la liste des projets ayant obtenu des ressources. Aussi, les porteurs de projet sont informés que les données suivantes sont publiées sur le site de GENCI dans la Liste des projets scientifiques :
+nom et laboratoire du porteur de projet ;
+titre du projet ;
+comité thématique ;
+logiciel(s) sélectionné(s) ;
+résumé publiable ;
+ressources allouées par supercalculateur ;
+photo d’illustration.
+Modalités d'allocation des ressources
+Les ressources de GENCI sont hébergées par 3 centres nationaux. Pour chacun de ces 3 centres, la puissance de calcul disponible est d'environ un ordre de grandeur plus grande que celle disponible dans chaque mésocentre ou centre régional. Idéalement, le porteur de projet aura suivi à chaque fois le même cycle : développement / portage / débogage / optimisation et production. Mais dès que la puissance de calcul, souvent liée au nombre de processeurs ou de GPU, est insuffisante ou qu’une des caractéristiques comme la taille mémoire ou le stockage disponible ne satisfait plus les besoins du porteur de projet, celui-ci passe successivement de l’ordinateur mis à sa disposition dans son laboratoire à celui de son université, puis à celui du mésocentre de sa région. Au-delà, il pourra utiliser les ressources de GENCI ; si le volume ces ressources ne suffit plus ou qu'elle grève significativement l’exploitation des centres nationaux, le porteur de projet a encore la possibilité d'utiliser l’infrastructure européenne EuroHPC (https://eurohpc-ju.europa.eu) , particulièrement si ses besoins en ressources sont au-delà de 50 Mh-cœur CPU ou 500 kh GPU.
+Pour obtenir des ressources sur les supercalculateurs nationaux, les porteurs de projet doivent déposer, via un formulaire unique, un dossier de Demande d’Attribution de Ressources Informatiques (DARI) dans le cadre d’un appel à projets. L’espace utilisateur du site Web eDARI ( https://www.edari.fr ) permet de constituer un nouveau dossier ou de renouveler un dossier précédent.
+Le processus d'attribution des ressources est certifié qualité ISO9001 par l' AFNOR depuis 2022.
+[image: /documentation/images/thumb/4/46/Afnor.jpg/80px-Afnor.jpg]
+Le schéma ci-dessous montre un synoptique des différentes étapes de soumission d'une demande de ressources :
+[image: /documentation/images/5/5b/Demande_de_ressource.png]
+Les différents types d’allocation de ressources de GENCI
+Deux types d’allocation permettent d’obtenir des ressources sur les moyens nationaux de GENCI : les Allocations Régulières et les Allocations Dynamiques.
+Note
+Si la demande de ressources cumulées par le porteur de projet sur les différentes partitions des calculateurs est inférieure ou égale aux deux seuils suivants : 500 000 heures-cœur CPU (équivalent CSL/SKL) et 50 000 heures GPU (équivalent V100), le porteur de projet sera dans le cadre d'un dossier d’Allocation Dynamique (AD) ; dans le cas contraire, il sera dans le cadre d'un dossier d’Allocation Régulière (AR).
+Pour les dossiers dont la demande est supérieure en cumulé à 50 000 000 d'heures CPU normalisées CSL ou 500 000 heures GPU normalisées V100 , ils sont encouragés à déposer un dossier auprès d'EuroHPC.
+Cette sélection entre les types d'allocation est faite automatiquement lors du remplissage du dossier dans le formulaire de demande, en fonction des ressources spécifiées. Dans tous les cas, le porteur de projet devra justifier avec pertinence sa demande sur les moyens nationaux de GENCI.
+Connexion au site Web de demande de ressources eDARI
+Dès leur première connexion , les utilisateurs qui le peuvent pouvant sont invités à utiliser la Fédération d'identités de RENATER. Ainsi, après avoir cliqué sur le lien "se connecter ou se créer un compte eDARI", l'utilisateur ayant un compte dans un établissement public de recherche peut se connecter en utilisant le login/mot de passe de son établissement grâce à la Fédération d'identités.
+[image: /documentation/images/3/3d/Connexion_federation_recherche.png]
+L'utilisateur venant d'un établissement de recherche privé ou qui ne fait pas partie de la Fédération d'identités de RENATER doit se créer un compte en utilisant le lien "Pas encore inscrit".
+[image: /documentation/images/1/1c/Premi%C3%A8re_connexion-priv%C3%A9.png]
+Cas particulier pour le personnel CNRS, INRIA ou les membres d’un laboratoire CNRS : en se connectant sur le site eDARI via la Fédération d'identités, il est possible de bénéficier d’une dématérialisation du processus pour valider tout type de dossier, à condition que l'adresse courriel renseignée dans la Fédération soit la même que le login utilisé pour le compte eDARI. Si les renseignements dans l’annuaire Réséda du CNRS ou le serveur d’identités de l’INRIA sont à jour, alors le directeur de la structure de recherche ainsi que le porteur de projet recevront des messages électroniques automatiques contenant des liens qui leur permettront de s’authentifier pour valider la demande de ressources, s’affranchissant ainsi des signatures nécessaires au visa papier (pour l'IDRIS et le CINES actuellement).
+Dépôt d'un dossier de demande de ressources
+Ce chapitre a pour objectif de guider les utilisateurs lors du dépôt d’un renouvellement de dossier ou lors de la création d’un dossier pour un nouveau projet sur le site Web eDARI, afin de bénéficier de ressources informatiques sur les moyens nationaux de GENCI. Les informations demandées dans les différentes parties du formulaire permettent au porteur de projet de justifier la demande de ressources sur un calculateur de la taille de celui d'un centre national, ainsi qu'aux Comités Thématiques et aux Directeurs de centre d’évaluer les avancées scientifiques envisagées.
+Lors de la saisie des informations dans le formulaire, vous serez amenés à remplir plusieurs informations parmi lesquelles seront demandées :
+le titre du projet ;
+le choix du Comité Thématique dont dépendra l'expertise scientifique ;
+de déposer, si possible, une image parlante illustrant votre projet qui pourra être réutilisée par GENCI pour communiquer sur votre projet ;
+si l'IA sera utilisée dans le projet, dans quel domaine, quel type de dataset(s) et de méthode(s) seront utilisé,
+un résumé publiable , c'est à dire un texte de quelques lignes expliquant votre projet, qui sera consultable librement sur le site de GENCI après obtention de l'allocation ;
+si votre projet traite de données sensibles au sens du RGPD (règlement général de la protection des données) selon la définition suivante Données Sensibles ou à caractère personnel à savoir si les données contiennent une information qui permet d'identifier un être humain (personne physique), directement (par exemple son nom/prénom), ou indirectement (par exemple son numéro de téléphone, son numéro de contrat, son pseudonyme), elles devront être totalement anonymisées selon la terminologie de la CNIL , sinon vous ne pourrez poursuivre votre demande ;
+le nombre d'heures précis demandé sur la(les) partition(s) choisie(s), ainsi que le montant d'espace de stockage envisagé sur le moyen et long terme ;
+à titre optionnel et indicatif, un plan de gestion de données (DMP) ;
+si besoin, le(s) logiciel(s) particulier(s) nécessaire(s) autre(s) que ceux déjà installés ;
+les informations sur le porteur de projet et votre structure de recherche (publique MESR, publique autre ou privée)
+les informations sur l'équipe de recherche (nombre de chercheurs impliqués, leurs moyens et leur expérience informatique) ;
+les différents soutiens du projet (ANR, européen, industriel) ;
+les détails du code utilisé (nombre de cœurs ou de GPU utilisés, taille mémoire, I/O, méthode de parallélisation) ;
+un document (2-3 pages) avec une description scientifique plus détaillée expliquant la méthode numérique, l'implémentation ainsi qu'une justification de l'usage des ressources sur la machine/partition demandée ;
+une bibliographie ;
+pour les nouveaux projets : une publication (pdf, id_Hal ou DOI) de vos derniers travaux en lien avec votre projet, qui puisse aider les experts à mieux comprendre scientifiquement l'objectif poursuivi ;
+pour un renouvellement de projet : la publication (ID_Hal) liée à la précédente allocation.
+Voici un tableau récapitulatif des documents qu'il sera nécessaire de déposer , à la fin du formulaire, en rouge sont les documents obligatoires, en vert les facultatifs :
+Types de demandes Allocation dynamique Allocation régulière
+Nouveau dossier Publication(s) représentative(s) de l’équipe (facultatives)
+Description du projet modèle de 15p max pour justifier la demande (facultative)
+Publication(s) représentative(s) de l’équipe
+Description du projet modèle de 15p max pour justifier la demande
+Demande au fil de l’eau Justificatif de la demande fichier pdf (1 - 3 pages) Justificatif de la demande fichier pdf (1 - 3 pages)
+Complémentaire mi-parcours Justificatif de la demande fichier pdf (1 - 3 pages)
+Renouvellement Rapport d’activité
+Publication liée au dossier renouvelé (obligatoire ou case à cocher « Je n’ai pas de publication »)
+Description du projet modèle de 15p max pour justifier la demande (facultative)
+Rapport d’activité
+Publication liée au dossier renouvelé (obligatoire ou case à cocher « Je n’ai pas de publication »)
+Description du projet modèle de 15p max pour justifier la demande
+Non renouvellement Rapport d’activité
+Publication liée au dossier renouvelé (obligatoire ou case à cocher « Je n’ai pas de publication »)
+Rapport d’activité
+Publication liée au dossier renouvelé (obligatoire ou case à cocher « Je n’ai pas de publication »)
+Les modèles des documents suivants sont disponibles : Description détaillée du projet , Rapport d'activité pour les Allocations Régulières et Rapport d'activité pour les Allocations Dynamiques .
+Leurs contenus respectifs sont détaillés ci-dessous.
+Description du projet (pour les AR)
+La description du projet permet aux Comités Thématiques d’évaluer la qualité scientifique et technique d’un dossier d’Allocation Régulière . Les différentes parties demandées sont les suivantes :
+les informations générales concernant le dossier,
+un court résumé,
+une image ou vidéo illustrant le projet,
+une présentation générale du projet,
+une description de la méthode de calcul ou d'apprentissage utilisée,
+une justification de l’usage des ressources demandées sur le(s) supercalculateur(s),
+la description d’un Plan de gestion des données (DMP) optionnel,
+une bibliographie.
+Important
+Notez qu’un manque de justification sur les informations demandées aura un impact direct sur la note scientifique et/ou technique attribuée au dossier, et donc sur l’attribution de ressources. En effet, en cas de forte demande générale par rapport à la disponibilité des ressources, un dossier avec une note B pourrait par exemple, subir une réduction des heures attribuées de 30 % ou plus et un dossier noté C pourrait même ne recevoir aucune heure.
+Informations générales
+Dans cette partie, sont demandés :
+les informations générales d’un dossier telles que son titre et numéro,
+le nom de la structure de recherche,
+le nom du responsable scientifique de la demande,
+le nombre d’heures et la volumétrie de stockage demandées.
+Résumé
+La longueur typique du résumé scientifique est d’environ 15 lignes et la longueur maximale d’une page. Une introduction au projet scientifique est attendue avec le positionnement par rapport au contexte ou état de l’art international, ainsi qu’un bref résumé des derniers résultats obtenus dans le domaine (soit au sein de l’équipe/laboratoire, soit au niveau international).
+Présentation générale
+Dans cette partie, il s’agit de détailler l’intérêt scientifique du projet, comme :
+les objectifs concrets visés grâce à l’obtention des ressources demandées et comment y parvenir ;
+la situation des travaux de l'équipe sur le thème de recherche proposé vis-à-vis du travail déjà effectué par l'équipe (résultats acquis sur le sujet) et vis-à-vis d'autres travaux, sur un plan national et international ;
+la pertinence des publications de l'équipe dans ce domaine de recherche, référencées dans la section « Bibliographie » à la fin de la description du projet. Tout article jugé utile à l’évaluation du dossier peut être annexé au format pdf sur le site eDARI ; les articles qui ne sont pas en open access ou en version preprint seront effacés après chaque session de Comité d’attribution pour en garantir la confidentialité.
+La longueur typique de cette partie est d’environ deux pages avec une longueur maximale de quatre pages. Cependant, si le projet se décompose en sous-projets, il est possible de rajouter au maximum deux pages additionnelles par sous-projet.
+Méthodes
+Une explication détaillée (maximum une demi-page) est demandée : cette partie doit suffisamment être précise et argumentée pour permettre au Comité Thématique d'apprécier l'adéquation entre la(les) méthode(s) numérique(s) utilisée(s) et l'architecture visée (scalaire, GPU, vectorielle ou parallèle ...), le problème posé et l'utilisation d'un supercalculateur national.
+Méthodes numériques et implémentations
+La longueur typique de cette partie est de quatre pages et la longueur maximale est de six pages ; l’explication peut être plus concise si la méthode utilisée est très connue dans le domaine scientifique concerné ou si le logiciel utilisé est disponible dans le centre, donc d'usage connu.
+Voici un exemple de plan à adapter selon le sujet :
+algorithme utilisé et adaptation à l’architecture visée ,
+modalités d'optimisation (vectorisation, optimisation superscalaire, parallélisation),
+structure du programme ,
+logiciels nécessaires ,
+langages utilisés ,
+bibliothèques numériques envisagées ,
+systèmes de gestion de bases de données ou systèmes documentaires utilisés .
+Des exemples ou descriptifs des points attendus par les présidents de Comités Thématiques sont fournis ci-après .
+Note
+Descriptifs pour le CT6 :
+pour des projets nécessitant des résolutions d’équations, préciser les méthodes numériques (éléments finis, volumes finis, maillages, discrétisation temporelle…) ; cela peut être succinct s’il s’agit de solveurs classiques ;
+pour les aspects de résolution de systèmes linéaires, là aussi, préciser le type de méthodes (factorisation, solveurs directs/inverses…), la complexité attendue, la dimension, etc.
+Note
+Descriptifs pour le CT7, devront être détaillés :
+la provenance des structures de macromolécules (cristallographique, par homologie, etc.), le nombre d’atomes du système de simulation, la présence de solvant explicite, de bicouche explicite, etc. ;
+le type de modèle (tout-atome, united-atom , gros grain, etc.) et le champ de force utilisé ;
+le code envisagé (GROMACS, NAMD, LAMMPS, OpenMM, etc.) ;
+pour les simulations tout-atome de systèmes basés sur un modèle par homologie, il est essentiel que le Comité puisse juger de la pertinence du modèle ; l’information minimale devra être le pourcentage d’identités par rapport au support et si le modèle a été validé contre des données expérimentales, ou non.
+Justification numérique de l’approche :
+justifier si les temps simulés demandés permettront d’observer le phénomène attendu compte tenu des problèmes d’échantillonnage, de convergence et de reproductibilité. Est-il plus intéressant de faire une seule simulation longue ou plusieurs plus courtes ?
+Pour les simulations dont le but est le calcul d’une grandeur (par exemple un calcul d’énergie libre), à quelle barre d’erreur peut-on s’attendre sur cette grandeur avec le protocole envisagé ?
+Pour ces deux aspects, les candidats pourront se baser sur des exemples similaires dans la littérature ou sur leur propre expérience, si ce n’est pas publié.
+Note
+Exemples pour le CT8 :
+Les travaux théoriques développés dans le projet ont nécessité l’utilisation de l’approche de la théorie de la fonctionnelle de la densité (DFT) dans la cadre de calculs en condition périodique (DFT-PBC). La fonctionnelle d’échange-corrélation utilisée est de type GGA PBE. Les calculs électroniques ont nécessité l’étude des effets de polarisation de spin et donc les propriétés magnétiques ont été abordées tout au long de l’étude. Afin de décrire de manière effective les interactions faibles de type van der Waals (dispersion) dans les systèmes chimiques considérés, une correction semi-empirique à l’approche DFT de type D3 (Grimme) a été systématiquement appliquée au calcul de l’énergie électronique totale.
+Les calculs ont tous été réalisés au moyen du logiciel de calcul VASP (version 5.4.1) disponible sur les ressources du GENCI. Les calculs ont été menés en environnement parallèle MPI, en utilisant de manière routinière de 32 à 64 cœurs sur les serveurs alloués, pendant le temps d’exécution.
+Les modes de calcul considérés ont été les optimisations de géométrie (gradient conjugué), le calcul vibrationnel (calcul par différences finies) et la recherche de chemins réactionnels (approche dite de la bande élastique CI-NEB).
+Pour les optimisations de géométrie, les critères de convergence sont relativement forts (EDIFF=10 -6 et EDIFFG=-0.01 eV.Â -1 ).
+Pour le calcul vibrationnel, l’approche par différences finies a été utilisée avec un critère de convergence encore plus strict (EDIFF=10 -7 ) et deux points de calcul pour évaluer les dérivées secondes de l’énergie électronique totale (NFREE=2). Tous les degrés de liberté optimisés n’ont pas été retenus pour l’analyse vibrationnelle en raison du coût de calcul trop grand. Seuls les degrés de liberté de la molécule ont été considérés pour cette analyse.
+Concernant la recherche d’états de transition, la méthode NEB a été développée en utilisant 8 images intermédiaires par chemin réactionnel étudié. Lorsqu’il n’était plus possible de continuer à raffiner le profil énergétique associé au chemin réactionnel, la détermination de la structure géométrique de l’état de transition a été poursuivie au moyen de l’approche CI-NEB qui relâche la contrainte de force tangentielle/normale sur le point énergétique le plus élevé du profil, puis par une optimisation fine à l’aide de l’algorithme de quasi-Newton.
+Note
+Descriptifs pour le CT10 et les dossiers relatifs aux thématiques de l’Intelligence Artificielle : les dossiers indiqueront le domaine applicatif concerné par l’IA et détailleront la méthodologie adoptée. À titre indicatif :
+quel type d’apprentissage (supervisé ou non, avec ou sans renforcement…),
+quel type de réseau de neurones (nombre de couches, mécanisme d’attention, transformer …),
+quel logiciel(s) associé(s) (open source, spécifique),
+quel volume de données en distinguant apprentissage et tests,
+quel type de données (images, vidéos, sons, texte),
+quelle durée de calcul envisagée (selon le nombre de GPU nécessaire)
+si besoin, évoquer les questions de licence de logiciel, de propriété intellectuelle, de confidentialité des données.
+Justification de l’usage des ressources
+La longueur typique est d’une page et la longueur maximale de deux pages. La justification du nombre d’heures demandées en heure-cœur ou en heure par GPU doit inclure les informations suivantes :
+Nombre et nature des tâches calculatoires du projet : Pour chaque type de tâche calculatoire, il faudra indiquer les ressources impliquées en mentionnant le temps de présence en machine envisagé, la mémoire, le nombre de nœuds, le nombre de cœurs CPU ou le nombre de GPU et l’espace disque utilisé en termes de nombre de fichiers et volumétrie (il est possible de décrire précisément ce point au chapitre suivant); le nombre de tâches qui seront soumises de manière simultanée sur la machine doit être mentionné. L’ensemble de ces informations devront être présentées dans un tableau.
+Note
+Descriptif pour le CT7 : chaque calcul envisagé doit être décrit précisément. Par exemple, pour des simulations de dynamique moléculaire, le système, le nombre de simulations, la durée (en ns/micros), les heures de calcul nécessaires, le nombre de répliques, les détails sur un éventuel échantillonnage augmenté (REMD, métadynamique, ...).
+Pour les demandes conséquentes (supérieures ou égales à 1 million d’heures) et si le système n’a jamais tourné sur un centre national, une allocation dynamique est vivement conseillée afin de générer une courbe de scaling sur le centre demandé. Celle-ci accompagnera la demande et le temps demandé sera estimé au mieux. Afin de faciliter le travail des évaluateurs, l’usage d’un tableau pour les simulations envisagées est recommandé.
+Note
+Exemple pour le CT7 :
+[image: /documentation/images/thumb/2/2e/Ex1.png/600px-Ex1.png]
+Note
+Exemple pour le CT8 :
+[image: /documentation/images/thumb/a/ab/Ex2.png/600px-Ex2.png]
+L'estimation des ressources : elle doit être basée sur des calculs menés dans un mésocentre ou dans un centre national pour des systèmes ou des tailles de problèmes proches de ceux visés dans la demande présente de calcul. Si ce n'est pas le cas, il faudra préciser de combien cela s'écarte du problème ciblé et expliquer comment le nombre d'heures de calcul demandé a été établi via le nombre de travaux soumis, en précisant le nombre de cœurs CPU ou le nombre de GPU requis pour chacun d'eux. Cela est d’autant plus important que la demande est conséquente.
+Les ressources de calcul qui seront attribuées devront de préférences être consommées de manière régulière afin de garantir une utilisation optimale des moyens nationaux. Aussi, il faudra préciser si l’utilisation des ressources attribuées sera régulière, ou par périodes plus intensives et dans ce cas le justifier. Une planification sur l’année de la consommation des ressources (même sommaire) constitue un plus dans un dossier pour les gros projets ; elle peut apparaître dans un tableau récapitulatif.
+Plan de gestion de données (DMP)
+Actuellement seulement à titre d’information , il faudra décrire dans cette section le Plan de gestion des données ou Data Management Plan (DMP). Un exemple est disponible à cette adresse sur le site de l'ANR.
+Cette rubrique sera prochainement obligatoire pour les projets nécessitants de forts volumes de stockage ou un grand nombre de fichiers.
+Bibliographie
+Il s’agit de lister les articles publiés par l’équipe, ainsi que les articles de bibliographie générale portant sur le même sujet en précisant bien si les références proviennent du laboratoire. Le dépôt de ces articles sera fait sur le site eDARI en cliquant sur « Déposer les PDF des publications ».
+Par exemple : les références [2] sont celles de l'équipe. Si des ressources ont déjà été attribuées sur les moyens nationaux de GENCI, il faudra préciser les publications dont les résultats en sont issus.
+Exemple de Références
+[1] W. Kohn. Nobel Lectures, Chemistry 1996-2000. World Scientic Publishing Co., Singapore, 2003.
+[2] P. Nom. Titre de l'HDR. Document d'habilitation-Direction des recherches (2009).
+Rapport d’activité (AD et AR)
+Si des ressources ont déjà été attribuées sur les moyens nationaux de GENCI, le dépôt d’un rapport d’activité d’une page minimum est nécessaire pour tout type d’allocation , afin de permettre aux Comités Thématiques et aux Directeurs de centres d’évaluer les avancées scientifiques et de justifier la demande de ressources supplémentaires sur le(s) calculateur(s) d’un centre national.
+Les différentes parties demandées sont les suivantes : informations générales, résultats scientifiques, bibliographie, ainsi que la présentation des résultats de recherche à des conférences.
+Informations générales
+Il faudra indiquer dans cette section les informations générales relatives au projet : titre du projet, numéro de dossier, nombre d’heures accordées et consommées.
+Dans le cas du renouvellement d’un dossier pour une
+Allocation Régulière : en cas de sous-consommation, merci d’en justifier la raison. L’absence de justification d’une sous-consommation importante des ressources d'un projet en renouvellement aura des répercussions sur le jugement du dossier (note scientifique et/ou technique) et donc sur l’attribution de ressources.
+Allocation Dynamique : en cas d’extrême sous-consommation ou d'absence de consommation, merci d’en justifier la raison.
+Afin de permettre à l’ensemble des utilisateurs de disposer des ressources attribuées, il est recommandé de consommer les heures allouées le plus régulièrement possible.
+Résultats scientifiques
+Il faudra indiquer les résultats scientifiques issus des calculs générés sur les supercalculateurs du parc de GENCI sur deux pages maximum par sous-projet. Il est possible de préciser l’approche et les théories utilisées pour le projet.
+L’avancement du projet scientifique devra être indiqué par rapport aux objectifs scientifiques annoncés dans la demande. En particulier, il est attendu de démontrer l’apport des calculs effectués dans l’obtention de résultats scientifiques. Le support d’une ou plusieurs illustrations pourra être utilisé pour résumér les principaux résultats.
+Bibliographie
+Les articles en cours de préparation ou publication seront indiqués, ainsi que ceux publiés pour lesquels les résultats scientifiques obtenus ont été permis grâce à l’allocation de ressources sur les moyens nationaux de GENCI des années précédentes.
+Ces articles peuvent être déposés sur le site eDARI en cliquant sur « Déposer les PDF des publications ».
+Conférences et posters
+Les résultats de recherche issus des calculs générés sur les moyens nationaux de GENCI qui ont été présentés en conférence seront indiqués, en précisant s’il s’agit d’une présentation orale ou d’un poster ; ainsi que la participation éventuelle à des Challenges .
+(modif de jpp qui a supprimé les modif de FC)
+Allocation Dynamique (AD)
+Rôle des Allocations Dynamiques
+En plus de pouvoir être utilisées par des codes de simulation en production, les Allocations Dynamiques peuvent également être demandées pour porter, optimiser et paralléliser des codes de calcul sur les supercalculateurs de production et les prototypes disponibles, lorsque les ressources sont en deçà du seuil des Allocations Régulières : 500 000 heures-cœur CPU (équivalent CSL/SKL) et 50 000 heures GPU (équivalent V100). Les équipes de support applicatif de chaque centre national sont à votre disposition pour vous accompagner dans ces actions de portage ou d’optimisation.
+Vous ne devez demander que les ressources dont vous avez réellement besoin, en les justifiant dans votre demande de façon pertinente : vous pouvez donc demander des ressources très largement en dessous du seuil des Allocations Régulières. Dans le cas particulier de demande de ressources pour une machine prototype, la demande ne peut pas dépasser 5 000 heures-cœurs.
+Les utilisateurs souhaitant bénéficier de ce type d’allocation et qui sont éligibles doivent déposer leur dossier au sein du Comité Thématique correspondant à leur projet de recherche.
+Les candidats sont seuls responsables de l’exactitude des informations saisies dans l’application de demande de ressources ou dans les fichiers annexes téléversés conservés dans les dossiers de candidature.
+Les règles de confidentialité, de bonnes pratiques, de déontologie et de conflit d’intérêt s’appliquent à ce type d’allocation comme pour les Allocations Régulières.
+Attention
+Le nombre d'allocations dynamiques actives est limité à deux par porteur de projet . La demande de renouvellement d'une allocation dynamique en une autre est possible que deux mois avant son terme. La création d'une nouvelle demande d'AD est possible lorsqu'au moins une des deux est terminée.
+Porteurs de projet et validations
+Dans le cadre d'une Allocation Dynamique, le tableau ci-dessous résume quel statut est autorisé à déposer une demande de ressources et dans quel cas la validation du responsable de la structure de recherche est nécessaire :
+Statut du porteur Demande de ressources autorisées ? Besoin de validation du responsable de la structure?
+Membre permanent : enseignant, chercheur, ingénieur, post-doctorant oui non
+Stagiaire M2, doctorant oui obligatoire
+Calendrier des Allocations Dynamiques
+Les Allocations Dynamiques sont ouvertes en permanence et permettent, dans un délai de quelques jours à quelques semaines , l’attribution de ressources de calcul sur le parc de GENCI pour une durée d’un an .
+Une allocation dynamique peut être renouvelée en une autre allocation dynamique pour une nouvelle année qu'à partir des deux derniers mois avant sa fin et après. Une allocation dynamique peut aussi être renouvelée en demande d'allocation régulière à tout moment pendant votre allocation. Cette nouvelle demande sera alors soumise au calendrier des allocations régulières et fera l'objet d'une expertise scientifique et technique. Veuillez vous reporter aux dates de clôture de la prochaine campagne d'AR «ici» avant renouvellement.
+Éléments à fournir lors du dépôt de dossier
+Le dépôt d'un dossier d'Allocation Dynamique se fait via un formulaire en ligne sur le site Web eDARI . Le fléchage vers une Allocation Dynamique ou une Allocation Régulière s'effectue lors du renseignement du volume d'heures de calcul : si la somme des heures demandées est inférieure au seuil défini ici , le dossier sera classé comme une demande d'Allocation Dynamique. Si la somme est supérieure, ce sera une demande d'Allocation Régulière.
+Important
+En plus du formulaire en ligne, d'autres éléments sont à apporter au dossier:
+un document de description du projet pour ajouter des détails techniques au format pdf (le modèle de document fourni et téléchargeable est optionnel pour une Allocation Dynamique),
+un rapport d'activités de votre précédente allocation sera demandé pour un renouvellement de dossier (obligatoire pour la validation de la demande),
+la ou les publications liées à la précédente allocation seront demandées pour un renouvellement de dossier (numéro DOI et/ou ID Hal, obligatoire à la validation du projet),
+le visa du responsable de laboratoire (obligatoire pour les étudiants doctorants ou M2, cf. tableau supra).
+Gestion d’un dossier d’Allocation Dynamique
+Dépôt d’un nouveau projet
+On entend par nouveau projet un projet dont les finalités ou les moyens mis en œuvre sont radicalement différents d'un précédent dossier éventuel. Si tel n’est pas le cas, il s’agira d’un renouvellement de projet et non d'un nouveau projet.
+Le délai d'obtention d'une Allocation Dynamique va de quelques jours à 2 semaines environ.
+Renouvellement d’un dossier d’Allocation Dynamique
+Il n'est possible de demander le renouvellement d’un dossier d’Allocation Dynamique via le site Web eDARI qu' à partir de deux mois avant la fin de sa période d’allocation de ressources , mais en fonction de vos besoins vous pouvez le faire jusqu'à plusieurs mois après son expiration.
+En fonction des besoins en calcul nécessaires à la réalisation d’un projet de recherche, un dossier d'Allocation Dynamique peut être renouvelé en dossier d'Allocation Régulière (ou vice-versa). En effet, lors du renouvellement d’une Allocation Dynamique, si la demande de ressources est supérieure à la limite AD/AR, le dossier deviendra du type Allocation Régulière ; il sera alors évalué lors de la session d’allocation semestrielle suivante. En attendant l'attribution des heures de calcul pour cette Allocation Régulière, il vous est proposé une Allocation Dynamique de Transition, telle qu'elle est présentée au chapitre décrivant les Allocations Régulières (ci-après).
+Processus d'attribution
+Les directeurs de centre jugent de la qualité scientifique et technique des dossiers ; ils peuvent, si besoin, demander l’avis d’un expert du Comité Thématique du projet.
+Le porteur de projet reçoit un courrier électronique lui indiquant le détail des ressources qui lui ont été allouées. Deux types d'heures seront présentés, les heures proposées et les heures attribuées.
+les heures attribuées sont des ressources garanties dans la mesure de la consommation régulière sur l'année du projet : les priorités d'exécution de ces ressources sont calculées en temps réel sur les calculateurs et peuvent être plus ou moins réduites en fonction de la pression de la demande sur les moyens de GENCI.
+les heures proposées sont les ressources qui semblent nécessaires aux experts et au Président du CT pour réaliser le projet. Si celles-ci sont supérieures aux heures attribuées et si les disponibilités lors de la soumission des calculs l'autorisent, elles vont permettre de pouvoir dépasser le quota de ressources initialement limité aux heures attribuées.
+Allocation Régulière (AR)
+Rôle des Allocations Régulières
+Une Allocation Régulière (AR) permet d’obtenir des ressources importantes, au-delà du seuil maximal d'une Allocation Dynamique (AD). Ces heures sont utilisées pour des travaux nécessitant, sur une année, des capacités supérieures à celles disponibles sur les calculateurs régionaux ou ceux des mésocentres. Les projets font en moyenne 3 Mh-cœurs pour les codes scalaires ou 250 Kh GPU pour les codes accélérés, en heures normalisées ; les plus grosses demandes peuvent dépasser les 50 Mh-cœurs pour les codes scalaires ou 1 Mh GPU pour les codes accélérés.
+Les utilisateurs souhaitant bénéficier de ce type d’allocation et qui sont éligibles doivent déposer leur dossier au sein du Comité Thématique correspondant à leur projet de recherche.
+Les candidats sont seuls responsables de l’exactitude des informations saisies dans l’application de demande de ressources conservées dans les dossiers de candidatures.
+Des règles de confidentialité, de bonnes pratiques, de déontologie et d'absence de conflit d’intérêt s’appliquent lors de l'expertise des dossiers de demande.
+Porteurs de projet et validations
+Le dépôt des dossiers par les porteurs de projets se fait sur sur le site eDARI . L'étape de validation finale est obligatoire, c'est l'enregistrement définitif du projet.
+Dans le cadre d'une Allocation Régulière, le tableau ci-après résume qui peut porter une demande de ressources et dans quel cas la validation du responsable de la structure de recherche est nécessaire :
+Allocation Régulière Demande de ressources autorisée ? Besoin de validation du responsable de la structure?
+Membre permanent : enseignant, chercheur, ingénieur, post-doctorant oui obligatoire
+Stagiaire M2, doctorant non -
+Les dates de clôture des appels sont fermes, cependant une tolérance de 48 h pourra être observée en cas d’incident indépendant du porteur de projet et dûment justifié.
+Les candidats sont seuls responsables de l’exactitude des informations fournies dans les dossiers de candidatures, qu’il s’agisse des informations saisies sur le site eDARI ou des fichiers annexes téléversés comme :
+la présentation du projet ;
+les publications scientifiques ;
+le rapport d’activités (en cas de renouvellement de projet).
+Note
+Le proposant peut fournir à l'appui de son dossier un retour d'évaluation effectué par l'ANR lorsqu'il s'agit d’un projet demandant à la fois un financement ANR et une attribution des ressources sur les centres nationaux. La prise en compte de cette information par le Comité Technique ne dispense cependant pas de son expertise.
+Calendrier des Allocations Régulières
+L’appel à projets pour les Allocations Régulières est ouvert tout au long de l'année, mais les sessions d’évaluation des dossiers sont semestrielles. Ces campagnes d'évaluation permettent chacune l’attribution de la moitié des ressources de calcul sur le parc de GENCI. La période de fin de dépôt pour les allocations paires a lieu autour de mi-février, autour de mi-septembre pour les allocations impaires ; les dates précises sont annoncées sur la page d'accueil du site Web eDARI .
+Chaque année, ces deux campagnes d’allocations permettent d'attribuer la totalité des ressources disponibles sur les calculateurs : une a lieu en mai (allocations paires) avec 40 % des ressources, l'autre en novembre (allocations impaires) avec la même quantité ; dans chaque cas l'attribution de ressources est d’une durée d’un an. Lors de chaque campagne, 20 % des ressources restantes sur 6 mois sont réservées pour les demandes complémentaires.
+[image: /documentation/images/b/bc/DARI.jpeg]
+Les deux périodes d’allocations DARI sont décalées entre elles de six mois. Ces périodes peuvent toutefois varier selon les dates de mise en service ou d’arrêt des machines.
+les allocations paires (A14, A16, etc.), dont les heures de calcul sont utilisables du mois de mai de l’année N à fin avril de l’année N+1 ;
+les allocations impaires (A15, A17, etc.), dont les heures de calcul sont utilisables du mois de novembre de l’année N à fin octobre de l’année N+1.
+Rappel : La date limite pour que les dossiers soumis soient expertisés dans la prochaine allocation ou traités comme des demandes complémentaires de l’appel en cours (voir plus loin) est indiquée sur la page d’accueil du site eDARI ( https://www.edari.fr ).
+Chronologie des procédures
+Allocation paire
+(A14, A16, etc.)
+Allocation impaire
+(A15, A17, etc.)
+Date limite pour postuler Début février Fin août / début septembre
+Phase d’expertise des dossiers (1,5 mois) février – mars septembre – octobre
+Comité d’évaluation Une semaine après la fin de l’expertise
+Comité d’attribution des ressources avril octobre
+Notification des attributions Une semaine avant le démarrage des projets
+Phase d’allocation = utilisation des heures de calcul mai (année N) à avril (année N+1) novembre (année N) à octobre (année N+1)
+Éléments à fournir lors du dépôt de dossier
+Le dépôt d'un dossier d'Allocation Régulière se fait via un formulaire en ligne sur le site Web eDARI . Le fléchage vers une Allocation Dynamique ou une Allocation Régulière s'effectue lors du renseignement du volume d'heures de calcul : si la somme des heures demandées est supérieur au seuil défini ici , le dossier sera classé comme une demande d'Allocation Régulière et sera prise en compte pour les expertises scientifiques et techniques lors de la clôture de la campagne. Si la somme est inférieure, ce sera un dossier d'Allocation Dynamique.
+Important
+En plus du formulaire en ligne, d'autres éléments sont à apporter au dossier:
+un document de description du projet pour ajouter des détails techniques au format pdf (le modèle de document fourni et téléchargeable est obligatoire pour une Allocation Régulière)
+un rapport d'activités de votre précédente allocation sera demandé pour un renouvellement de dossier (obligatoire pour la validation de la demande),
+une publication générale de l'équipe ainsi que du projet contenant des éléments pouvant étayer le projet sur le plan scientifique est à fournir obligatoirement, pour guider davantage les experts,
+la ou les publications liées à la précédente allocation seront demandées pour un renouvellement de dossier (numéro DOI et/ou ID Hal, obligatoire à la validation du projet),
+le visa du responsable de laboratoire.
+Gestion d’un dossier d’Allocation Régulière
+L’appel à projets A(N) permet de :
+déposer ou renouveler un dossier dans l’Allocation Régulière N ; lorsqu’un projet obtient des heures de calcul dans une Allocation, ces heures sont utilisables pendant un an.
+déposer une demande d’heures complémentaires « à mi-parcours » (voir plus loin) pour l’Allocation Régulière N-1 d’un projet déjà en cours ; dans ce cas l’allocation complémentaire sera utilisable pendant 6 mois, jusqu'à la fin normale du projet.
+Indépendamment de l’appel, il est possible de déposer une demande de ressources « au fil de l'eau » pour un projet en cours (AR ou AR).
+Quelle que soit l’action souhaitée, un formulaire unique est disponible sur eDARI , via la rubrique Demande de ressources ou demande d'accès, en cliquant sur : Demande de ressources à GENCI, Demandez une Allocation Dynamique ou une Allocation Régulière, Demandes de ressources, Créer ou renouveler un dossier de demande d'heures.
+Dépôt d’un nouveau projet
+On entend par nouveau projet un projet dont les finalités ou les moyens mis en œuvre sont radicalement différents d'un précédent dossier éventuel. Si tel n’est pas le cas, il s’agira d’un renouvellement de projet et non d'un nouveau projet.
+Les délais d'obtention d'une demande d'Allocation Régulière pouvant aller de 2 à 6 mois, vous avez l'opportunité d'obtenir ressources très rapidement : en effet, à la fin de la saisie de la demande d'AR, le site Web propose au futur porteur de projet d’accéder à des ressources en générant automatiquement une Allocation Dynamique pour un délai de quelques mois (6 max.), le temps que sa demande d’Allocation Régulière soit traitée. Cette allocation, nommée Allocation Dynamique de Transition (ADT) s’arrêtera dès que l’attribution de la demande d’Allocation Régulière aura eu lieu (au 1 er mai ou 1 er novembre) ou, si la demande d’Allocation Régulière a été rejetée par le Comité d’évaluation, se poursuivra automatiquement sur une durée d'un an.
+Les Allocations Dynamiques de Transition (ADT)
+Comme mentionné plus haut, afin d’éviter d’être bloqué dans l'attente de l’attribution de nouvelles ressources lors d'une demande d'AR (période d'expertise, tenue des Comités d'évaluation et d’attribution), il est possible de bénéficier d’une Allocation Dynamique de Transition (ADT) permettant de commencer ou de continuer à travailler, avec une demande de ressources porte sur les mêmes machines et partitions que le dossier d'origine :
+si des ressources sont allouées au dossier d’Allocation Régulière déposé à l'origine, la période d’allocation de l’Allocation Dynamique de Transition se terminera au démarrage de cet Allocation Régulière :
+au 1er Mai pour les allocations pairs (A14, A16,etc),
+au 1er Novembre pour les allocations impaires (A13,A15,A17,etc) ;
+si aucune ressource n’est allouée pour le dossier d’Allocation Régulière suite à l'expertise, l’Allocation Dynamique de Transition se transformera en Allocation Dynamique classique d’une durée d’un an ; la date de démarrage de cette allocation restera cependant celle de l'Allocation Dynamique de Transition.
+Le directeur du centre concerné évaluera le dossier d’Allocation Dynamique de Transition de la même manière qu’un renouvellement de dossier d’Allocation Dynamique.
+La seule restriction pour bénéficier d'un ADT est un délai de 3 semaines entre la fin de l'allocation précédente et le début de l'allocation demandée, en cas de renouvellement. Pour un nouveau dossier, c'est la date du dépôt de visa de l'allocation précédente + 1 an qui fait fonction de date de fin d'allocation.
+La demande d’ADT s’effectue au moment de la validation d’un dossier d'AR.
+Important
+l'ADT ne pourra être expertisé qu'une fois le visa du responsable de votre structure déposé (token numérique ou papier).
+les heures obtenues sont calculées en fonction des heures obtenues dans la demande initiale et au prorata du temps entre le dépôt de demande et le début de l'Allocation Régulière à venir , avec un maximum correspondant au seuil des AD.
+tant que le seuil des AD n'est pas atteint, il est possible par la suite de faire une demande «au fil de l'eau».
+Renouvellement d’un projet existant ou expiré depuis moins de 2 ans
+Le renouvellement d’un projet permet au porteur de continuer le même projet au-delà de la période initiale d’un an.
+Le projet sera prolongé d’un an avec une nouvelle attribution. Attention, les heures de l’année en cours ne sont pas transférées sur l’année suivante, elles sont donc perdues si elles n’ont pas été consommées, à moins qu’elles n'aient été restituées avant sur le site eDARI.
+Ainsi, un projet de l'appel A15 ne peut pas être renouvelé dans l'appel A16 : au plus tôt, il pourra l'être dans la campagne A17 ; en revanche, le porteur de projet a la possibilité de déposer une demande d’ allocation complémentaire à mi-parcours dans l'appel A16.
+Lors d’un appel à projets, seul le dernier projet validé pourra être renouvelé. Si le porteur n’a pas déposé de dossier récemment, il pourra renouveler un ancien dossier datant d’au maximum 2 ans. Ainsi, si un projet obtient des ressources dans une allocation régulière N, mais qu’il ne postule pas au renouvellement dans l’allocation régulière N+2 faute de besoins, il pourra demander le renouvellement du projet dans l’allocation régulière N+3. Ceci implique un changement de parité de son allocation, sans autre conséquence qu'une attention particulière à porter aux dates des appels qui auront changé de 6 mois.
+Il est possible de renouveler un dossier d'Allocation Régulière vers un dossier d'Allocation Dynamique et vice-versa ; cela est fait automatiquement en fonction des besoins en heures de calcul exprimés dans le formulaire sur eDARI lors de son remplissage par le porteur de projet.
+Complément de ressources « à mi-parcours » d’un projet en cours
+Lors de l’appel à projets pour une allocation régulière N, les projets de l’allocation précédente N-1 peuvent déposer une demande d’heures complémentaires à mi-parcours, c’est-à-dire 6 mois après le début du projet . Ces heures seront utilisables pendant les 6 derniers mois de l'allocation initiale, de début mai à fin octobre ou de début novembre à fin avril, suivant la parité de l’appel.
+Ces demandes sont évaluées avec le même processus que les demandes initiales, via les Comités d’évaluation et d’attribution ; 20% des ressources d’un appel sont ainsi réservées aux demandes à mi-parcours.
+Les demandes d’heures complémentaires pour les Allocations Régulières sont faites pour augmenter significativement les ressources attribuées. Elles sont principalement pertinentes par des projets qui :
+ont sous-estimé leurs besoins et réalisent après les premiers mois de consommation que leur attribution ne sera probablement pas suffisante pour terminer le projet documenté ;
+n’ont pas eu l'attribution de la totalité de leur demande initiale, par manque de ressources disponibles sur les calculateurs ou à cause d'une évaluation défavorable de leur dossier initial par le Comité d’attribution.
+Cette augmentation peut être du même ordre de grandeur de l’allocation initiale . Cependant, elle ne reportera pas la date de fin de la période d’allocation initiale du projet : sa durée de vie reste d'un an.
+Processus d'attribution
+Note
+Les Comités Thématiques (CT) sont chargés de l’évaluation scientifique des dossiers, sous la direction d’un président chargé d’en proposer la liste des membres, de veiller à son fonctionnement et de rédiger le rapport du résultat de l’évaluation. Il y a 11 Comités Thématiques, la liste des Comités et de leurs présidents respectifs est disponible à cette adresse : https://www.edari.fr/comite/liste .
+Note
+Le Comité d’évaluation élabore une proposition d’attribution, prenant en compte les contraintes techniques et les équilibres entre spécialités représentées par les Comités Thématiques. Le Comité d’évaluation est formé :
+du président nommé par le Conseil de GENCI, qui en préside les sessions : Mme Marjorie Bertolus ;
+des présidents des Comités Thématiques https://www.edari.fr/comite/liste ;
+du P.-D.G. de GENCI ou de son représentant.
+Sont invités aux séances :
+les responsables de centres de calcul (CINES, IDRIS et TGCC) ;
+l'équipe opérations de GENCI ;
+un représentant de chacun des 5 associés de GENCI.
+Le secrétariat du Comité est assuré par GENCI.
+Note
+Le Comité d’attribution est responsable de l’allocation des heures de calcul sur les moyens de GENCI, à l’exclusion des heures de calcul que les associés de GENCI attribuent directement. Le Comité d’attribution est formé de :
+son président, le P.-D.G. de GENCI ou son représentant ;
+du président du Comité d'évaluation ;
+des présidents des Comités Thématiques https://www.edari.fr/comite/liste ;
+l'équipe opérations de GENCI.
+Sont invités aux séances :
+les responsables de centres de calcul (CINES, IDRIS et TGCC) ;
+un représentant de chacun des 5 associés de GENCI.
+Le secrétariat du Comité est assuré par GENCI.
+Les principales étapes du processus de traitement des dossiers d'Allocations Régulières sont :
+le dépôt et la validation des dossiers,
+le expertises par les 11 Comités Thématiques,
+la réunion du Comité d'Évaluation,
+la réunion du Comité d'Attribution,
+la notification des résultats par GENCI.
+Une fois le dépôt des demandes effectué sur eDARI par les porteurs de projets, les dossiers sont évalués durant le mois précédant l’attribution par les membres des Comités thématiques et les centres de calcul en fonction de leur qualité scientifique et technique , avec une double notation :
+la note scientifique a pour objectif d’évaluer l’excellence scientifique du projet (note A, B ou C) ;
+la note technique évalue l’ensemble des moyens (techniques et humains) mis en œuvre pour la réalisation du projet (note A, B ou C) et la faisabilité de cette mise en œuvre.
+Les heures proposées par les Comités Thématiques reflètent donc la qualité du dossier et ne tiennent pas compte des disponibilités sur les supercalculateurs. Lors du Comité d’évaluation, les heures proposées sont figées et ne peuvent plus être modifiées. C'est lors du Comité d’attribution que les équilibrages en fonction des contraintes sont effectués.
+À l’issue de chaque session d’attribution ou "campagne", les décisions d’attribution sont notifiées aux utilisateurs par GENCI.
+Le porteur de projet reçoit un courrier électronique lui indiquant le détail des ressources qui lui ont été allouées. Deux types d'heures seront présentés, les heures proposées et les heures attribuées :
+les heures attribuées sont des ressources garanties dans la mesure de la consommation régulière sur l'année du projet : les priorités d'exécution de ces ressources sont calculées en temps réel sur les calculateurs et peuvent être plus ou moins réduites en fonction de la pression de la demande sur les moyens de GENCI.
+les heures proposées sont les ressources qui semblent nécessaires aux experts et au Président du CT pour réaliser le projet. Si celles-ci sont supérieures aux heures attribuées et si les disponibilités lors de la soumission des calculs l'autorisent, elles vont permettre de pouvoir dépasser le quota de ressources initialement limité aux heures attribuées.
+En cas de rejet du dossier, les proposants peuvent exercer un recours auprès du Président-Directeur Général de GENCI. Le recours doit être communiqué à GENCI par courrier à l’adresse ci-après, dans un délai de 21 jours à compter de la notification de la décision : Michaël Krajecki, GENCI, 6 bis, rue Auguste Vitu, 75015 Paris. Seules les demandes dûment justifiées sur le plan scientifique ou celles demandant la rectification d’erreurs manifestes pourront être considérées. Si la contestation est recevable, le Président-Directeur Général de GENCI saisira le Comité d’attribution pour réexamen du dossier ; la décision rendue est alors définitive.
+L’ensemble de la démarche de conduite des campagnes (demande, validation, expertise, attribution) est un processus certifié ISO9001 depuis 2022.
+[image: /documentation/images/thumb/4/46/Afnor.jpg/80px-Afnor.jpg]
+Allocation Stratégique (AS)
+Rôle des Allocations Stratégiques
+Les allocations stratégiques (AS) sont des accès dédiés aux très gros projets, relevant d'un intérêt stratégique pour la France. Les demandes d'allocations de ce type sont possibles toute l'année et doivent être validées par une décision interministérielle.
+Les allocations stratégiques (AS) constituent pour les projets en bénéficiant, un levier d’innovation d’intérêt national, en accélérant la levée de verrous technologiques. L’objectif de ce type d’allocation est de soutenir des applications académiques et industrielles capables de renforcer la souveraineté nationale, la compétitivité des entreprises basées en France tout en comblant les failles de marché.
+La pertinence du projet par rapport aux enjeux scientifiques, économiques et sociétaux doit être démontrée ainsi que les capacités techniques et humaines pour exploiter pleinement les ressources attribuées, dès le premier jour d’allocation.
+Un soutien prioritaire sera apporté aux projets soutenus par la stratégie nationale pour l'intelligence artificielle (SNIA) comme ceux par exemple issus à des appels à projets « communs numériques pour l’IA générative » ou « Pionniers de l’IA » qui pourraient être légitimes pour candidater aux AS.
+Les projets devront expliciter, dans leur dossier de demande, leur spécificité stratégique, l’état de l’art des travaux qu’ils souhaitent réaliser, les ressources humaines qu’ils souhaitent mobiliser sur le projet et les contributions qu’ils prévoient d’apporter aux communautés scientifiques en retour (ex. : diffusion de modèles pré-entrainés, des données ou d'optimisations des modèles, organisation d’hackathons, mise à disposition des notes techniques, cours, tutoriels, mise en open source, open data, etc.).
+Les projets pourront être portés par un laboratoire de recherche académique et aussi par toute entreprise française, mais une coopération académique ou une mise en open source constituera un élément important du dossier. Cependant, un porteur ayant une activité de R&D en France appartenant à une entreprise européenne ou internationale ou un projet s’inscrivant dans le cadre de grandes coopérations internationales pourront également postuler dès lors qu’une collaboration significative de recherche avec un laboratoire académique national existe.
+Les ressources à disposition pour les accès stratégiques représentent 50 % de la partition H100 du calculateur Jean Zay à l’IDRIS. Un minimum de 128 GPU H100 devra être demandé pour une durée de un à 6 mois et un maximum de 1024 GPU H100 pourra être demandé pour une durée de un à 2 mois maximum.
+Les équipes de support applicatif de l’IDRIS sont à votre disposition pour vous accompagner dans les actions de portage ou d’optimisation en amont de votre demande d’AS via un AD ou un AR (les contacter via messagerie électronique assist@idris.fr).
+Pour rappel, vous ne devez demander que les ressources dont vous avez réellement besoin, en les justifiant intégralement dans votre demande, de manière claire et précise. Les utilisateurs souhaitant bénéficier de ce type d’allocation et qui sont éligibles doivent déposer leur dossier au sein du Comité Thématique le plus pertinent pour leur expertise.
+Les candidats sont seuls responsables de l’exactitude des informations saisies dans l’application de demande de ressources et dans les fichiers annexes téléversés conservés dans les dossiers de candidature.
+Les règles de confidentialité, de bonnes pratiques, d’accès aux calculateurs, de déontologie et de conflit d’intérêt s’appliquent à ce type d’allocation comme pour les Allocations Régulières ou Dynamiques.
+Porteurs de projet et validations
+Dans le cadre d'une Allocation Stratégique, le tableau ci-dessous résume quel statut est autorisé à déposer une demande de ressources et dans quel cas la validation du responsable de la structure de recherche est nécessaire :
+Statut du porteur Demande de ressources autorisée ? Besoin de validation du responsable de la structure
+Membre permanent : Enseignant, Chercheur, Ingénieur, Post-Doctorant Oui Non
+Stagiaire M2, Doctorant Non -
+Calendrier des Allocations Stratégiques
+Les demandes d’Allocations Stratégiques sont ouvertes en permanence et permettent, dans un délai de 5 semaines , si le projet est retenu, l’attribution de ressources de calcul sur la partition H100 de Jean Zay de GENCI à l’IDRIS pour une durée comprise entre 2 et 6 mois en fonction du projet.
+Éléments à fournir lors du dépôt de dossier
+Le dépôt d'un dossier d'Allocation Stratégiques se fait via un formulaire en ligne sur le site Web eDARI en suivant ce lien
+Important
+En plus du formulaire en ligne, d'autres éléments sont à apporter au dossier :
+Un document de description du projet pour ajouter des détails techniques au format pdf (le modèle de document fourni et téléchargeable ici )
+La ou les publications liées à de précédentes allocations GENCI si vous en avez bénéficié (numéro ID HAL obligatoire à la validation du projet).
+Gestion d’un dossier d’Allocation Stratégique
+Dépôt d’un nouveau projet
+Par son aspect hors norme, toutes les demandes d’allocations stratégiques sont considérées comme nouvelles. GENCI ne considère pas un AS comme la suite d’un AD ou d’un AR. Il est néanmoins demandé par GENCI pour toute demande d’AS que l’utilisateur doive obligatoirement en avoir fait préalablement un AD ou un AR , pour porter et optimiser son code et s’assurer du bon fonctionnement des scripts de soumission . Ces étapes sont indispensables pour s’assurer que les ressources soient consommées sans délai, au 1ᵉʳ jour de leur disponibilité dans l’allocation.
+Renouvellement d’un dossier d’Allocation Stratégique
+Important
+Le nombre d'allocations stratégiques sur l’année est limité à quelques projets . Une demande de renouvellement ou de prolongation d'une allocation stratégique est impossible.
+Processus d'attribution
+Un comité d’instruction dédié aux AS, composé d'experts du domaine scientifique, juge de la qualité scientifique et technique dès la réception d’un dossier. Il fonctionne comme le comité d’évaluation de GENCI pour les allocations régulières. Le comité de pilotage ministériel opérationnel (CPMO) agit comme le comité d’attribution de GENCI mais au niveau interministériel, pour valider du caractère stratégique des ressources attribuées aux AS.
+Le porteur de projet reçoit un courrier électronique lui indiquant le détail des ressources qui lui ont été allouées et la période d’allocation. Les heures attribuées sont des ressources garanties dans la mesure d’une consommation régulière sur la période donnée : les priorités d'exécution de ces ressources sont calculées en temps réel sur les calculateurs et peuvent être plus ou moins réduites en fonction de la pression de la demande sur les moyens de GENCI.
+Modalités d'accès aux calculateurs
+Création d'une demande d'accès aux calculateurs
+L'accès aux calculateurs ne peut se faire qu'après avoir obtenu des ressources de calcul, soit en ayant fait des demandes de ressources (responsable de projet), soit en s'étant rattaché à un projet disposant de ressources (utilisateur). Suite à l’attribution d’heures via le processus DARI, il n'y a pas d'ouverture automatique ou implicite d'un compte sur une machine.
+Note
+Sauf s’il possède déjà un compte, tout utilisateur d'un projet ayant eu des ressources de GENCI doit déposer une demande d’accès sur le calculateur du(des) centre(s) de calcul sur lequel il a obtenu des ressources, en cliquant sur « Faire la demande d’accès » dans la liste « Demande de ressources ou demande d'accès » de sa page principale .
+Une fois les ressources attribuées, une déclaration de compte calcul doit être réalisée directement sur le site Web eDARI en cliquant sur « Créer une déclaration de compte calcul » dans la liste des actions générales possibles. Cas particulier pour le personnel CNRS, INRIA ou membres d’un laboratoire CNRS ou associé : en se connectant sur eDARI via la Fédération Éducation-Recherche, il est possible de bénéficier d’une dématérialisation complète du processus à la seule condition que l'adresse courriel soit la même que le login du compte eDARI, comme pour les validateurs (responsable de structure de recherche et responsable réseaux et sécurité de cette structure).
+Dans l'espace utilisateur du demandeur, la demande d'ouverture d'un compte dans un des trois centres se fait comme dans l'écran suivant :
+[image: /documentation/images/4/43/Demande_ouverture_de_compte.png]
+Attention
+La demande d'accès aux calculateurs devra être validée par le responsable de recherche ainsi que le responsable réseaux et sécurité de la structure de recherche de l'utilisateur, quel que soit sont statut et son organisme de recherche.
+Eléments à fournir pour la demande d'accès
+L’ouverture de compte (obtention d’un login dans chaque centre) fait l’objet d’une procédure de demande d'accès.
+Les utilisateurs doivent se conformer aux règles de sécurité et confidentialité de chaque centre ainsi qu'au respect de la charte d'utilisation en vigueur.
+Important
+Le mot de passe donnant accès à des équipements informatiques ou à des comptes doit être choisi avec un soin tout particulier . Il doit être constitué d'au moins 12 caractères comportant un mélange de majuscules, minuscules, chiffres et caractères spéciaux. Il doit être changé au moins une fois par an et ne doit jamais être communiqué à autrui, ni laissé accessibles à proximité du poste de travail. Le droit d’utilisation est strictement personnel et n'est en aucun cas transmissible, même temporairement, à des collègues ou à des tiers. Un utilisateur n’a qu’un seul login, quel que soit le nombre de projets sur lesquels il travaille.
+Quel que soit le centre, l’accès aux centres de calcul se fait par l’intermédiaire d'une connexion via un protocole chiffré : ssh, https. Un filtrage sur l'adresse IP permet de limiter l’accès aux utilisateurs légitimes.
+Attention
+Les IPs doivent être :
+localisées en France ;
+gérées par votre entreprise ;
+dédiées à votre entreprise : par exemple, si elles sont hébergées chez un fournisseur de Cloud, les IPs ne doivent pas être mutualisées avec d'autres clients de l'hébergeur ;
+l'adresse email du demandeur doit être associé à l'entreprise ou à l'organisme de rattachement déclaré ;
+si vous n'avez pas d'adresse IP fixe professionnelle, vous pouvez utiliser pour vous connecter au calculateur une instance Cloud d'un fournisseur dont le siège social et les infrastructures sont situés en France.
+Important
+Dans le cas de projet européen, l'adresse IP fournie lors de la demande d'accès aux calculateurs de GENCI peut être localisée en Europe. Le centre de calcul est décisionnaire de l'acceptation de cette adresse IP.
+Conditions de sécurité
+Important
+Il est interdit de s'approprier ou de tenter de s'approprier les droits d'usage ainsi que l'accès aux comptes d'autrui , par quelque moyen que ce soit ;
+l’utilisateur qui, pour les besoins de son projet scientifique, partage des ressources dont il est propriétaire (fichiers, exécutables, répertoires, ...) doit limiter les droits d’accès donnés aux tiers concernés au strict minimum nécessaire ;
+la propagation volontaire de virus , le développement et l' utilisation de logiciels permettant de contourner les dispositifs de sécurité mis en place, ainsi que le détournement des ressources mises à disposition à des fins autres que celles décrites dans la demande d’attribution de ressources constituent des fautes susceptibles de sanctions pénales et/ou professionnelles.
+Validation de la demande d'accès
+La validation de l’accès au calculateur et l’ouverture effective des comptes relèvent de la décision du centre de calcul et peuvent faire l’objet dans le cadre de la PPST d'une enquête administrative auprès du service du Haut Fonctionnaire de Défense et de Sécurité (HFDS) du Ministère en charge de l’Enseignement supérieur et de la recherche.
+La validation de l'accès permet l’utilisation du ou des calculateurs concernés dans le respect des éléments des CGUs du ou des centres de calcul. Ceci concerne notamment les obligations de respect des mesures relatives à la politique de sécurité informatique du centre et à la protection de la propriété intellectuelle. Les directeurs des centres de calcul, le cas échéant leur hiérarchie administrative, sont habilités à prendre les mesures nécessaires et en informer GENCI.
+Attention
+Tout utilisateur accédant aux ressources informatiques hébergées dans un centre doit avoir au préalable (lors de la saisie de la demande d'accès) approuvé la charte de bon usage des ressources informatiques du centre. L’accès au centre est soumis aux règles de sécurité applicables dans le centre.
+L’attribution des heures effectuée par GENCI n’autorise l’utilisation des ressources informatiques que conformément au dossier de demande de ressources déposé sur eDARI. S’il s’avère que l’utilisation ne correspond pas au dossier, par exemple en ce qui concerne l’identité du ou des responsables de la recherche, ou du fait d’informations inexactes sur les aspects scientifiques décrits, alors GENCI se réserve la possibilité d’annuler l’attribution à tout moment et sans délai. Dans ce cas, les mesures suivantes s'imposent :
+le responsable du centre suspend l’accès au calculateur et en informe la hiérarchie administrative de l'utilisateur ainsi que GENCI ;
+GENCI adresse à l’utilisateur concerné une demande d’information complémentaire sur l’utilisation des ressources appelant une réponse dans un délai de 5 jours ouvrés :
+si l’information fournie ne permet pas de vérifier la conformité de l’utilisation au dossier de demande de ressources, GENCI notifie à l’utilisateur une décision motivée de blocage (gel) de son ou ses comptes de calcul, portant sur une période d’un mois. La période de blocage a pour but de permettre au candidat de faire appel de la décision de GENCI ;
+en cas d’absence de réponse de l’utilisateur, le compte de calcul sera définitivement fermé et les données associées effacées.
+En cas d’avis favorable de GENCI après la procédure d’appel, GENCI informera le centre de calcul de la possible réouverture du compte.
+Vie du projet
+Suivi des consommations
+Outre les informations relatives au processus d’attribution, le portail eDARI permet le suivi mensuel de la consommation des projets sur les machines des centres nationaux. Le porteur est également prévenu par mail en cas de dépassement de son allocation ou en cas de sous-consommation.
+Chaque centre informe autant que possible les utilisateurs sur son fonctionnement : en cas de problème de disponibilité des ressources, ou en cas d’arrêt planifié, des mails sont envoyés aux utilisateurs pour les informer et les informations sont disponibles sur une page dédiée des sites Web des centres :
+CINES
+tout au long de l’année, l’utilisateur peut visualiser sa consommation sur le site https://reser.cines.fr .
+IDRIS
+l' Extranet de l’IDRIS permet de consulter ses allocations (heures de calcul, volumétrie des espaces fichiers, etc.) et de remettre à jour ses données de contact (téléphone, mail , …).
+TGCC
+chaque utilisateur peut disposer des informations de consommation relatives à son projet à travers la commande ccc_myproject.
+Il est possible de voir la consommation d'un projet à tout moment en allant sur son espace utilisateur sur le site eDARI, dans le bloc lié au projet comme ci-dessous.
+[image: /documentation/images/5/54/Conso2.png]
+en cliquant sur le lien relatif à la consommation, on obtient par exemple l'écran :
+[image: /documentation/images/6/68/Conso1.png]
+La courbe bleue indique la consommation régulière attendue du projet et la courbe rouge sa consommation réelle.
+Complément de ressources « au fil de l'eau » d’un projet en cours (AR ou AR)
+À tout moment de l'année , les porteurs de projets d'AD ou d'AR peuvent déposer une demande « au fil de l'eau » après épuisement de l’allocation initiale , via le portail eDARI . Cette allocation supplémentaire ne changera pas la date de fin du projet : sa durée de vie reste d'un an.
+Il est rappelé aux porteurs de projet d'AR que ces demandes doivent rester exceptionnelles, correspondre à un besoin ponctuel sans dépasser quelques pourcents de l’allocation initiale, afin de terminer un calcul en cours ou qui a rencontré un problème lors de sa réalisation. Attention, toute demande conséquente doit être déposée dans le cadre des sessions des campagnes d'attribution d’heures complémentaires à mi-parcours (6 mois). La possibilité de demande « au fil de l’eau » ne doit pas se substituer à une telle demande d’heures complémentaires.
+Dans le cas d'un AD, la demande au fil de l'eau peut aller jusqu'à la limite AD/AR.
+Quel que soit le type d'accès, la demande d’heures supplémentaires « au fil de l'eau » doit s'effectuer sur la même machine que l’allocation en cours, mais pas forcément sur la même partition.
+C'est pourquoi, dans la mesure où le total des ressources qui seraient demandées (initialement attribuées + demande « au fil de l’eau ») reste de l’ordre du montant initialement proposé par le Comité d’évaluation, les directeurs de centre ont toute latitude pour valider directement cette demande, bien sûr en fonction des disponibilités des ressources correspondantes sur les supercalculateurs visés. Dans le cas contraire, le directeur du centre saisit le président du CT concerné pour arbitrage sur les plans scientifique et technique. L’objectif de cette souplesse est de laisser la possibilité aux directeurs de centre d’attribuer des ressources aux seuls projets bloqués par manque d’heures de calcul, souvent en fin de projet, lorsque la charge de la machine visée le permet.
+Aucune validation de responsable du porteur de projet n'est nécessaire pour ce type de demande.
+Usage des ressources
+Modalités de consommation des ressources
+Les modalités de régulation sont homogènes entre les trois centres afin de favoriser l’utilisation optimale des ressources de GENCI ; elles permettent de consommer, au plus entre 125 % de l’allocation annuelle ou le montant des heures proposées par le président de CT.
+Un projet ayant reçu des ressources sur un des supercalculateurs de GENCI dispose d’une allocation initiale (heures attribuées). Dès que la consommation d’un projet dépasse 125 % de son allocation initiale ou le montant des heures proposées par le président de CT, ce projet est bloqué : plus aucun membre du projet ne peut soumettre de travaux.
+Par ailleurs, un système de priorité permet de gérer l’exécution des travaux sur les calculateurs de manière la plus équitable possible entre les projets. Ce système prend en compte différents paramètres, dont en particulier l’allocation initiale et la consommation passée : cette prise en compte décroît exponentiellement avec le temps, avec une demi-vie de 14 jours.
+La notion de sur ou sous-consommation est basée sur une consommation régulière de l'attribution. Par exemple, pour une bonne exploitation, les centres s'attendent à ce qu'un projet consomme environ 500 kh sur les derniers 15 jours si ce projet a obtenu 12 Mh sur l'année. Si ce même projet n'a consommé que 100 kh sur les 15 derniers jours, il sera considéré comme étant en sous-consommation ; s'il a consommé plus de 500 kh, il sera considéré comme étant en sur-consommation.
+un projet ayant sous-consommé durant les derniers jours/semaines bénéficie d’une priorité augmentée pour l’exécution de ses travaux ;
+un projet ayant surconsommé durant les derniers jours/semaines peut continuer à s’exécuter mais avec une priorité plus faible. Il pourra donc bénéficier des cycles disponibles sur la machine cible en cas de faible charge (cycles qui sinon auraient été perdus), mais il n’est pas bloqué.
+Ce système de priorité maximise l’utilisation effective des cycles du calculateur, en incitant les projets à utiliser leur allocation le plus régulièrement possible au cours de l’année pour pouvoir bénéficier d’un maximum de ressources avec une priorité élevée d'exécution.
+En cas de sous-utilisation de la machine, il permet aux projets qui soumettent à ce moment-là soit de rattraper leur retard, soit de prendre de l’avance en ayant une priorité d’exécution plus faible que les autres, sans autre limite que celle des 125 % leur allocation initiale de ressources ou des heures qui ont été proposées par le président de CT.
+Restitution par les utilisateurs des heures allouées non consommées
+Les porteurs de projet (AD ou AR) ont la possibilité de restituer les heures lorsqu'ils savent qu’ils ne seront pas en capacité de consommer. En effet, les heures allouées à chaque projet sont garanties, car réservées (si la consommation est régulière) : cela bloque la réaffectation de ces heures à d’autres projets. Pour les porteurs d'AD, au-delà de 6 mois d'allocation, la restitution n'est plus possible.
+Note
+Cette action est possible lorsque le montant d'heures à restituer est supérieur au seuil de 10% du montant de l'allocation initiale sur une partition donnée avec un minimum de 25 000 h GPU (normalisées V100) ou 250 000 h CPU normalisées CSL.
+Exemple: 150 000 h GPU ont été attribuées à un porteur de projet sur une partition X. Si l'utilisateur n'a toujours pas consommé au bout de 6 mois, il pourra rendre les 75 000 h GPU restantes. S'il souhaite le faire après 10 mois d'allocation, il sera trop tard, le montant restant de moins de 25 000 kh est inférieur aux seuils requis.
+Aussi le porteur de projet peut-il rendre les heures directement via son interface sur eDARI, au plus tôt dès qu'il a connaissance de l’incapacité de son projet à consommer l’ensemble de son attribution, ceci au prorata du temps restant et en tenant compte de sa future consommation sur la vie restante du projet, puisque le projet ne dure qu'un an.
+Par exemple, un projet de 12 Mh, qui n’a consommé que 4 Mh au milieu de sa période d’allocation et qui pense garder le même rythme de consommation (c’est-à-dire 666 kh/mois) sur la fin de sa durée de vie pourrait restituer 2 Mh six mois avant sa fin. En effet, les 2 millions d’heures non consommées les 6 premiers mois sont définitivement perdues, puisqu'elles étaient réservées au projet. En revanche, si le porteur restitue les 2 Mh de la deuxième moitié de la vie du projet, ces heures pourront être réattribuées à d’autres projets par le directeur de centre, que ce soit pour des demandes au fil de l’eau ou même pour des Allocations Dynamiques, après consolidation avec les autres restitutions d’heures.
+Restitution par les centres des heures perdues en cas d’incidents fortuits
+Un incident sur un calculateur peut entraîner l’arrêt brutal de travaux et par conséquent la perte des heures cœurs-CPU ou GPU consommées depuis le démarrage de ces travaux. Si l’incident est indépendant des codes et de l'action des utilisateurs et si le volume des heures perdues s’avère conséquent par rapport à l’allocation dont dispose le projet, les utilisateurs affectés peuvent demander la restitution des heures-cœurs CPU ou GPU perdues auprès du service support du centre. Après analyse de la situation par le centre, le montant des heures de calcul perdues pourra alors être recrédité sur leur allocation courante. Cette procédure manuelle est applicable pour les trois centres de calcul nationaux.
+Suivi du bilan carbone du projet
+Lors de la réception de la notification de l'attribution d'heures, la valorisation en Euros et en équivalent-tonne carbone vous sera donné à titre indicatif ; ce montant correspond à la consommation de la totalité des heures attribuées.
+Tout au long de votre projet, les centres fourniront des chiffres de bilan carbone à l'issue de chaque calcul.
+De plus, les responsables de laboratoires membres du CNRS ou de l'INRIA peuvent consulter ces chiffres sur le site www.edari.fr en suivant la procédure rappelée ici (F.A.Q) .
+Communication GENCI/Centres/Utilisateurs
+Dans chaque centre, il existe un Comité des utilisateurs qui veille à ce que tous les projets auxquels des ressources informatiques ont été attribuées puissent être menés à bien, dans les meilleures conditions. Il transmet les observations de tous les utilisateurs sur le fonctionnement du centre et dialogue avec celui-ci pour définir les évolutions souhaitables (cela s’applique à l’ensemble des services délivrés). Vous trouverez sur le site Web de chaque centre le nom des membres du Comité des utilisateurs, que vous pouvez contacter.
+Annexes
+Valorisation des ressources de GENCI et coefficients de normalisation
+Valorisation des heures de calcul
+C'est une moyenne, sur l’ensemble du parc de GENCI, des coûts complets financiers divisés par les heures de calcul disponibles et pondérée par la puissance cœur ou GPU de chaque partition des calculateurs. Ce calcul est fait en fonction de l'architecture CPU ou GPU concernée.
+À titre indicatif, la valorisation des heures sur les machines en production est la suivante :
+Centres Supercalculateurs Valorisation de l’heure en € (HT) par cœur ou par GPU
+IDRIS Jean Zay CSL
+Jean Zay V100
+Jean Zay A100
+Jean Zay H100
+IDRIS-EXT Dalia GB200
+TGCC Joliot-Curie Rome
+Joliot-Curie V100
+CINES Adastra MI200
+Adastra MI300
+Adastra Genoa
+Valorisation du stockage
+C'est une moyenne, sur l’ensemble des espaces de stockage du parc de GENCI, des coûts complets financiers divisés par les volumétries disponibles pour chaque espace (Work ou Store), en fonction de leur technologie. À titre indicatif, la valorisation des espaces de stockage est listée dans le tableau ci-dessous :
+Type de stockage Valorisation du To sur 1 an en € (HT)
+Work
+Store
+Remarque : Il n'y a pas de valorisation des espaces temporaires SCRATCH/TMP, dont le coût est intégré dans celui de l'acquisition du calculateur.
+Puissances relatives des partitions ou des calculateurs
+Depuis l’origine de GENCI les puissances relatives des partitions ou des calcualteurs sont listées par technologie (CPU ou GPU) dans le tableau ci-après. Elles sont établies à partir des retours d’expérience lors de la mise en production des calculateurs.
+Par exemple : la quantité de travail effectuée sur un calculateur sera la même avec 2 heures avec un GPU V100 qu'avec 1 heure avec un GPU A100 ; autrement dit, un GPU A100 est deux fois plus puissant qu'un GPU V100. GENCI a choisi de ne pas comparer les architectures des CPU avec celles des GPU : les technologies mises en œuvre, les algorithmes utilisés dans les codes, leur optimisation n’étant pas comparables.
+Coefficients de normalisation entre calculateurs ou partitions
+Architecture CPU x86 TGCC Joliot Curie (Skylake/Intel)
+Joliot Curie (Rome/AMD)
+CINES Adastra (Genoa/AMD)
+IDRIS Jean Zay (Cascade Lake/Intel)
+Architecture GPU TGCC Joliot Curie (V100/Nvidia)
+IDRIS Jean Zay (V100/Nvidia)
+Jean Zay (A100/Nvidia)
+Jean Zay (H100/Nvidia)
+IDRIS-EXT Dalia (GB200/Nvidia)
+CINES Adastra (MI250x/AMD)
+Adastra (MI300A/AMD)
+Le tableau d’équivalence entre partitions de supercalculateurs mis en œuvre ci-avant sert aux calculs :
+de l’empreinte carbone,
+du coût financier par partition,
+de la volumétrie des transferts de projets d’une partition à une autre lors de l’attribution,
+des heures normalisées pour comparer les heures entre partition/machine/centre.
+Calcul des émissions de Gaz à Effet de Serre
+Les chiffres servant à calculer l'empreinte carbone des projets sont issus du calcul des empreintes des calculateurs de GENCI par type d'architecture (CPU ou GPU) avec la méthode du collectif Labos 1point5 moyennées et pondérées en fonction des puissances relatives de chaque partition des calculateurs de GENCI. Par conséquent, pour une même puissance consommée et pour une architecture particulière, accélérée par exemple, le bilan Equivalent CO₂ sera le même quel que soit le GPU utilisé (V100, A100, MI250x et suivant).
+Le périmètre du calcul est le même pour les 3 centres, c'est-à-dire : les équipements informatiques (calcul, stockage temporaire, réseau, etc.), leur système d’alimentation et de refroidissement. Pour aucun des 3 centres, la construction et l’entretien du bâtiment ainsi que l’activité du personnel (transports) ne sont pris en compte.
+Voici les valeurs d'émission de CO2 par architecture:
+Architecture Emissions
+CPU g EqCO 2 /heure/coeur
+GPU g EqCO 2 /heure/GPU
+L'environnement EuroHPC
+[image: /documentation/images/3/3f/Eurohpc_logo.png]
+En 2018, la Commission européenne a mis en place une agence européenne de moyens consacrée au calcul intensif, à l'IA et au calcul quantique, dénommée EuroHPC Joint Undertaking , qui a notamment lancé les programmes d'acquisition de 3 machines pré-exascale et de 2 machines exascale.
+Note
+Si les ressources de GENCI ne suffisent plus, ou que celles demandées par un projet grèvent significativement l’exploitation des centres nationaux, le porteur du projet est encouragé à utiliser l’infrastructure européenne EuroHPC ( https://eurohpc-ju.europa.eu/ ), plus particulièrement si ses besoins en ressources sont au-delà de 50 Mh-cœur CPU ou 500 kh GPU.
+Les calculateurs Européens d'EuroHPC
+EuroHPC met à disposition de la recherche européenne, académique, publique ou privée, neuf supercalculateurs situés dans toute l'Europe.
+Les types de processeurs de chacun des supercalculateurs sont résumés ci-dessous:
+Nom du Supercalculateur CENTRE/PAYS CONSTRUCTEUR/INTEGRATION PROCESSEURS CPU PROCESSEURS GPU
+LUMI IT Center for Science (CSC) / Finlande Cray EX AMD MILAN AMD MI250X
+Leonardo CINECA / Italie ATOS BullSequana XH2000 Intel Ice-Lake / Sapphire Rapids Nvidia A100
+MareNostrum 5 Barcelona Supercomputing Center / Espagne ATOS BullSequana XH3000 / Lenovo ThinkSystem Intel Sapphire Rapids/ Intel Emeralds Rapids/ Nvidia Grace Superchip Nvidia H100
+Meluxina LuxProvide / Luxembourg ATOS BullSequana XH2000 AMD ROME Nvidia A100
+Karolina IT4Innovations National Supercomputing Center / Tchéquie HPE Apollo 2000Gen10 Plus and HPE Apollo 6500 AMD ROME Nvidia A100
+Discoverer Sofia Tech Park / Bulgarie ATOS BullSequana XH2000 AMD ROME ---- NON ----
+Vega IZUM / Slovénie ATOS BullSequana XH2000 AMD ROME Nvidia A100
+Deucalion MACC / Portugal Fujitsu PRIMEHPC ARM / ATOS BULL SEQUANA A164FX (ARM) / AMD ROME Nvidia A100
+Jupiter Jülich Supercomputing centre / Allemagne EVIDEN BullSequana XH3000 SiPearl Rhea1 Nvidia GH200
+Le consortium Jules Verne, piloté par la France, a été retenu par EuroHPC pour accueillir au TGCC la 2 e machine exascale européenne, qui remplacera a machine Joliot-Curie et sera nommé Alice Recoque en hommage à l'ingénieure française pionnière de l'informatique.
+En plus de ces calculateurs traditionnels, des calculateurs quantiques sont mis à disposition pour les chercheurs européens par EuroHPC. La liste des calculateurs quantiques ainsi que des différents type d'accès est disponible ici
+Les types d'allocation sur EuroHPC
+Important
+L'agence EuroHPC offre plusieurs types d'alllocation aux calculateurs en fonction du montant d'heures souhaité et de l'architecture de la machine cible. Attention, les volumétries indiquées le sont en 'heures-nœud', vous devez donc les adapter selon le calculateur d'EuroHPC choisi.
+Les Benchmark access :
+Les allocations se font tous les mois, pour une durée de trois mois maximum.
+La volumétrie minimum d'heures demandées est de 2 kh heures-nœuds CPU et de 200 h à 3,5 kh-nœuds GPU suivant la partition ciblée.
+Les Development access :
+Les allocations se font tous les mois, pour une durée d'un an.
+La volumétrie minimum d'heures demandées est de 3 à 4.5 kh-nœuds CPU et de 400h à 4,5kh-nœuds GPU suivant la partition ciblée
+Les AI and Data-Intensive Applications Access :
+Les allocations se font 2 fois par an (date limite autour d'avril et juin), pour une durée d'un an.
+La volumétrie minimum d'heures demandée est de 7.1 à 50 kh-nœuds suivant la partition ciblée, uniquement sur les partitions accélérées.
+Les Regular access :
+Les allocations se font tous les 6 mois (date limite autour de mars et septembre), pour une durée d'un an.
+La volumétrie minimum d'heures demandées est de 32 à 80 kh-nœuds CPU et de 15 à 88 kh-nœuds GPU suivant la partition ciblée.
+Les Extreme scale access :
+Les allocations se font tous les 6 mois (date limite autour d'avril et octobre), pour une durée d'un an.
+La volumétrie minimum d'heures demandées est de 120 à 240 kh-nœuds CPU et de 165 à 245 kh-nœuds GPU suivant la partition ciblée.
+Le support d'applications européen : EPICURE
+Le 1er février 2024, EuroHPC JU a lancé le nouveau projet EPICURE . Ce projet vise à améliorer les services d'assistance aux utilisateurs pour les candidats retenus dans le cadre d'allocations d'heures sur les calculateurs d'EuroHPC.
+Ce projet propose une assistance aux utilisateurs en établissant et en exploitant un service européen de support aux applications HPC, partagé par plusieurs centres mais coordonné par le CSC - IT center for Science situé en Finlande. Ce service a pour but d'encourager la meilleure utilisation possible des supercalculateurs par les chercheurs européens.
+Tous les centres européens, dont le CINES, participant à l'initiative sont répertoriés ici .
+Récupérée de " https://www.edari.fr/documentation/index.php?title=Documentation_complète&oldid=1920 "

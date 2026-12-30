@@ -1,0 +1,37 @@
+News and Articles Finnish LUMI Extreme Scale Access call 2027 open
+Finnish LUMI Extreme Scale Access call 2027 open
+14.12.2026
+[image: Open call for Finnish researchers /wp-content/uploads/2026/01/LUMI_TW_LI_1200-x-630_FINLANDTwitter_1200X630_maat-1024x538-1.jpg]
+The call for proposals for Finnish LUMI Extreme Scale Access projects for 2027 is open. The call will close on 17 January 2027.
+This call for proposals is aimed for high-impact, high-gain innovative research, open to all fields of science that benefit from extremely large allocations in terms of compute time (GPU or CPU) and data storage resources. The call for the Finland’s LUMI Extreme Scale Access projects is organized by CSC – IT Center for Science, and it is open for researchers in Finnish higher education, research institutions and private enterprises. The results and generated IP should be open i.e. lead to journal articles, theses, and/or open datasets.
+The duration of the granted projects is 12 months. You can find more information on different LUMI access modes on the LUMI website . Other Finnish LUMI access modes can be applied at MyCSC and resources open to all Europeans at the EuroHPC JU website .
+In the proposal, applicants need to:
+Justify that the research requires the use of extremely large allocations to reach the objectives.
+Demonstrate the technical readiness of the method, used software and tools on LUMI-G or LUMI-C by providing benchmarks on LUMI. The group can get a Benchmark Access project for collecting the demonstration. See research.csc.fi/lumi-access .
+Provide a project plan, with a schedule and clear milestones of the expected resource consumption during the lifetime of the project.
+The proposals will go through technical and scientific evaluations. Proposals will be scientifically assessed by an international panel of research team leaders from a variety of disciplines.
+The overall selection criteria are:
+technical readiness
+scientific excellence of the research
+international and national collaboration with academia and/or industry is of added value.
+The proposal should specify the needed GPU hours, CPU core-hours, and storage (TiB) hours. The projects can receive up to 2 million GPU-hours and/or up to 50 million CPU-core hours. For smaller projects (under 0.5 million GPU hours or 10 million CPU hours) the continuous Regular Access mechanism is recommended for its more light-weight application process.
+This call will in total allocate 8.7 million GPU hours, 100 million CPU-core-hours, and 76 million storage hours . The projects are allocated in the ranking order of their total evaluation score. If all requested resources cannot be granted, the remaining projects will enter a waiting list, which will be used to allocate resources later in the year should more come allocatable. CSC reserves the right of granting projects with different amounts than those requested.
+The projects should aim to start in April 2027. The selected projects can be implemented as one or more computing projects, according to the wishes of the applying consortium. Note that the granted resources are an upper limit for the use of the system, but it is not guaranteed that the project will be able to use all their allocated capacity before their end e.g. due to service breaks or queuing. The projects should do their resource estimations carefully, also accounting for the queuing times in the system. Note also that (at minimum) linear usage over time is expected and the cut policy applies (at least 40% used at month 6).
+We plan to open another and final Finnish LUMI Extreme Scale call in autumn 2027.
+The call is open until 17 January 2027 , 23:59 EET. Apply via this form . You can save and edit your proposal until you decide to send it.
+Note, that a maintenance break on LUMI has been scheduled for January. If you have questions, please contact servicedesk@csc.fi
+See also the Get Started section for further information about how to apply for LUMI’s resources.
+In Focus
+28.5.2025
+LUMI AI Factory
+Latest news and articles
+21.12.2026
+LUMI-AI data center on track for production
+17.12.2026
+Turning manufacturing know-how into AI, powered by LUMI
+15.12.2026
+Connect your AI agent to LUMI from your own machine
+14.12.2026
+Wrapping up LUMI’s 2026: user satisfaction remains high as the community continues to grow
+10.12.2026
+Largest Baltic Sea ice extent in a decade provides a valuable test case for TerraDT

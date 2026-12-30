@@ -1,9 +1,9 @@
-# Every route to public GPU compute in Europe.
+# Routes to public GPU compute in Europe: EuroHPC calls, national AI Factories, national schemes.
 # Source of truth for the README table and the cut-off calendar: edit here, then run `python -m eugpu build`.
 # Rules: copy facts from the official page in `url`; never guess dates; set `verified` when you check a row.
-# National schemes checked so far: Italy (IT4LIA, ISCRA), Portugal (InovIA). Other countries: not yet covered.
+# National schemes: only those confirmed on an official page. Known gaps are listed in the README.
 # EuroHPC call pages list "31 Dec 2033" as a formal end of call; it is not a real cut-off and is left out.
-last_reviewed: 2026-12-09
+last_reviewed: 2026-12-30
 routes:
   # --- EuroHPC AI Factories: AI for Industrial Innovation -----------------------------------
   - id: eurohpc-aif-playground
@@ -71,7 +71,7 @@ routes:
     cutoffs: [2026-02-27, 2026-04-30, 2026-06-30, 2026-09-01, 2026-10-30, 2026-12-11]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en
-    verified: 2026-12-11
+    verified: 2026-12-30
 
   - id: eurohpc-development
     name: EuroHPC Development Access
@@ -89,7 +89,7 @@ routes:
               2026-09-01, 2026-10-01, 2026-11-01, 2026-12-01]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en
-    verified: 2026-12-11
+    verified: 2026-12-30
 
   - id: eurohpc-benchmark
     name: EuroHPC Benchmark Access
@@ -107,7 +107,7 @@ routes:
               2026-08-01, 2026-09-01, 2026-10-01, 2026-11-01, 2026-12-01]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en
-    verified: 2026-12-11
+    verified: 2026-12-30
 
   - id: eurohpc-regular
     name: EuroHPC Regular Access
@@ -124,7 +124,7 @@ routes:
     cutoffs: [2026-03-30, 2026-09-04]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-regular-access-mode_en
-    verified: 2026-12-11
+    verified: 2026-12-30
 
   - id: eurohpc-extreme-scale
     name: EuroHPC Extreme Scale Access
@@ -141,7 +141,7 @@ routes:
     cutoffs: [2026-05-04, 2026-10-26]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-extreme-scale-access-mode_en
-    verified: 2026-12-11
+    verified: 2026-12-30
 
   # --- National schemes -------------------------------------------------------------------------
   - id: it-it4lia
@@ -181,7 +181,7 @@ routes:
     cutoff_time: "23:59 (time zone not stated)"
     machines: [Leonardo, Galileo100]
     url: https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: it-iscra-class-c
     name: ISCRA Class C (monthly)
@@ -200,7 +200,7 @@ routes:
               2027-09-15, 2027-10-15, 2027-11-15]
     machines: [Leonardo, Galileo100]
     url: https://www.hpc.cineca.it/hpc-access/access-cineca-resources/iscra-projects/iscra-call-calendar/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: pt-inovia
     name: InovIA vouchers
@@ -231,9 +231,9 @@ routes:
     time_to_access: "from days (Playground) to about 4 weeks (AI for Science)"
     cost: free
     status: open
-    status_note: "online form, then onboarding; AI:AT follows up after two weeks"
+    status_note: "online form, then onboarding; AI:AT follows up after two weeks; EuroHPC has closed Large Scale to new applications"
     url: https://ai-at.eu/en/services/exclusive-access-to-the-european-hpc-infrastructure/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: de-jaif
     name: JUPITER AI Factory (JAIF) one-stop shop
@@ -248,7 +248,7 @@ routes:
     status_note: "request through the contact form; no call dates"
     machines: [JUPITER]
     url: https://jaif.ai/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: de-hammerhai
     name: HammerHAI access
@@ -264,7 +264,7 @@ routes:
     status: open
     status_note: "request by email; the site says the process may change"
     url: https://www.hammerhai.eu/get-started/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: es-bsc-aif
     name: BSC AI Factory One-Stop Shop
@@ -276,10 +276,10 @@ routes:
     duration: "not stated"
     cost: free
     status: open
-    status_note: "pilot requests through the contact form"
+    status_note: "pilot requests through the contact form; free GPU access for startups and SMEs goes through the EuroHPC AI Factories calls"
     machines: [MareNostrum 5]
     url: https://bsc-aifactory.eu/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: fi-lumi-aif
     name: LUMI AI Factory national access
@@ -294,7 +294,7 @@ routes:
     status_note: "contact form; customers from other countries are sent to the EuroHPC calls"
     machines: [LUMI]
     url: https://lumi-ai-factory.eu/pricing-and-eligibility/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: fr-genci-dynamic
     name: GENCI Dynamic Access (eDARI)
@@ -313,7 +313,7 @@ routes:
     # https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te (Calendrier des Allocations Dynamiques)
     machines: [Jean Zay, Adastra, Joliot Curie, Dalia]
     url: https://www.edari.fr/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: fr-genci-regular
     name: GENCI Regular Access (eDARI)
@@ -327,12 +327,13 @@ routes:
     cost: free-for-open-research
     status: open
     status_note: "applications all year, evaluated twice a year; this round is allocation A22"
+    # Average size, May and November starts, one year: https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te
     # "Clôture de l'appel pour les demandes Accès Réguliers (AR) le 08/02/2027 à 09h00"
     cutoffs: [2027-02-08]
     cutoff_time: "09:00 (time zone not stated)"
     machines: [Jean Zay, Adastra, Joliot Curie, Dalia]
     url: https://www.edari.fr/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: lu-laif
     name: Luxembourg AI Factory
@@ -347,7 +348,7 @@ routes:
     status_note: "contact form; businesses can use the existing MeluXina now, MeluXina-AI is 'scheduled to go live in 2026'"
     machines: [MeluXina, MeluXina-AI]
     url: https://aifactory.lu/about/meluxina-ai
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: pl-piast
     name: PIAST-AI Factory
@@ -361,7 +362,7 @@ routes:
     status: open
     status_note: "contact PCSS; starts with a workshop and a proof of concept"
     url: https://www.psnc.pl/piast-ai/business/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: se-sweden-aif
     name: Sweden AI Factory application support
@@ -377,7 +378,7 @@ routes:
     status: open
     status_note: "advice and onboarding through the contact form; no own allocation"
     url: https://swedenaifactory.se/all-services/access-to-compute-resources/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   # ---- AI Factories without a way to apply yet (EuroHPC pages, 2026-12-10) ----
 
@@ -393,7 +394,7 @@ routes:
     status_note: "EuroHPC lists the service start as 'NA'; access to Discoverer++ once fully operational"
     machines: [Discoverer++]
     url: https://eurohpc-ju.europa.eu/ai-factories/bulgaria_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: cz-czai
     name: Czech AI Factory (CZAI)
@@ -408,7 +409,7 @@ routes:
     status_note: "no way to apply yet; will be linked to the new KarolAIna supercomputer"
     machines: [KarolAIna]
     url: https://eurohpc-ju.europa.eu/czechia_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: es-1healthai
     name: 1HealthAI Factory
@@ -421,20 +422,21 @@ routes:
     status: upcoming
     status_note: "no way to apply yet; focus on human, animal and environmental health"
     url: https://eurohpc-ju.europa.eu/spain-1health-ai_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: gr-pharos
     name: Pharos AI Factory
     provider: Pharos AI Factory (GRNET)
     scope: GR
-    audience: []
-    gpu_hours: "not published yet"
-    duration: "not published yet"
+    audience: [startup, sme, industry, academia, public]
+    eligibility: "Startups, corporates and SMEs, research and academia, public sector; Pharos assesses each request"
+    gpu_hours: "not stated"
+    duration: "not stated"
     cost: not-stated
-    status: upcoming
-    status_note: "EuroHPC lists the service start as 'NA'; no compute call on the factory's home page"
-    url: https://pharos-aifactory.eu/
-    verified: 2026-12-10
+    status: open
+    status_note: "request through the online form; no call dates; EuroHPC still lists the service start as 'NA'"
+    url: https://pharosfactory.ai/
+    verified: 2026-12-30
 
   - id: lt-litai
     name: LitAI Factory
@@ -447,7 +449,7 @@ routes:
     status: upcoming
     status_note: "no way to apply yet; to be hosted at the LRTC VDC3 data centre in Vilnius"
     url: https://eurohpc-ju.europa.eu/lithuania_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: nl-nlaif
     name: Dutch AI Factory (NLAIF)
@@ -460,7 +462,7 @@ routes:
     status: upcoming
     status_note: "no way to apply yet; the consortium 'would host' a new AI-optimised supercomputer"
     url: https://eurohpc-ju.europa.eu/netherlands_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: pl-gaia
     name: Gaia AI Factory
@@ -474,7 +476,7 @@ routes:
     status: upcoming
     status_note: "EuroHPC lists the service start as 'To be confirmed soon'"
     url: https://gaia.plgrid.pl/en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: ro-roaif
     name: RO AI Factory
@@ -487,7 +489,7 @@ routes:
     status: upcoming
     status_note: "no way to apply yet; plans to acquire an AI-optimised supercomputer"
     url: https://eurohpc-ju.europa.eu/romania_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: si-slaif
     name: Slovenian AI Factory (SLAIF)
@@ -500,4 +502,1099 @@ routes:
     status: upcoming
     status_note: "EuroHPC lists the service start as 'NA'; new supercomputer near Maribor"
     url: https://eurohpc-ju.europa.eu/ai-factories/slovenia_en
-    verified: 2026-12-10
+    verified: 2026-12-30
+
+  # ===== National schemes, by country (added 2026-12-30) =====
+
+  # --- Austria ---
+  - id: at-asc-projects
+    name: "ASC projects for partner institutions"
+    provider: "Austrian Scientific Computing (ASC)"
+    scope: AT
+    audience: [academia]
+    eligibility: "Scientific staff of ASC partner universities; staff of some other Austrian institutions apply through their institution's collective project"
+    gpu_hours: "not stated"
+    duration: "up to 1 year"
+    cost: free
+    status: open
+    status_note: "peer-reviewed project application; no deadlines on the page"
+    machines: ["MUSICA (NVIDIA H100)"]
+    url: https://asc.ac.at/access/
+    verified: 2026-12-30
+
+  - id: at-asc-pay-per-use
+    name: "ASC pay-per-use access"
+    provider: "Austrian Scientific Computing (ASC)"
+    scope: AT
+    audience: [startup, sme, industry, academia, public]
+    eligibility: "Companies, and academic, research and public institutions that are not ASC partners"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: paid
+    status: open
+    status_note: "ask support@asc.ac.at; startups, SMEs and public administration can ask info@advanced-computing.at for a free proof-of-concept test"
+    machines: ["MUSICA (NVIDIA H100)"]
+    url: https://asc.ac.at/access/
+    verified: 2026-12-30
+
+  - id: at-aureleo-booster
+    name: "AURELEO Booster (Austrian share of LEONARDO)"
+    provider: "Austrian Scientific Computing (ASC)"
+    scope: AT
+    audience: [academia]
+    eligibility: "Researchers at Austrian academic or research institutions who hold a funded, peer-reviewed project"
+    gpu_hours: "not stated"
+    duration: "1 year (29 June 2027 - 29 June 2028)"
+    time_to_access: "projects start 29 June 2027"
+    cost: not-stated
+    status: upcoming
+    status_note: "call opens at the beginning of May 2027"
+    cutoffs: [2027-05-23]
+    machines: ["Leonardo Booster (NVIDIA Ampere)"]
+    url: https://asc.ac.at/access/aureleo-austrian-users-at-leonardo-supercomputer
+    verified: 2026-12-30
+
+  # --- Belgium ---
+  - id: be-vsc-tier1
+    name: "VSC Tier-1 Compute projects"
+    provider: "Flemish Supercomputer Centre (VSC)"
+    scope: BE
+    audience: [academia]
+    eligibility: "Researchers at universities, Flemish strategic research centres (SOCs) and Flemish public knowledge institutions"
+    gpu_hours: "1,000 to 40,000 GPU hours"
+    duration: "8 months"
+    cost: free
+    status: open
+    status_note: "submit any time through EasyChair; reviewed after each cut-off; Hortense is being phased out"
+    cutoffs: [2027-02-08, 2027-06-07, 2027-10-05]
+    machines: ["sofia (NVIDIA H200)", "Hortense (NVIDIA A100)"]
+    url: https://www.vscentrum.be/tier-1
+    verified: 2026-12-30
+
+  - id: be-vsc-tier1-starting
+    name: "VSC Tier-1 Starting Grant"
+    provider: "Flemish Supercomputer Centre (VSC)"
+    scope: BE
+    audience: [academia]
+    eligibility: "Researchers at universities, Flemish strategic research centres (SOCs) and Flemish public knowledge institutions"
+    gpu_hours: "up to 1,000 GPU hours"
+    duration: "8 months"
+    cost: free
+    status: continuous
+    status_note: "short application form by email; meant to prepare a regular project"
+    machines: ["sofia (NVIDIA H200)", "Hortense (NVIDIA A100)"]
+    url: https://www.vscentrum.be/tier-1
+    verified: 2026-12-30
+
+  - id: be-lumi-share
+    name: "LUMI Belgian share"
+    provider: "EuroCC Belgium / LUMI-BE"
+    scope: BE
+    audience: [industry, academia]
+    eligibility: "Academic users at Belgian institutions and industry users from organisations located in Belgium"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: not-stated
+    status: open
+    status_note: "last rounds: 15 February 2027 for the Belgian track, 5 April 2027 for development projects (reviewed monthly); free for companies only if results are open and published"
+    cutoffs: [2027-02-15, 2027-04-05]
+    cutoff_time: "23:59 CET (15 February)"
+    machines: ["LUMI-G (AMD MI250X)"]
+    url: https://www.enccb.be/GettingAccess
+    verified: 2026-12-30
+
+  # --- Croatia ---
+  - id: hr-srce-supek
+    name: "SRCE Advanced Computing (Supek and Vrančić)"
+    provider: "SRCE, University of Zagreb University Computing Centre"
+    scope: HR
+    audience: [academia]
+    eligibility: "Competitively funded public research projects registered in CroRIS with a Croatian public university or institute as partner; also theses and teaching at those institutions"
+    gpu_hours: "not stated"
+    duration: "length of the research project, thesis or course"
+    time_to_access: "decision within 5 working days"
+    cost: free
+    status: open
+    status_note: "web application at computing.srce.hr, Croatian AAI login needed"
+    machines: [Supek, Vrančić]
+    url: https://www.srce.unizg.hr/en/advanced-computing
+    verified: 2026-12-30
+
+  # --- Cyprus ---
+  - id: cy-cyi-hpcf
+    name: "Aphroditi national HPC-AI facility access"
+    provider: "The Cyprus Institute"
+    scope: CY
+    audience: [academia, public, sme, industry]
+    eligibility: "R&D and innovation projects from academia, research organisations, public bodies and SMEs in the national research and innovation community; large companies and commercial use pay"
+    gpu_hours: "fast track up to 3,000 B200 or 11,000 RTX GPU hours; medium up to 10,000 or 25,000; larger case by case"
+    duration: "3 months, renewable"
+    time_to_access: "fast track 2 to 3 working days, medium 1 week"
+    cost: free
+    status: continuous
+    status_note: "rolling; request an account in the HPC ticketing system, then apply in ColdFront; free for R&D, paid for commercial use"
+    machines: [Aphroditi]
+    url: https://hpcf.cyi.ac.cy/access_policy.html
+    verified: 2026-12-30
+
+  # --- Czechia ---
+  - id: cz-it4i-open-access
+    name: "IT4Innovations Open Access Grant Competition"
+    provider: "IT4Innovations"
+    scope: CZ
+    audience: [academia]
+    eligibility: "Employees of a Czech research organisation; new applicants need one completed Fast Track project first"
+    gpu_hours: "up to 10 300 Karolina GPU node-hours and 15 500 LUMI-G node-hours per request"
+    duration: "12 months (24 or 36 for multi-year projects)"
+    time_to_access: "decision within 55 days of the cut-off"
+    cost: not-stated
+    status: upcoming
+    status_note: "three rounds a year (February, June, October); the last closed on 24 November 2026, the next is announced in February 2027; hour limits are those of the last round"
+    machines: [Karolina, LUMI]
+    url: https://www.it4i.cz/en/for-users/open-access-competition
+    verified: 2026-12-30
+
+  - id: cz-it4i-fast-track
+    name: "IT4Innovations Fast Track Access"
+    provider: "IT4Innovations"
+    scope: CZ
+    audience: [academia]
+    eligibility: "Employees of a Czech research organisation"
+    gpu_hours: "not stated"
+    duration: "max. 4 months"
+    time_to_access: "decision within 7 working days"
+    cost: not-stated
+    status: continuous
+    status_note: "submit the form via the web portal at any time; meant for tests and as preparation for the Open Access competition"
+    machines: [Karolina]
+    url: https://www.it4i.cz/en/for-users
+    verified: 2026-12-30
+
+  - id: cz-metacentrum
+    name: "MetaCentrum (e-INFRA CZ)"
+    provider: "CESNET (e-INFRA CZ)"
+    scope: CZ
+    audience: [academia]
+    eligibility: "Employees and students of Czech academic and research institutions; others through a sponsored account in a joint non-commercial project with a Czech group"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: free
+    status: open
+    status_note: "register online for an account; no call and no GPU quota given; yearly report asked"
+    machines: ["MetaCentrum GPU clusters (NVIDIA H100, A100, L40)"]
+    url: https://metavo.metacentrum.cz/en/application/index.html
+    verified: 2026-12-30
+
+  # --- Denmark ---
+  - id: dk-deic-national
+    name: "DeiC national HPC call"
+    provider: "DeiC"
+    scope: DK
+    audience: [academia]
+    eligibility: "Scientific staff and students at the eight Danish universities; companies only as co-applicants in a university project."
+    gpu_hours: "at least 5,000 GPU hours (or 100,000 CPU core hours)"
+    duration: "1 year"
+    cost: not-stated
+    status: closed
+    status_note: "Two calls a year. The H1-2027 call closed on 1 September 2026; no H2-2027 dates published yet."
+    machines: ["LUMI-G (Danish share)", "DeiC Interactive HPC (GPU)"]
+    url: https://www.deic.dk/en/supercomputing/Apply-for-HPC-resources
+    verified: 2026-12-30
+
+  - id: dk-deic-sandbox
+    name: "DeiC HPC Sandbox"
+    provider: "DeiC"
+    scope: DK
+    audience: [academia]
+    eligibility: "Everyone affiliated with a Danish university, for tests, student projects and short projects."
+    gpu_hours: "not stated"
+    duration: "not stated"
+    time_to_access: "often processed week to week"
+    cost: not-stated
+    status: continuous
+    status_note: "Apply any time with the form in the DeiC Helpdesk (up to 750 characters). 5% of every national facility is set aside for it."
+    machines: ["LUMI-G (Danish share)", "DeiC Interactive HPC (GPU)"]
+    url: https://www.deic.dk/en/supercomputing-hpc/computing-power-through-deic/hpc-sandbox
+    verified: 2026-12-30
+
+  # --- Estonia ---
+  - id: ee-etais
+    name: "ETAIS (Estonian Scientific Computing Infrastructure)"
+    provider: "ETAIS"
+    scope: EE
+    audience: [academia, industry, sme, public]
+    eligibility: "Research groups and companies in Estonia, from the public and private sector."
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: paid
+    status: open
+    status_note: "Order through the self-service portal minu.etais.ee or ask etais@etais.ee for a quote; no deadlines given. University of Tartu GPUs from €0.5 per GPU hour; B200 only for the public sector and universities."
+    machines: ["Rocket, University of Tartu (NVIDIA A100, L40S, H200, B200)", "LUMI (Estonian share)"]
+    url: https://etais.ee/en/
+    verified: 2026-12-30
+
+  # --- Finland ---
+  - id: fi-lumi-extreme-scale
+    name: "Finnish LUMI Extreme Scale Access 2027"
+    provider: "CSC"
+    scope: FI
+    audience: [academia, industry]
+    eligibility: "Researchers in Finnish higher education, research institutions and private companies; results should be open."
+    gpu_hours: "up to 2 million GPU-hours"
+    duration: "12 months"
+    cost: free-for-open-research
+    status: open
+    status_note: "Apply with the online form by 17 January 2027; projects should start in April 2027. A final call is planned for autumn 2027. Finnish LUMI services are free for academic research; the call page gives no price for companies."
+    cutoffs: [2027-01-17]
+    cutoff_time: "23:59 EET"
+    machines: [LUMI-G]
+    url: https://lumi-supercomputer.eu/finnish-lumi-extreme-scale-access-call-2027/
+    verified: 2026-12-30
+
+  - id: fi-csc-lumi
+    name: "Finnish LUMI share: Development, Benchmark and Regular Access"
+    provider: "CSC"
+    scope: FI
+    audience: [academia, industry]
+    eligibility: "Members of Finnish universities and state research institutes; companies buy access through LUMI Commercial Access."
+    gpu_hours: "Development and Benchmark 5,000; Regular 100,000 GPU-h"
+    duration: "12 months (Benchmark 3 months)"
+    time_to_access: "1-4 weekdays (Development, Benchmark); 1-2 weeks (Regular)"
+    cost: free-for-open-research
+    status: continuous
+    status_note: "Apply in MyCSC; new LUMI users start with Development Access. Free for academic research; commercial users pay and contact the CSC Service Desk."
+    machines: [LUMI-G]
+    url: https://research.csc.fi/lumi-access
+    verified: 2026-12-30
+
+  - id: fi-csc-roihu
+    name: "CSC Roihu (national supercomputer)"
+    provider: "CSC"
+    scope: FI
+    audience: [academia, industry]
+    eligibility: "Users with a CSC project for research or education; companies contact the CSC Service Desk."
+    gpu_hours: "GPU billing units; size not stated"
+    duration: "up to 1 year of usage per application"
+    time_to_access: "small requests immediately; others from 1-4 weekdays"
+    cost: free-for-open-research
+    status: open
+    status_note: "Create a CSC project in MyCSC and apply for GPU billing units. Free use requires published results; commercial users pay."
+    machines: ["Roihu (528 Nvidia GH200)"]
+    url: https://research.csc.fi/service/roihu/
+    verified: 2026-12-30
+
+  - id: fi-lumi-accelerator
+    name: "LUMI Accelerator Programme"
+    provider: "LUMI AI Factory and 28DIGITAL"
+    scope: FI
+    audience: [startup, sme]
+    eligibility: "AI startups and SMEs registered no more than 3 years before the deadline in Belgium, Czechia, Denmark, Estonia, Finland, Iceland, Latvia, Norway, Poland or Switzerland"
+    gpu_hours: "up to 5,000 GPU-hours"
+    duration: "12 weeks from 15 February 2027"
+    time_to_access: "decision on 1 February 2027"
+    cost: free
+    status: open
+    status_note: "10 companies selected; no equity taken; online, with an in-person Demo Day in Espoo; apply via F6S"
+    cutoffs: [2027-01-11]
+    cutoff_time: "17:00 CET"
+    machines: [LUMI]
+    url: https://lumi-ai-factory.eu/accelerator-program/
+    verified: 2026-12-30
+
+  # --- France ---
+  - id: fr-genci-strategic
+    name: "GENCI Strategic Access (Allocations Stratégiques)"
+    provider: "GENCI (France)"
+    scope: FR
+    audience: [academia, industry]
+    eligibility: "French companies and academic labs with a project of strategic interest; academic cooperation or open-sourcing weighs strongly"
+    gpu_hours: "128 to 1,024 H100 GPUs (not stated in hours)"
+    duration: "up to 6 months (1,024 GPUs: 1-2 months)"
+    time_to_access: "5 weeks"
+    cost: not-stated
+    status: continuous
+    status_note: "apply on eDARI all year; needs an earlier Dynamic or Regular Access project and an interministerial decision; only a few projects a year"
+    machines: ["Jean Zay (NVIDIA H100)"]
+    url: https://www.edari.fr/documentation/index.php/Documentation_compl%C3%A8te
+    verified: 2026-12-30
+
+  # --- Germany ---
+  - id: de-nhr-normal
+    name: "NHR Normal Project"
+    provider: "NHR Alliance (Germany)"
+    scope: DE
+    audience: [academia]
+    eligibility: "Principal investigator with a doctorate at a German university (including FH/HAW)"
+    gpu_hours: "about 100,000 GPU hours (guideline, varies by centre)"
+    duration: "1 year by default"
+    time_to_access: "3-5 days for a first contingent, 2-6 weeks for full approval"
+    cost: free
+    status: continuous
+    status_note: "apply any time through NHR JARDS (NHR@Göttingen and NHR@ZIB use the quarterly dates); smaller Starter and Test projects also any time"
+    machines: ["NHR centre clusters (e.g. NHR@FAU: NVIDIA A100, H100)"]
+    url: https://www.nhr-verein.de/access-support/hpc-access
+    verified: 2026-12-30
+
+  - id: de-nhr-large
+    name: "NHR Large Project"
+    provider: "NHR Alliance (Germany)"
+    scope: DE
+    audience: [academia]
+    eligibility: "Principal investigator with a doctorate at a German university (including FH/HAW)"
+    gpu_hours: "about 500,000 GPU hours (guideline, varies by centre)"
+    duration: "1 year by default"
+    time_to_access: "3-5 days for a first contingent; full award at the quarterly meeting"
+    cost: free
+    status: open
+    status_note: "quarterly; projects start on the first day of the next quarter"
+    cutoffs: [2027-01-01, 2027-04-01, 2027-07-01, 2027-10-01]
+    machines: ["NHR centre clusters (e.g. NHR@FAU: NVIDIA A100, H100)"]
+    url: https://www.nhr-verein.de/access-support/hpc-access
+    verified: 2026-12-30
+
+  - id: de-gcs-large-scale
+    name: "GCS Large-Scale Projects"
+    provider: "Gauss Centre for Supercomputing (Germany)"
+    scope: DE
+    audience: [academia]
+    eligibility: "Researchers at German universities and publicly funded research institutions"
+    gpu_hours: "at least 140,000 GPU hours (SuperMUC-NG Phase 2) or 25,000 node-hours (Hunter, 4 APUs per node); JUPITER minimum is set in FLOP"
+    duration: "1 year (1 May 2027 - 30 April 2028)"
+    time_to_access: "allocation starts 1 May 2027"
+    cost: not-stated
+    status: upcoming
+    status_note: "call opens 11 January 2027, for the period 1 May 2027 to 30 April 2028; usually two calls a year"
+    cutoffs: [2027-02-15]
+    cutoff_time: "17:00 CET"
+    machines: ["JUPITER (NVIDIA GH200)", "Hunter (AMD MI300A)", "SuperMUC-NG Phase 2 (GPU)"]
+    url: https://www.gauss-centre.eu/for-users/hpc-access
+    verified: 2026-12-30
+
+  - id: de-gcs-regular
+    name: "GCS Regular Projects"
+    provider: "Gauss Centre for Supercomputing (Germany)"
+    scope: DE
+    audience: [academia]
+    eligibility: "Researchers at German universities and publicly funded research institutions"
+    gpu_hours: "below the large-scale minimum (140,000 GPU hours on SuperMUC-NG Phase 2; 25,000 node-hours on Hunter)"
+    duration: "not stated"
+    cost: not-stated
+    status: continuous
+    status_note: "any time for Hunter and SuperMUC-NG Phase 2; JUPITER only with the large-scale call (next 11 January - 15 February 2027)"
+    machines: ["JUPITER (NVIDIA GH200)", "Hunter (AMD MI300A)", "SuperMUC-NG Phase 2 (GPU)"]
+    url: https://www.gauss-centre.eu/for-users/hpc-access
+    verified: 2026-12-30
+
+  - id: de-kisski
+    name: "KISSKI compute access"
+    provider: "KISSKI AI service centre / GWDG (Germany)"
+    scope: DE
+    audience: [startup, sme, industry, academia]
+    eligibility: "Companies and researchers, mainly from sensitive and critical infrastructure such as health and energy"
+    gpu_hours: "up to 50,000 GPU hours per project"
+    duration: "up to 1 year, one extension possible"
+    time_to_access: "almost immediately below 25,000 GPU hours; longer above"
+    cost: free-for-open-research
+    status: continuous
+    status_note: "form behind the 'book' button on the KISSKI service page, needs an Academic Cloud account; free use is limited to non-commercial research in pilot projects"
+    machines: ["KISSKI GPU cluster (NVIDIA A100, H100, H200)"]
+    url: https://docs.hpc.gwdg.de/start_here/kisski_application_process/index.html
+    verified: 2026-12-30
+
+  # --- Greece ---
+  - id: gr-aris-production
+    name: "ARIS production projects (21st call)"
+    provider: "GRNET"
+    scope: GR
+    audience: [academia]
+    eligibility: "Principal investigator at a Greek academic or research institute; open research in any field"
+    gpu_hours: "up to 2.5 million core hours per project; the call has 1.5 million core hours on the GPU island in total"
+    duration: "12 months"
+    time_to_access: "access starts February 2027"
+    cost: not-stated
+    status: open
+    status_note: "21st call; proposals are peer reviewed"
+    cutoffs: [2027-01-04]
+    cutoff_time: "18:00 (time zone not stated)"
+    machines: [ARIS]
+    url: https://www.hpc.grnet.gr/en/21st-call-for-proposals-for-production-projects/
+    verified: 2026-12-30
+
+  - id: gr-aris-preparatory
+    name: "ARIS preparatory access"
+    provider: "GRNET"
+    scope: GR
+    audience: [academia]
+    eligibility: "Scientists and researchers at academic or research institutions in Greece"
+    gpu_hours: "up to 25,000 core hours on the GPU island"
+    duration: "Type A up to 2 months, Type B up to 4 months"
+    time_to_access: "result within 10 working days; start up to one month after evaluation"
+    cost: not-stated
+    status: continuous
+    status_note: "online form, no deadline"
+    machines: [ARIS]
+    url: https://www.hpc.grnet.gr/en/preparatory-access/
+    verified: 2026-12-30
+
+  # --- Hungary ---
+  - id: hu-komondor-research
+    name: "Komondor academic research projects"
+    provider: "DKF (Digital Government Development and Project Management Ltd.)"
+    scope: HU
+    audience: [academia]
+    eligibility: "Universities and research institutes in Hungary"
+    gpu_hours: "as specified in the proposal"
+    duration: "not stated"
+    time_to_access: "project starts about a month after the deadline"
+    cost: free
+    status: open
+    status_note: "quarterly deadlines; apply on the HPC Portal with an eduID login"
+    cutoffs: [2027-02-28, 2027-05-31, 2027-08-31]
+    machines: [Komondor]
+    url: https://docs.hpc.kifu.hu/calls/index.html
+    verified: 2026-12-30
+
+  - id: hu-komondor-preparatory
+    name: "Komondor preparatory and educational projects"
+    provider: "DKF (Digital Government Development and Project Management Ltd.)"
+    scope: HU
+    audience: [academia]
+    eligibility: "Universities and research institutes in Hungary"
+    gpu_hours: "62.5, 156.25 or 312.5 GPU-hours"
+    duration: "not stated"
+    time_to_access: "within 1 week"
+    cost: free
+    status: continuous
+    status_note: "three fixed packages; apply on the HPC Portal with an eduID login"
+    machines: [Komondor]
+    url: https://docs.hpc.kifu.hu/calls/index.html
+    verified: 2026-12-30
+
+  - id: hu-komondor-test-before-invest
+    name: "Komondor Test Before Invest (pilot access)"
+    provider: "DKF (Digital Government Development and Project Management Ltd.)"
+    scope: HU
+    audience: [industry, sme, public]
+    eligibility: "Industry, companies, SMEs and the public sector"
+    gpu_hours: "218.75 GPU-hours"
+    duration: "60 days"
+    time_to_access: "by agreement"
+    cost: not-stated
+    status: continuous
+    status_note: "on demand through the HPC Portal; described as a free trial, but listed at EUR 3600 for users without enough de minimis aid; larger production projects by agreement at EUR 1,115 per GPU-hour"
+    machines: [Komondor]
+    url: https://docs.hpc.kifu.hu/calls/index.html
+    verified: 2026-12-30
+
+  - id: hu-hun-ren-cloud
+    name: "HUN-REN Cloud GPU projects"
+    provider: "HUN-REN Cloud"
+    scope: HU
+    audience: [academia]
+    eligibility: "Hungarian research institutes and higher education, with an eduID login"
+    gpu_hours: "not stated"
+    duration: "3 months, or 1 year for service and umbrella projects"
+    cost: not-stated
+    status: open
+    status_note: "send the request form with the GPU form; when GPUs run short, requests wait for a quarterly review (March, June, September, December)"
+    machines: ["HUN-REN Cloud (NVIDIA V100, A100)"]
+    url: https://science-cloud.hu/en/gpu-eroforras-gazdalkodasi-szabalyzat
+    verified: 2026-12-30
+
+  # --- Iceland ---
+  - id: is-irei
+    name: "IREI HPC (Icelandic e-Research Infrastructure)"
+    provider: "IREI, University of Iceland"
+    scope: IS
+    audience: [academia, public]
+    eligibility: "Researchers at Icelandic universities and public research institutes, and independent researchers funded by public grants."
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: free
+    status: open
+    status_note: "Direct application through the service portal, with a project description, expected completion time and resources needed; no deadlines given."
+    machines: ["Elja (Nvidia A100)"]
+    url: https://irhpcwiki.hi.is/docs/intro
+    verified: 2026-12-30
+
+  # --- Ireland ---
+  - id: ie-ichec-class-c
+    name: "ICHEC National Service: Class C"
+    provider: "ICHEC (Ireland)"
+    scope: IE
+    audience: [academia]
+    eligibility: "Group leaders, professors, lecturers and postdocs"
+    gpu_hours: "up to 2,500 normalised node-hours (1 GPU node-hour counts as 3.37)"
+    duration: "3-6 months"
+    time_to_access: "review target 1 week"
+    cost: not-stated
+    status: continuous
+    status_note: "rolling call, meant for first access, porting and benchmarking"
+    machines: ["MeluXina (NVIDIA A100)"]
+    url: https://www.ichec.ie/node/171
+    verified: 2026-12-30
+
+  - id: ie-ichec-class-ab
+    name: "ICHEC National Service: Class A and B"
+    provider: "ICHEC (Ireland)"
+    scope: IE
+    audience: [academia]
+    eligibility: "Group leaders, professors and lecturers; postdocs for Class B only"
+    gpu_hours: "Class B up to 25,000, Class A up to 250,000 normalised node-hours (1 GPU node-hour counts as 3.37)"
+    duration: "Class B 12-18 months, Class A 18-24 months"
+    time_to_access: "April round: decision 14 May, start 21 May 2027"
+    cost: not-stated
+    status: open
+    status_note: "submit any time, decided per call; the 1 April 2027 round is for Class B only"
+    cutoffs: [2027-04-01]
+    machines: ["MeluXina (NVIDIA A100)"]
+    url: https://www.ichec.ie/node/171
+    verified: 2026-12-30
+
+  # --- Latvia ---
+  - id: lv-rtu-hpc
+    name: "RTU HPC Center / National Open HPC platform"
+    provider: "Riga Technical University HPC Center"
+    scope: LV
+    audience: [academia, sme]
+    eligibility: "Students, academic staff, researchers and SMEs, including users outside RTU; commercial use needs an agreement with the centre."
+    gpu_hours: "free trial for companies: 200 GPU hours; otherwise not stated"
+    duration: "not stated"
+    time_to_access: "usually 1 to 2 weeks for new users"
+    cost: paid
+    status: open
+    status_note: "Fill in the application form; no deadlines given. The national platform (RTU and University of Latvia services) is by invitation, requested from the RTU HPC Center."
+    machines: ["RTU HPC cluster (NVIDIA A100, L40S)"]
+    url: https://hpc.rtu.lv/hpc/hpc-services/using-hpc/?lang=en
+    verified: 2026-12-30
+
+  # --- Luxembourg ---
+  - id: lu-luxprovide-initiate
+    name: "LuxProvide INITIATE"
+    provider: "LuxProvide (Luxembourg)"
+    scope: LU
+    audience: [startup]
+    eligibility: "Startups founded within the last 5 years, also outside Luxembourg, with no earlier LuxProvide contract or credits"
+    gpu_hours: "not stated"
+    duration: "up to 6 months"
+    cost: free
+    status: open
+    status_note: "apply on the LuxProvide website; subject to hardware availability"
+    machines: ["MeluXina (NVIDIA A100)"]
+    url: https://www.luxprovide.lu/programs/
+    verified: 2026-12-30
+
+  - id: lu-luxprovide-cashback
+    name: "LuxProvide Cashback 80%"
+    provider: "LuxProvide / Ministry of the Economy (Luxembourg)"
+    scope: LU
+    audience: [startup, sme]
+    eligibility: "Startups and SMEs that first request innovation aid from the Luxembourg Ministry of the Economy"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: paid
+    status: open
+    status_note: "paid use with up to 80% back; a state aid request to the Ministry of the Economy must come first"
+    machines: ["MeluXina (NVIDIA A100)"]
+    url: https://www.luxprovide.lu/programs/
+    verified: 2026-12-30
+
+  # --- Netherlands ---
+  - id: nl-nwo-large
+    name: "NWO Computing Time: large requests"
+    provider: "NWO / SURF (Netherlands)"
+    scope: NL
+    audience: [academia]
+    eligibility: "Researchers with a tenured or tenure-track position at a Dutch research organisation listed by NWO"
+    gpu_hours: "more than 1,000,000 SBU on Snellius, or more than 14,000 GPU hours on LUMI"
+    duration: "up to 2 years (LUMI: up to 1 year)"
+    cost: not-stated
+    status: continuous
+    status_note: "submit any time until the 2027 call ends; the committee meets five times a year"
+    cutoff_time: "14:00 CET"
+    call_closes: 2027-12-30
+    machines: ["Snellius (GPU nodes)", "LUMI-G (AMD MI250X)"]
+    url: https://www.nwo.nl/en/calls/computing-time-on-national-computing-facilities
+    verified: 2026-12-30
+
+  - id: nl-surf-small
+    name: "Small Compute Applications (NWO)"
+    provider: "SURF / NWO (Netherlands)"
+    scope: NL
+    audience: [academia]
+    eligibility: "Researchers at listed Dutch research organisations; a temporary contract is enough if it covers the project"
+    gpu_hours: "up to 1,000,000 SBU on Snellius, or up to 14,000 GPU hours on LUMI"
+    duration: "up to 1 year"
+    time_to_access: "1-2 weeks"
+    cost: not-stated
+    status: continuous
+    status_note: "apply directly to SURF; one application per service per year"
+    machines: ["Snellius (GPU nodes)", "LUMI-G (AMD MI250X)"]
+    url: https://www.surf.nl/en/small-compute-applications-nwo
+    verified: 2026-12-30
+
+  # --- Norway ---
+  - id: no-sigma2-national
+    name: "Sigma2 national e-infrastructure call"
+    provider: "Sigma2"
+    scope: "NO"
+    audience: [academia, industry, public]
+    eligibility: "Researchers in Norway from academia, industry and public administration."
+    gpu_hours: "not stated"
+    duration: "6-month periods (1 April to 30 September, 1 October to 31 March)"
+    cost: paid
+    status: open
+    status_note: "Two calls a year; the last closed on 26 August 2026, the next is due in January 2027 for a 1 April start (deadline usually in February). Late applications are accepted at lower priority. Non-commercial projects pay from 5.6 NOK per GPU hour."
+    machines: ["Olivia (448 GPUs)", "LUMI (Norwegian share)"]
+    url: https://www.sigma2.no/apply-e-infrastructure-resources
+    verified: 2026-12-30
+
+  - id: no-sigma2-ssew
+    name: "Sigma2 Small Scale Exploratory Work (SSEW)"
+    provider: "Sigma2"
+    scope: "NO"
+    audience: [academia]
+    eligibility: "Students and researchers at Norwegian universities and research institutions, for testing only."
+    gpu_hours: "up to 150 GPU-hours on LUMI"
+    duration: "3 months"
+    cost: free
+    status: continuous
+    status_note: "Apply any time with the online form. Companies and public bodies are sent to the National Competence Centre for HPC."
+    machines: ["LUMI (Norwegian share)"]
+    url: https://www.sigma2.no/node/27
+    verified: 2026-12-30
+
+  # --- Poland ---
+  - id: pl-plgrid-grant
+    name: "PLGrid computing grants"
+    provider: "PLGrid (ACC Cyfronet AGH)"
+    scope: PL
+    audience: [academia]
+    eligibility: "Employees of Polish academic or scientific units and PhD students can create a grant; other uses are on commercial terms"
+    gpu_hours: "not stated"
+    duration: "not stated"
+    time_to_access: "no longer than 7 working days"
+    cost: free
+    status: open
+    status_note: "apply in the PLGrid Portal; no call dates given; a small pilot grant (1000 computing hours) is available within an hour; companies pay by price list"
+    machines: [Helios, Athena]
+    url: https://guide.plgrid.pl/en/portal-for-science/grants/plgrid
+    verified: 2026-12-30
+
+  - id: pl-lumi-regular
+    name: "LUMI grants for Polish scientists (regular)"
+    provider: "ACC Cyfronet AGH (PLGrid)"
+    scope: PL
+    audience: [academia]
+    eligibility: "Employees of Polish academic or scientific institutions with an active PLGrid affiliation"
+    gpu_hours: "up to 1 000 000 GPU-hours"
+    duration: "1 year"
+    cost: not-stated
+    status: closed
+    status_note: "call opens twice a year; PLL/2026/11 took applications until 28 September 2026 and the next call is not announced yet; apply in the PLGrid Portal"
+    machines: [LUMI]
+    url: https://guide.plgrid.pl/en/portal-for-science/grants/lumi/computing
+    verified: 2026-12-30
+
+  - id: pl-lumi-test
+    name: "LUMI test grants for Polish scientists"
+    provider: "ACC Cyfronet AGH (PLGrid)"
+    scope: PL
+    audience: [academia]
+    eligibility: "Employees of a scientific institution registered in the PLGrid Portal"
+    gpu_hours: "1,000 GPU-hours"
+    duration: "1 month"
+    cost: not-stated
+    status: continuous
+    status_note: "apply in the PLGrid Portal (LUMI test access)"
+    machines: [LUMI]
+    url: https://guide.plgrid.pl/en/portal-for-science/grants/lumi/test
+    verified: 2026-12-30
+
+  # --- Portugal ---
+  - id: pt-fct-a0-a1
+    name: "FCT Advanced Computing Projects, A0 and A1"
+    provider: "FCT (Portugal)"
+    scope: PT
+    audience: [academia, industry, public]
+    eligibility: "R&D institutions, non-profits, companies (pre-competitive R&D only) and individuals active in Portugal"
+    gpu_hours: "A0 250, A1 1,000 GPU hours"
+    duration: "A0 3 to 6 months, A1 3 to 12 months"
+    cost: not-stated
+    status: open
+    status_note: "7th edition, apply on myFCT; technical check only, first come, first served; later rounds open only if resources remain"
+    cutoffs: [2027-01-19, 2027-03-16, 2027-06-15, 2027-09-14]
+    cutoff_time: "17:00 (time zone not stated)"
+    machines: [Deucalion]
+    url: https://www.fct.pt/en/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a0-a1-lote-b-/
+    verified: 2026-12-30
+
+  - id: pt-fct-a2-a3
+    name: "FCT Advanced Computing Projects, A2 and A3"
+    provider: "FCT (Portugal)"
+    scope: PT
+    audience: [academia, industry, public]
+    eligibility: "R&D institutions, non-profits, companies (pre-competitive R&D only) and individuals active in Portugal; experienced teams; fast track needs a scientific evaluation from the last three years"
+    gpu_hours: "A2 1,000, A3 50,000 GPU hours"
+    duration: "A2 3 to 6 months, A3 3 to 12 months"
+    cost: not-stated
+    status: open
+    status_note: "7th edition, apply on myFCT; the round ending 16 Mar 2027 also has an integral track with external review; later rounds open only if resources remain"
+    cutoffs: [2027-01-19, 2027-03-16, 2027-06-15, 2027-09-14]
+    cutoff_time: "17:00 (time zone not stated)"
+    machines: [Deucalion, MareNostrum 5]
+    url: https://www.fct.pt/en/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a2-a3-lote-b-via-rapida/
+    verified: 2026-12-30
+
+  # --- Slovakia ---
+  - id: sk-hpc-standard
+    name: "Standard HPC Access (Devana and Perun)"
+    provider: "Computing Centre of the Slovak Academy of Sciences"
+    scope: SK
+    audience: [academia, public]
+    eligibility: "Researchers from Slovak public universities and the Slovak Academy of Sciences, and public administration bodies; civil, non-commercial open science only"
+    gpu_hours: "not stated"
+    duration: "1 year"
+    time_to_access: "about 2 weeks after the deadline"
+    cost: free
+    status: upcoming
+    status_note: "three rounds in 2027; call 1/27 opens on 7 January; the 2027 plan is on the Slovak page only; call 3/26 shared 83 220 Devana and 800k Perun GPU-hours"
+    cutoffs: [2027-02-04, 2027-06-02, 2027-09-30]
+    machines: [Devana, Perun]
+    url: https://hpc.sav.sk/pre-pouzivatelov/vyzvy-pre-projekty/
+    verified: 2026-12-30
+
+  - id: sk-hpc-testing
+    name: "Testing and Benchmarking Access (Devana and Perun)"
+    provider: "Computing Centre of the Slovak Academy of Sciences"
+    scope: SK
+    audience: [academia, public]
+    eligibility: "Researchers from Slovak public universities and the Slovak Academy of Sciences, and public administration bodies; civil, non-commercial open science only"
+    gpu_hours: "780 GPU-hours on Devana and 780 on Perun"
+    duration: "max. 6 months"
+    time_to_access: "within 2 weeks"
+    cost: free
+    status: continuous
+    status_note: "apply at any time through the User Portal"
+    machines: [Devana, Perun]
+    url: https://hpc.sav.sk/en/for-users/calls-for-hpc-projects/
+    verified: 2026-12-30
+
+  # --- Slovenia ---
+  - id: si-sling-test-development
+    name: "SLING Test and Development Access"
+    provider: "SLING"
+    scope: SI
+    audience: [academia, industry, public]
+    eligibility: "Users entitled to the ARNES network (Slovenian academia and state bodies) and R&D centres of companies in Slovenia, for research only"
+    gpu_hours: "test: 400 GPU node-hours on Vega or Arnes, 800 on Leonardo; development: 1,000 and 2,000"
+    duration: "test 3 months, development 12 months"
+    time_to_access: "within 1 week"
+    cost: not-stated
+    status: continuous
+    status_note: "permanently open calls; apply with the online form"
+    machines: [Vega, Arnes, Leonardo]
+    url: https://www.sling.si/en/calls-for-open-access-and-use-of-resources/
+    verified: 2026-12-30
+
+  - id: si-sling-research
+    name: "SLING Regular and Large Research Access"
+    provider: "SLING"
+    scope: SI
+    audience: [academia, industry, public]
+    eligibility: "Users entitled to the ARNES network (Slovenian academia and state bodies) and R&D centres of companies in Slovenia, for research only"
+    gpu_hours: "regular: up to 25,000 GPU node-hours on Vega, 10,000 on Arnes; large: 25,000 or more"
+    duration: "12 months, renewable to 2 years"
+    time_to_access: "results within 1 month (regular) or 2 months (large) of the deadline"
+    cost: not-stated
+    status: open
+    status_note: "deadlines in 2026 were 1 March, 1 July and 1 November; 2027 dates are not published yet"
+    cutoffs: [2026-03-01, 2026-07-01, 2026-11-01]
+    machines: [Vega, Arnes, Leonardo]
+    url: https://www.sling.si/en/calls-for-open-access-and-use-of-resources/
+    verified: 2026-12-30
+
+  - id: si-sling-pilot-business
+    name: "SLING pilot access for business"
+    provider: "SLING"
+    scope: SI
+    audience: [startup, sme, industry]
+    eligibility: "Employees of companies of any size and entrepreneurs, for pilot testing only"
+    gpu_hours: "up to 400 GPU node-hours"
+    duration: "max. 3 months"
+    time_to_access: "answer within 1 week"
+    cost: not-stated
+    status: continuous
+    status_note: "permanently open call; online form (in Slovenian); one approved pilot per applicant a year"
+    machines: [Vega]
+    url: https://www.sling.si/pilotni-projekt/
+    verified: 2026-12-30
+
+  # --- Spain ---
+  - id: es-res-hpc-ai
+    name: "RES competitive call (HPC and AI activities)"
+    provider: "RES, Spanish Supercomputing Network (coordinated by BSC)"
+    scope: ES
+    audience: [academia, sme, industry, public]
+    eligibility: "Researchers from Spanish and European institutions; a separate innovation call on the same calendar takes companies (including spinoffs and SMEs) and Spanish public bodies"
+    gpu_hours: "not stated"
+    duration: "6 months; can be continued"
+    cost: free-for-open-research
+    status: open
+    status_note: "two periods a year, starting about 1 Jun and 1 Dec; apply on the RES Intranet; universities do not pay, some industrial use may be charged"
+    cutoffs: [2027-03-02]
+    machines: [MareNostrum 5]
+    url: https://www.res.es/en/services/access-and-calls
+    verified: 2026-12-30
+
+  - id: es-res-fast-track
+    name: "RES fast-track access"
+    provider: "RES, Spanish Supercomputing Network (coordinated by BSC)"
+    scope: ES
+    audience: [academia]
+    eligibility: "Applicants holding a public national (Spain) or European grant; the team must include researchers from EU institutions, especially Spanish ones"
+    gpu_hours: "fixed limit per machine"
+    duration: "up to the end of the current six-month period"
+    time_to_access: "about 2 weeks"
+    cost: free-for-open-research
+    status: continuous
+    status_note: "no deadline, evaluated weekly; one activity per grant; RES asks not to apply in the last month of a period"
+    machines: [MareNostrum 5]
+    url: https://www.res.es/en/services/fast-track-access
+    verified: 2026-12-30
+
+  # --- Sweden ---
+  - id: se-naiss-small
+    name: "NAISS Small Compute"
+    provider: "NAISS"
+    scope: SE
+    audience: [academia]
+    eligibility: "PhD students and above with at least a 20 percent appointment at a Swedish university or research institution."
+    gpu_hours: "up to 500 GPU-h/month on Arrhenius GPU"
+    duration: "not stated"
+    time_to_access: "within a week"
+    cost: free
+    status: open
+    status_note: "Apply in SUPR; processed weekly. The 2026 round takes proposals until midnight on 31 Dec 2026; the 2027 round opens in the first days of 2027."
+    cutoffs: [2026-12-31]
+    cutoff_time: "24:00 (time zone not stated)"
+    machines: ["Arrhenius GPU (Nvidia GH200)"]
+    url: https://user.naiss.se/allocations/small/
+    verified: 2026-12-30
+
+  - id: se-naiss-medium
+    name: "NAISS Medium Compute"
+    provider: "NAISS"
+    scope: SE
+    audience: [academia]
+    eligibility: "Assistant professors and above with at least a 60 percent appointment at a Swedish university or research institution."
+    gpu_hours: "up to 5,000 GPU-h/month on Arrhenius GPU"
+    duration: "not stated"
+    time_to_access: "monthly decisions; proposals sent by 2026-12-31 are decided before 2027-02-01"
+    cost: free
+    status: open
+    status_note: "Apply in SUPR; processed monthly. The 2026 round closes at New Year; the 2027 round opens in the first days of 2027."
+    cutoffs: [2026-12-31]
+    machines: ["Arrhenius GPU (Nvidia GH200)"]
+    url: https://user.naiss.se/allocations/medium/
+    verified: 2026-12-30
+
+  - id: se-naiss-large
+    name: "NAISS Large Compute"
+    provider: "NAISS"
+    scope: SE
+    audience: [academia]
+    eligibility: "Assistant professors and above at an eligible Swedish institution who have already led a NAISS Medium project or similar."
+    gpu_hours: "not stated"
+    duration: "not stated"
+    cost: free
+    status: upcoming
+    status_note: "Two rounds a year. The Spring 2027 round opens in March 2027 in SUPR; no deadline published yet."
+    machines: ["Arrhenius GPU (Nvidia GH200)"]
+    url: https://supr.naiss.se/round/spring2027large/
+    verified: 2026-12-30
+
+  - id: se-berzelius
+    name: "Berzelius"
+    provider: "NSC, Linköping University (operated by NAISS from the 2027 round)"
+    scope: SE
+    audience: [academia]
+    eligibility: "Swedish academic research projects connected to a Wallenberg Foundation."
+    gpu_hours: "default 240 GPU-hours/month; up to 28,800 (A100) or 11,520 (H200) GPU-hours/month"
+    duration: "not stated"
+    time_to_access: "about a week for default size; larger requests reviewed monthly"
+    cost: not-stated
+    status: open
+    status_note: "Apply in SUPR. The 2026 round takes proposals until midnight on 31 Dec 2026; the 2027 round opens in the first days of 2027. The machine is a donation from the Knut and Alice Wallenberg Foundation."
+    cutoffs: [2026-12-31]
+    cutoff_time: "24:00 (time zone not stated)"
+    machines: ["Berzelius Ampere (NVIDIA A100)", "Berzelius Hopper (NVIDIA H200)"]
+    url: https://hpc.pages.naiss.se/user-documentation/berzelius-docs/access/
+    verified: 2026-12-30
+
+  # --- Switzerland ---
+  - id: ch-cscs-production
+    name: "CSCS Production Projects"
+    provider: "CSCS (Switzerland)"
+    scope: CH
+    audience: [academia]
+    eligibility: "At least a postdoctoral position at an academic institution; applicants outside Switzerland must show a clear need for GPUs"
+    gpu_hours: "more than 8,000 and fewer than 250,000 node hours"
+    duration: "1 year (multi-year for professors)"
+    time_to_access: "May round starts 1 October 2027"
+    cost: not-stated
+    status: open
+    status_note: "two rounds a year through projectoffice.cscs.ch; May round starts 1 October 2027"
+    cutoffs: [2027-05-19, 2027-10-18]
+    cutoff_time: "17:00 CEST"
+    machines: ["Alps (NVIDIA GH200)"]
+    url: https://www.cscs.ch/user-lab/allocation-schemes/production-projects
+    verified: 2026-12-30
+
+  - id: ch-cscs-chronos
+    name: "CSCS CHRONOS call"
+    provider: "CSCS (Switzerland)"
+    scope: CH
+    audience: [academia]
+    eligibility: "Researchers at academic institutions and research institutes; international applicants must show a clear need for GPUs"
+    gpu_hours: "at least 250,000 node hours on Alps (1 million GPU hours) or 1 million GPU hours on LUMI-G"
+    duration: "1 year"
+    time_to_access: "allocations start 1 October 2027"
+    cost: not-stated
+    status: open
+    status_note: "yearly call for Alps; LUMI-G (Swiss share) call may run twice a year"
+    cutoffs: [2027-05-19]
+    cutoff_time: "17:00 CEST"
+    machines: ["Alps (NVIDIA GH200)", "LUMI-G (AMD MI250X)"]
+    url: https://www.cscs.ch/user-lab/allocation-schemes/chronos-tier-0-projects
+    verified: 2026-12-30
+
+  - id: ch-cscs-small
+    name: "CSCS Small Projects"
+    provider: "CSCS (Switzerland)"
+    scope: CH
+    audience: [academia]
+    eligibility: "Swiss user community, at least a postdoctoral position at an academic institution, no current CSCS allocation"
+    gpu_hours: "up to 8,000 node hours"
+    duration: "up to 1 year"
+    time_to_access: "may be approved within 2 months"
+    cost: not-stated
+    status: continuous
+    status_note: "any time while the call is open, through projectoffice.cscs.ch; subject to available resources"
+    machines: ["Alps (NVIDIA GH200)"]
+    url: https://www.cscs.ch/user-lab/allocation-schemes/small-projects
+    verified: 2026-12-30
+
+  - id: ch-swiss-ai-small
+    name: "Swiss AI Initiative: Small Projects"
+    provider: "Swiss AI Initiative (ETH Zurich, EPFL)"
+    scope: CH
+    audience: [academia]
+    eligibility: "Teams with at least one permanent or tenure-track researcher at a recognised Swiss research institution; company partners cannot use the compute themselves"
+    gpu_hours: "up to 32,000 GPU hours"
+    duration: "6 months"
+    time_to_access: "about 6 weeks"
+    cost: not-stated
+    status: continuous
+    status_note: "monthly rolling review; the next Large Projects call opens in late February 2027"
+    machines: ["Alps (NVIDIA GH200)"]
+    url: https://www.swiss-ai.org/compute-grants
+    verified: 2026-12-30
+
+  - id: ch-swiss-ai-flagship
+    name: "Swiss AI Initiative: Flagship Projects"
+    provider: "Swiss AI Initiative (ETH Zurich, EPFL)"
+    scope: CH
+    eligibility: "not stated"
+    gpu_hours: "more than 1 million GPU hours"
+    duration: "not stated"
+    cost: not-stated
+    status: upcoming
+    status_note: "pre-proposals 4 January - 1 February 2027; shortlisted teams are then invited to send a full proposal"
+    cutoffs: [2027-02-01]
+    machines: ["Alps (NVIDIA GH200)"]
+    url: https://www.swiss-ai.org/compute-grants
+    verified: 2026-12-30
+
+  # --- Türkiye ---
+  - id: tr-truba-mn5
+    name: "MareNostrum 5 national access (Türkiye)"
+    provider: "TÜBİTAK ULAKBİM"
+    scope: TR
+    audience: [academia, public, startup, sme, industry]
+    eligibility: "Researchers living in Türkiye and affiliated with a Türkiye-based university, research centre, public institution, SME, startup or company; open R&D at TRL 1 to 4"
+    gpu_hours: "not stated"
+    duration: "3 to 12 months"
+    time_to_access: "evaluation takes 15 business days"
+    cost: not-stated
+    status: open
+    status_note: "online form until 31 Dec 2027; cut-offs on the 6th and 20th of each month; earlier supercomputer experience expected"
+    cutoffs: [2027-01-06, 2027-01-20, 2027-02-06, 2027-02-20, 2027-03-06, 2027-03-20, 2027-04-06, 2027-04-20, 2027-05-06, 2027-05-20, 2027-06-06, 2027-06-20, 2027-07-06, 2027-07-20, 2027-08-06, 2027-08-20, 2027-09-06, 2027-09-20, 2027-10-06, 2027-10-20, 2027-11-06, 2027-11-20, 2027-12-06, 2027-12-20]
+    call_closes: 2027-12-31
+    machines: [MareNostrum 5]
+    url: https://indico.truba.gov.tr/event/166/
+    verified: 2026-12-30
+
+  # --- United Kingdom ---
+  - id: gb-airr-rapid
+    name: "AI Research Resource (AIRR) Rapid Access"
+    provider: "UKRI"
+    scope: GB
+    audience: [startup, sme]
+    eligibility: "UK-registered micro, small or medium-sized businesses with a Companies House number, for early-stage AI product development."
+    gpu_hours: "up to 20,000 GPU hours"
+    duration: "up to 3 months"
+    time_to_access: "up to 2 months after submission"
+    cost: not-stated
+    status: continuous
+    status_note: "Apply any time through UKRI; no closing date. Compute only, no funding; any gap between project costs and the compute award must be funded by the company."
+    machines: ["Isambard-AI (Nvidia GH200)", Zenith]
+    url: https://www.ukri.org/opportunity/isambard-ai-and-zenith-airr-supercomputers-rapid-access-route/
+    verified: 2026-12-30
+
+  - id: gb-airr-gateway
+    name: "AI Research Resource (AIRR) Gateway"
+    provider: "UKRI"
+    scope: GB
+    audience: [academia, industry, public]
+    eligibility: "UK-based researchers from academia, industry (any company size), the NHS, public sector research bodies and other UK organisations."
+    gpu_hours: "up to 10,000 GPU hours"
+    duration: "up to 3 months"
+    time_to_access: "target maximum 2 months from submission"
+    cost: not-stated
+    status: continuous
+    status_note: "Apply any time through UKRI; no closing date. Reviews are normally monthly. Compute only, no funding."
+    machines: ["Isambard-AI (Nvidia GH200)", Zenith]
+    url: https://www.ukri.org/opportunity/access-to-isambard-ai-and-zenith-airr-supercomputers-gateway-route/
+    verified: 2026-12-30
+
+  - id: gb-sovereign-ai-airr
+    name: "Sovereign AI compute (AIRR for startups)"
+    provider: "UK Sovereign AI"
+    scope: GB
+    audience: [startup]
+    eligibility: "High-potential UK AI startups with substantive AI research and development in the UK."
+    gpu_hours: "up to 1 million GPU hours per startup"
+    duration: "not stated"
+    cost: free
+    status: closed
+    status_note: "Initial round closed; the page gives no date for another round."
+    machines: ["AIRR supercomputers, including Isambard-AI (Nvidia GH200) and Dawn"]
+    url: https://www.sovereignai.gov.uk/compute-strategic-assets
+    verified: 2026-12-30
+
+  - id: gb-dirac-seedcorn
+    name: "DiRAC Seedcorn Time"
+    provider: "DiRAC (STFC)"
+    scope: GB
+    audience: [academia]
+    eligibility: "Researchers who want to try HPC, test or benchmark codes on DiRAC, which serves UK theory and modelling in astronomy, particle and nuclear physics."
+    gpu_hours: "up to 1,000 GPU hours"
+    duration: "up to 3 months"
+    time_to_access: "decision within about 1 week"
+    cost: not-stated
+    status: continuous
+    status_note: "Apply any time with the seedcorn form. The larger yearly RAC call is closed at the moment."
+    machines: ["Tursa (NVIDIA A100)"]
+    url: https://dirac.ac.uk/getting-access/
+    verified: 2026-12-30

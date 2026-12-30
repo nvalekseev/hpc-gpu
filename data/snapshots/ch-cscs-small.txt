@@ -1,0 +1,75 @@
+The following documents must be submitted in PDF format:
+Project proposal, including all mandatory components specified below
+Curriculum vitae
+Publication list (limited to publications from the last five years)
+Proposal submission
+Proposals must be submitted through the CSCS submission portal: projectoffice.cscs.ch .
+Small Project Proposals may be submitted at any time while the call remains open and are not subject to a fixed submission deadline .
+Eligibility Criteria
+Small Projects are intended exclusively for applicants from the Swiss user community who do not currently have an allocation of computing resources at CSCS.
+Each Principal Investigator (PI) and their research group may submit a maximum of one Small Project Proposal per year .
+Small Project allocations are subject to resource availability.
+Proposers must hold at least a postdoctoral position at an academic institution .
+PhD students cannot apply independently and must submit proposals in consultation with and under the auspices of their supervisor. In such cases, the supervisor must be designated as the Principal Investigator (PI) of the project.
+Successful proposers must retain an academic position throughout the entire duration of the project. CSCS reserves the right to terminate the project should this eligibility requirement no longer be met.
+Principal Investigators and members of their research groups who submit Large Production Project Proposals are not eligible to apply for Small Production Projects.
+Resources
+Small Production Projects may request up to 8,000 node hours on Alps.
+Projects must not exceed the granted allocation and are limited to a maximum duration of one year . Resource allocations will be adjusted according to the requested project duration.
+Small Production Projects are intended as an initial step towards larger research projects, to be followed by the submission of a proposal under the National or CHRONOS calls .
+Principal Investigators (PIs) and members of their research groups who have ongoing Large Production Projects, are collaborators on Large Production Project Proposals or already have access to CSCS computing resources are not eligible to apply for Small Production Projects.
+A maximum of five user accounts per project is permitted.
+Please note that resource allocations for Small Production Projects are subject to availability and are not guaranteed.
+Small Production and Development Projects
+Small Production Proposal Requirements
+Formatting requirements
+The project proposal must comply with the following formatting requirements:
+Length: A maximum of five A4 pages, including figures, graphs and references
+Font: Arial or Times New Roman, font size 11, with single line spacing
+Margins: At least 2.54 cm on all sides
+These formatting requirements apply to all sections of the proposal.
+Proposal content
+The project proposal must include the following information:
+Brief abstract
+Brief description of the scientific goals and objectives
+Description of the research methods, algorithms and code parallelisation approach, including memory requirements
+Technical report, including:
+Representative benchmarks
+Justification of the requested computational resources, not exceeding 8,000 node hours
+Justification of storage requirements if the requested disk space exceeds 5 TB
+Required documents
+The following documents must be submitted in PDF format:
+Project proposal
+Curriculum vitae
+Publication list (limited to the last 5 years)
+Review process
+Small Production Project Proposals are evaluated solely on the basis of technical feasibility by CSCS experts and are not subject to scientific peer review.
+Proposals that successfully pass the technical assessment may be awarded computing resources, subject to resource availability.
+Small Development Proposal Requirements
+Formatting requirements
+The project proposal must comply with the following formatting requirements:
+Length: A maximum of five A4 pages, including figures, graphs and references
+Font: Arial or Times New Roman, font size 11, with single line spacing
+Margins: At least 2.54 cm on all sides
+These formatting requirements apply to all sections of the proposal.
+Proposal content
+The project proposal must include the following information:
+Brief description of the project goals and objectives
+Brief description of the research methods
+Development plan, including:
+Current status of the software, including representative benchmarks and scaling performance
+Algorithms and implementation ( a clear description of the planned algorithm development is mandatory )
+Programming and code parallelisation approach
+Project milestones
+Infrastructure and technical requirements, including hardware, debugging tools and other development tools
+Required documents
+The following documents must be submitted in PDF format:
+Project proposal
+Curriculum vitae
+Publication list (limited to the last 5 years)
+Resource allocation
+Requests for Small Development Projects on other CSCS systems will be considered on a case-by-case basis.
+Small Development Projects may request a maximum of 5 TB of storage .
+Review Process
+Small Production Project Proposals (up to 8,000 node hours)
+All complete proposals undergo a technical feasibility assessment conducted by CSCS experts. Proposals that successfully pass the technical assessment may be approved within two months of submission, subject to resource availability.

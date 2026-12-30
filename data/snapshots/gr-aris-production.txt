@@ -1,0 +1,99 @@
+Introduction
+GRNET – National Infrastructures for Research and Technology announces the twenty-first (21th)
+“Call for Proposals for Production Projects” for access to ARIS national high performance computing system ( https://hpc.grnet.gr) .
+In order to allow full and equal access to the ARIS national high performance computing system, GRNET hereby invites scientists and researchers working in Greek educational and/or research institutes to submit a project proposal – which should relate to open research, irrespective of scientific field – for the access and exploitation of ARIS.
+The ARIS infrastructure has been expanded and now consists of total three types of computing system nodes, based on AMD x86 architecture, interconnected into a single NVIDIA Infiniband HDR 100 Gbps network offering multiple options and processing architectures. More specifically, the infrastructure consists of:
+Thin Nodes island consisting of 48 Dell PowerEdge R6525 servers. Each server offers 2 AMD EPYC 7763 processors and 512 GB of central memory.
+Fat Nodes island consisting of 16 Dell PowerEdge R6525 servers. Each server offers 2 AMD EPYC 7763 processors and 1 TB of central memory.
+GPU accelerator nodes comprised of 3 Dell PowerEdge XE8545 servers. Each server contains 2 AMD EPYC 7763 processors, 512 GB of memory and 4 NVIDIA Ampere A100 cards.
+To optimize system utilization, one of the three GPU nodes, which is equipped with four NVIDIA A100 GPUs, has been configured in MIG (Multi-Instance GPU) mode. In this way, more but smaller GPU partitions are provided for users who require less GPU memory, aiming to serve a larger number of jobs simultaneously.
+Available GPU configurations:
+1g.10gb — up to 10 GB GPU memory, 4 CPU cores, and 15.5 GB system memory
+2g.20gb — up to 20 GB GPU memory, 8 CPU cores, and 31 GB system memory
+3g.40gb — up to 40 GB GPU memory, 16 CPU cores, and 62 GB system memory
+a100 — up to 80 GB GPU memory, 32 CPU cores, and 124 GB system memory
+It is noted that the per-core performance of the processors in the expansion is twice that of the processors in the existing infrastructure, while the performance per A100(80GB) is approximately 14 times higher.
+There has been a modification to the calculation method for compute resource charges. For more information, refer to the ARIS documentation page
+In addition, the system offers 2.5 PB storage space through IBM’s General Parallel File System (GPFS). The infrastructure is complete with an IBM TS4500 library with a maximum storage capacity of about 6 PB.
+Proposal Submission Procedure
+All proposals must be submitted electronically. In order for a submitted proposal to be taken into account, applicants must fill in the “Project Access Application form” and submit in attachment a duly completed “Detailed Project Document”, as per relevant instructions contained in the online application form.
+Online Form
+Project Access Application Form
+Attachment
+Detailed Project Document
+The application must be submitted in the English language and the applicant (PI) is responsible for the accuracy of the data provided for in the application.
+For assistance in filling in the application form, please follow the instructions provided for in each field of the aforementioned form and refer to the information available in this call.
+Additionally, GRNET HPC services team shall be available to address any queries, via the following email : hpc-access ΑΤ grnet.gr .
+Important Dates:
+Submissions Start Date: 20 November, 2026
+Submissions deadline: 04th January, 2027, 18:00
+Proposals Selection: January 2027 (subject to the availability and response time of the evaluators)
+System Access start date: February 2027
+System Access cut-off date: 12 months after allocation
+Final reporting from the project teams on successful projects: 2 months after the end of access
+Scope and selection criteria of the Call
+The present Call for production projects provides access to the powerful, national high performance computing system, ARIS, to researchers working in Greece.
+The number of eligible projects shall be subject to the technical and scientific documentation of the proposals and the availability of ARIS resources.
+Maximum allocation per project is expected to be up to 2.5 million core hours. Requests for a larger number of core hours require a more detailed and specialized justification, provided that such allocation is feasible with the available resources.
+Access will be granted for a period of 12 months, starting from the date of acceptance of the project.
+To achieve the aforementioned objectives, the Call sets out the following selection criteria, which must be met by the projects that will be eventually granted access to ARIS and on the basis of which such projects shall be assessed / evaluated.
+The evaluation criteria the proposals must fulfill in order to be granted access to available resources are as follows:
+K1 – Scientific Excellence: The proposed research should relate to top-quality tools and methodologies in line with internationally accepted scientific and technological practice, and have the potential for a significant impact on the research community and / or society.
+K2 – Need to use: Proposals should demonstrate the need to use the ARIS high performance computing resources.
+K3 – Adequacy: The maturity and experience of the Principal Investigator and his / her team in using high performance computing systems, which shall ensure the successful completion of the project.
+K4 – Applicability: The feasibility of the project implementation on ARIS, based on the technical evaluation and the availability of resources.
+Eligibility
+All scientists and researchers who meet and accept the following prerequisites, at the risk of disqualification, are eligible to submit a proposal hereunder:
+A researcher working in a Greek academic or research institute must be appointed as the Principal Investigator / PI.
+Scientists associated with institutions around the world can participate only as collaborators in the proposals.
+The PI and his / her collaborators are willing to commit themselves in using the resources to be allocated in the system as well as in reporting on their work on the basis of the proposed time schedules (see below).
+The PI and his / her collaborators acknowledge the use of the GRNET ARIS HPC system in all publications to be made on the results obtained from the use of the allocated resources.
+The PI and his / her collaborators acknowledge and accept GRNET’s right to disclose a summary of the project as well as the technical performance results of the applications obtained through the use of the ARIS HPC system.
+Allocation of Core Hours
+Under the present Call, a total of 33.5 million core hours (hours of CPU use) of ARIS shall be allocated. More specifically, each island can allocate the following:
+A thin nodes island: 24 million core hours
+A fat nodes island: 8 million core hours
+A gpu node island: 1.5 million core hours
+Project proposals, where the majority of tasks require less than one thin node for execution, shall receive a lower score value for K2 criterion relating to “the need for use” of ARIS high performance resources.
+Evaluation process
+After the submission deadline, each proposal shall be subject to an evaluation process comprising of 4 stages:
+Stage A: completeness check of the responses contained in the application as well as eligibility check according to section 3 hereof.
+Stage B: technical assessment based on criterion K4 (applicability) as specified in section 2 hereof.
+Stage C: scientific assessment in line with criteria: K1, K2, K3 as described in section 2 hereof.
+Stage D: ranking, selection of proposals and allocation of resources.
+Stages A and B are carried out by the Technical Committee as specified in sections 3 and 2 hereof respectively, Stage C by the Access Committee in cooperation with external evaluators, whereas Stage D by the Access Committee based on the results of the previous stages.
+Stage A is intended to ensure the completeness, correctness and understanding of the application by the Technical Committee as well as to examine that the eligibility criteria as specified in section 3 hereof, are met.
+Whether clarifications are required, the Technical Committee may address pertinent request via e-mail to the respective Principal Investigator (PI). Replies from PIs must be provided within 3 business days as of the Technical Committee’s request.
+Stage B, which refers to the technical evaluation of the proposals, applies only to those proposals that have successfully passed Stage A. Provided that the K4 criterion is met, namely that the project’s technical requirements can be covered by the ARIS system in terms of hardware and software then the proposals are processed on to stage C.
+Stage C involves assessment of each proposal by at least one (preferably two) peer evaluator in line with criteria K1, K2 and K3.
+The evaluators for each proposal are selected by the Access Committee subject to their expertise and experience in the scientific field of the proposal. The evaluators are selected out of an experts registry maintained by GRNET. Prior to the disclosure of the identity of the researchers participating in the proposal they shall be required to evaluate, the evaluators sign an agreement on conflict of interest management and confidentiality. Only upon their declaration that there is no conflict of interest, shall they receive the full package of the proposal as well as the evaluation form.
+The evaluators may request clarifications from the applicants through GRNET. Answers to these queries should be provided within 3 business days.
+Evaluators are required to assess the following:
+Self-evaluation: What is the level of self-confidence of the evaluator for the assessment of the specific proposal on the grounds of his/ her knowledge. Score on a scale: Low, Medium, High.
+Should the evaluator declare a “Low” score on the above question, then he/she is automatically disqualified and may not continue to examine the specific proposal.
+In any other case, the evaluator shall examine the proposals assigned to him/her by applying the following criteria:
+“Scientific excellence” with respect to criterion K1, scores on a scale from 1 to 4: Low (1), Medium (2), High (3), Excellent (4).
+“Need to use” in line with criterion K2, scores on a scale from 1 to 4: Low (1), Medium (2), High (3), Excellent (4).
+“Adequacy” based on criterion K3, scores on a scale from 1 to 4: Low (1), Medium (2), High (3), Excellent (4).
+“Overall quality of the proposal” based on all of the above, scores on a scale from 1 to 4: Low (1), Medium (2), High (3), Excellent (4).
+For each criterion, the evaluator may, at his/her discretion, make a comment that will facilitate the work of the Access Committee in the final allocation (Stage D). Moreover, the evaluator should assess the researchers’ resources requirements as outlined in the proposal and indicate:
+a)the resources required to fully achieve the objectives of the project; and
+b) the minimum resources required for the satisfactory implementation of the project.
+In the event that a proposal receives a “Low” score in the “overall quality of the proposal” by either or both of the evaluators, it shall be rejected and shall not proceed to Stage D of the evaluation procedure.
+At Stage D , the proposals are ranked by the Access Committee on the basis of the score achieved as a result of the application of the following algorithm:
+Β = Sum(i=1..N)( (ΒΚ1_i + ΒΚ2_i + ΒΚ3_i + ΒΚ4_i) / N)
+The Access Committee, based on the comments made by the evaluators in relation to the resources required for the objectives of a project to be fully met, establishes the final amount of resources required for each of the proposals.
+The Committee proceeds further to the calculation of the amount of core hours requested in aggregate by all the proposals that have been finally ranked. Should this figure not exceed the available resources based on the breakdown indicated in section 5 hereof, all the proposals may become accepted.
+In the event that such figure exceeds the available resources, the Access Committee may cut down the resources to be allocated to specific proposals in line with the minimum resources required for the satisfactory implementation of the project, as these are indicated by the evaluators – so as to cover as many proposals as possible.
+On the basis of their ranking, proposals shall become accepted to the extent that the amount of the resources required in aggregate does not exceed the total amount of the resources available.
+Applicants will be informed on the final evaluation results via email. The PIs of the selected proposals will receive further information regarding their access to ARIS system and the procedure for obtaining user accounts.
+Communication
+For any queries relevant to the applications, kindly contact: hpc-access ΑΤ grnet.gr
+Other open calls
+GRNET posts all open calls on its official website:
+https://hpc.grnet.gr
+About
+The procurement and installation of the ARIS HPC system expansion were co-funded by the European Union and Partnership Agreement 2021-2027.
+GRNET
+GRNET – National Infrastructures for Research and Technology, provides advanced network, cloud computing and IT infrastructures and services to academic and research institutions, to educational bodies at all levels, as well as to agencies of the public, broader public and private sector. It holds a key role as the coordinator of all e-infrastructures in education and research, leveraging the educational and research activity in the country towards the development of applied and technological research. GRNET, supervised by the Ministry of Digital Governance, contributes to the country’s Digital Transformation via in-depth analysis, technological studies, standard solutions and specialized know-how, serving at the same time hundreds of thousands of users on a daily basis in the strategic fields of Public Administration, Education, Research, Health and Culture.
+More at: https://grnet.gr/

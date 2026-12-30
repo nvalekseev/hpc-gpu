@@ -1,0 +1,211 @@
+Home
+Access & Support
+HPC Access
+HPC Access
+We support research projects of all sizes through a clear and structured process
+Application Process
+1
+Check prerequisites
+2
+Determine Requirements
+3
+Find Your Center
+4
+Apply for Ressources
+5
+Project Evaluation & Allocation
+6
+Project Start
+7
+Manage Running
+8
+Reporting
+9
+Extend Duration
+10
+Project End
+[image: /_assets/bb1a693be33ca012248a207903b2dc45/Icons/arrow-nav-left.svg]
+[image: /_assets/bb1a693be33ca012248a207903b2dc45/Icons/arrow-nav-right.svg]
+Step 1 of 10
+Check prerequisites
+You must be eligible to apply for using NHR resources:
+Therefore, you must be a member of a public or state-recognized, institutionally accredited German university, including FH/HAW, and have a doctoral degree (Ph.D., Dr.).
+If the above prerequisites do not apply to you, please check the other options in the “ Check prerequisites ” section below.
+Your project must be suitable for HPC.
+If you are unsure take advantage of our expert advice.
+Step 2 of 10
+Determine Requirements
+The first step before applying for computing time should be to determine your needs. This will help you decide if a high-performance computer is appropriate for your research project and which project category and center are the best fit, taking special requirements into account.
+More information in the section “ Find your Project Catergory ” and “ Determine Requirements ” right below.
+If you are new to NHR, you can apply for the NHR Starter Project category, for which no resource assessment is necessary.
+Step 3 of 10
+Find Your Center
+The best center for your project may not be the one closest to you!
+Unless you have specific requirements, you can generally carry out your project at any of our centers.
+We recommend choosing a center with the appropriate scientific focus, as these centers offer corresponding software and consulting services.
+Find more information in the section “ Find your Center ” below.
+You may also go directly to the Center Overview to explore centers that meet your requirements and scientific focus, using the available filters to refine your selection.
+Step 4 of 10
+Apply for Ressources
+The NHR supercomputers are expensive resources that you can use free of charge. All you have to do is submit an application!
+There are different Project Categories that differ in the application and review process, depending on the amount of resources you need and your experience with NHR systems. All data required to evaluate your project must be entered via the NHR JARDS portal. For NHR Normal and NHR Large projects, a detailed project description must also be submitted as a PDF using the currently provided template.
+Find more information in the section “ Apply For Ressources ” below.
+Step 5 of 10
+Project Evaluation & Allocation
+Based on the application, the project will be evaluated, and resources will be allocated.
+Find more information in the section “ Project Evaluation & Allocation ” below.
+Step 6 of 10
+Project Start
+You will receive the award decision, which includes the project start date. You will have full access to the resources from the start date. If you do not yet have preliminary access to the system, now is the time to set up the project and access the resources.
+Step 7 of 10
+Manage Running
+Now you can focus on your project. Take advantage of the many opportunities to monitor and improve efficiency - the NHR specialists at the centers are there to support you. This will help you achieve your results faster and better.
+Please remember to include the acknowledgment when publishing.
+Find more information in the section “ Additional information ” below.
+Step 8 of 10
+Reporting
+A short annual report documenting the use of resources in accordance with the application is required for normal and large projects. This report should also include a list of scientific output, particularly publications.
+Step 9 of 10
+Extend Duration
+If it is foreseeable that the project will not be completed within the granted period, a request for an extension must be submitted in a timely manner. Starter projects cannot be extended. Instead, submit a standard application for a normal or large project.
+The local support team will be pleased to assist you.
+Step 10 of 10
+Project End
+After the approved project period ends, a final report for NHR Normal and NHR Large projects must be written.
+Clean up your account and save your data.
+Access to the cluster will remain limited for a while. The exact conditions are described in the local guidelines of the center.
+You know your way around. Submit your project application now!
+Go to NHR JARDS
+1 Check Prerequisites
+Access is granted to those who have submitted an application for an NHR computing project that has been successfully evaluated.
+Who can apply?
+The following groups can apply for NHR resources:
+Professors or persons with a doctoral degree (PhD, Dr.) who are members of a public or state-recognized, institutionally accredited German university (including FH/HAW)
+Are there other options?
+If you don't have a doctoral degree but your supervisor does, you can be the Person of Contact (PC) and your supervisor will need to apply and sign as the Principal Investigator (PI) for the project.
+If you are not a member of a public or state-recognized, institutionally accredited German university, but the planned computing project is in cooperation with a PI who meets the criteria, you can also act as a PC, even if the other person applies for the project as PI and is responsible for it.
+Additional project staff can be added by the PC to the project according to the local rules of the respective NHR center.
+2 Determine Requirements
+The first step before applying for computing time should be to determine your needs.
+This will determine whether a high-performance computer is appropriate for your research project, which project category is suitable, and which center is the best fit.
+1. Check if you have special requirements
+Do you need
+specific type of Hardware (e.g. CPU type, GPU type)?
+very high memory demands per CPU node or GPU;
+i.e., more than 256 GB memory per node or more than 40 GB GPU memory?
+long job run time (wall clock time)? This should only be used if it is absolutely necessary!
+Unless you have specific requirements, you can generally carry out your project at any center. We recommend choosing a center with the appropriate scientific focus, as these centers offer corresponding software and consulting services.
+Take a look at the Center Overview to see which centers can meet the requirements and scientific focus - also use the available filters.
+2. Units for resource requirements
+For NHR projects, the computing resources are counted on an annual basis in:
+Million CPU-core hours [M CPU-core h]: Allocating one CPU-core for one hour results in one CPU-core-hour. Using 256 CPU-cores one year results in 2,242,560 core-h or about 2.2 M CPU-core h.
+Thousand GPU-hours [k GPU-h]. Allocating 1 GPU for 1 year results in 8.760 GPU-h or about 8.8 k GPU-h.
+It is important to use the correct units! A common mistake is entering incorrect information by a factor of a thousand.
+3. Rough estimation of resources
+For a rough estimate, different sources/questions can be helpful:
+What was your resource usage in other compute time projects or on other HPC systems?
+In which time frame will you need the resources?
+The default runtime of NHR projects is one year but multi-year projects are easily possible. What is the resource usage (number of CPU-cores or GPUs) and runtime of a typical representative calculation?
+Roughly how many such calculations will you need?
+Using this information, you can estimate the required resources as the product:
+For CPU-cores [M CPU-core h]: (#CPU-cores) × (runtime of job in hours) × (#calculations)/1 Mio.
+For GPUs [k GPU-h]: (#GPUs) × (runtime of job in hours) × (#calculations)/1,000.
+This rough estimation can help you to decide if NHR resources are relevant for you and to decide the Project Category that suites your project.
+If you need support
+Don't hesitate to contact us: info(at)nhr-verein.de
+3 Find your Center
+No matter which state you are in, you can use the resources of any NHR Center. The best center for your project may not be the one closest to you!
+The centers have different thematic focuses and offer corresponding software and consulting services.
+All centers offer excellent hardware for HPC applications, but if you have specific requirements, you should take a closer look at what is available. Please use our center overview, the available filters, and the comparison options available under “ Available Hardware ” to identify the center that best matches your application and hardware requirements.
+For the final decision you may contact the support of the center and/or visit the local cluster introduction courses.
+If this is the first time you are applying for an HPC project and you are unsure which NHR Center best matches your requirements, we recommend applying for an NHR Starter Project without specifying a preferred center.
+4 Apply for Ressources
+Submission of proposals | Templates
+Proposals for all NHR project categories must be submitted by the PC via the NHR JARDS web portal.
+A web form must be completed in NHR JARDS. For NHR starter and test/preparation projects, only a few entries are required to assign the project and verify the technical requirements. For normal and large projects, you can specify more extensive technical requirements.
+In addition, applications for normal and large projects require a detailed project description, which includes a brief scientific description of the project as well as details justifying the requested resources (e.g., schedule, proof of scalability). The NHR templates ( Download all NHR templates ) must be used for this project description. The PDF is then also uploaded to the portal.
+Privacy policy for the “NHR JARDS Online Portal” as well as connected software components for the submission and review of computing time applications (only available in German).
+Roles (PI, PC, PM)
+Principle Investigator (PI): The PI is responsible for the project and must sign the application. The PI must be members of a public or state-recognized, institutionally accredited German university (including FH/HAW) and must be Professors or persons with a doctoral degree (PhD, Dr.). The PI may also act as the PC.
+Person of Contact (PC): The PC is the point of contact for the NHR regarding the project. He/she uploads the application, manages the resources, and is responsible for inquiries and reporting.
+Project Members (PM): Additional project staff can be added by the PC to the project according to the local rules of the respective NHR center.
+Detailed Project Description | Templates
+There are different templates for new applications, follow-up applications, and applications for projects that have already been scientifically reviewed (see above).
+Download all templates (Templates are available for both LaTeX and Word)
+5 Project Evaluation & Allocation
+Process and Rules of Evaluation
+Based on the application, the project will be evaluated, and resources will be allocated:
+First, a technical check is carried out for all project classes to determine whether the application meets the formal criteria and whether the requested resources and software are available at the center. If the need for revision is identified at this stage, applicants are contacted and asked to make corrections. NHR-Starter and NHR-Test/Preparation projects are approved upon successful check. Normal and large projects can begin with limited resources pending approval.
+Scientific reviews are then obtained for NHR Normal and NHR Large projects.
+Based on the review results, the center’s local allocation committee decides on the allocation of resources for NHR Normal projects. For NHR large projects, the local committee only makes a recommendation, and the NHR Allocation Committee (Nutzungsausschuss) allocates resources for all NHR Large projects at its quarterly meeting.
+The basis for the award is the NHR Rules of Procedure (" Verfahrensordnung für ein NHR-weites Vergabeverfahren ", only available in German). The Rules of Procedure comply with the requirements for NHR funding as specified in the AV-FGH (only avaliable in German) and are developed and updated by the NHR Allocation Committee (Nutzungsausschuss) in consultation with the NHR Operators Committee (Betreiberausschuss).
+Contact us if you need support
+Find your project category
+There are different project classes that differ slightly in the application and review process, depending on the required resources and your experience with NHR systems. To decide which project class best suits your needs, you must first determine your requirements.
+Submit your Project now!
+NHR Starter Project
+Purpose: If this is the first time you are applying for an HPC project at NHR, please use this project category.
+What is required: short online form
+Time to access: 2-3 days
+Available resources: On the scale of smaller Normal projects*
+Submission: Any time
+This category is intended as a one-time opportunity for applicants without experience with the application procedure for resource use of high performance computing, and without deeper background knowledge of high performance computing.
+Your application will be assigned to one of the NHR centers, from where you will receive advice, and limited HPC resources for use for one year. The goal is easy access, and to enable you to subsequently submit a successful proposal in the Normal or Large project categories.
+The application only includes the essential information needed to set up the project, as well as a brief summary of your scientific goals. Approval and subsequent project launch will take place immediately after the formal and technical prerequisites have been checked.
+* E xact values vary by center and depend on the available hardware. Shown values should be considered as guidelines.
+NHR Test/Preparation Project
+Purpose: testing your application, benchmarking
+What is required: short online form
+Time to access: 2-3 days
+Available resources: ~1 Mio CPU core hours ~10,000 GPU hours*
+Submission: Any time
+This project category is mainly used to prepare an application; it can also be used to test whether the system is suitable for the research project. The application includes only essential information to set up the project.
+These projects are severely limited in duration and/or resources.
+Approval and subsequent project launch will take place immediately after the formal and technical prerequisites have been checked.
+* E xact values vary by center and depend on the available hardware. Shown values should be considered as guidelines.
+NHR Normal Project
+Purpose: This project type is intended for typical resource needs.
+What is required: Online application form, project description
+Time to access: 3–5 days*, 2–6 weeks (full approval)
+Available resources: ~20 Mio CPU core-hours ~100,000 GPU hours**
+Submission: Any time***
+Projects with moderate resource requirements fall into this category.
+In addition to the essential information establishing the project, the project application includes a brief description of the scientific project and a justification of the resource needs. Resources are allocated by a scientific committee at the respective NHR center.
+* For an initial preliminary computing contingent. The full computing contingent is granted after a positive scientific peer review.
+** E xact values vary by center and depend on the available hardware. Shown values should be considered as guidelines.
+*** Exceptions are NHR@Göttingen and NHR@ZIB: here, the same deadlines apply to normal projects as to large ones.
+NHR Large Project
+Purpose: This project category is intended for projects with very large resource requirements.
+What is required: Online application form, project description
+Time to access: 3-5 days*, four calls per year
+Available resources: ~100 Mio CPU core hours
+~500.000 GPU hours**
+Submission: Quarterly***
+The cutoff between NHR-Normal and NHR-Large projects is at least twenty million core-h per year. Some centers can offer higher limits due to their available hardware.
+Since a single project here takes up a large part of the system, it is particularly important to show that resources are being used efficiently. Resources are allocated by the NHR Allocation Committee (Nutzungsausschuss) based on the decision of the Scientific Comittee at the respective NHR Center.
+* For an initial preliminary computing contingent. The full computing contingent is granted after a positive scientific peer review.
+** E xact values vary by center and depend on the available hardware. Shown values should be considered as guidelines.
+***NHR-Large projects always start on the 1st of a quarter, and the deadline to submit the application is always the 1st of the preceding quarter.
+Application Deadlines 2027
+Q1: 01.01.27 > Project start: 01.04.27
+Q2: 01.04.27 > Project start: 01.07.27
+Q3: 01.07.27 > Project start: 01.10.27
+Q4: 01.10.27 > Project start: 01.01.28
+Additional Information
+Costs for Compute Time
+The NHR supercomputers are valuable and costly resources that can be used free of charge by researchers. Access is granted through a science-based allocation process to ensure appropriate use - simply submit an application to get started.
+Acknowledgement
+Publications such as papers, presentations, and other publications that include results generated using computing resources provided by the NHR Association should include an appropriate acknowledgment. Please select and use the acknowledgment text that corresponds to your project.
+DFG proposals | Scientific Equipment
+When applying for DFG projects, the equipment required for the project must be specified.
+In principle, reference can be made to NHR resources here, but it should be clarified in advance with a suitable center that the technical requirements necessary for the project will be met.
+Already reviewed projects (by DFG, BMFTR,...)
+You want to apply for an NHR Normal Project , and your research project has already been reviewed scientifically by a German federal ministry (BMFTR BMWK, BMUV, BMEL,...), DFG, GCS, European Union (EU projects), Volkswagen Stiftung or another NHR center then the detailed description is drastically shorter*.
+However, the resource requirements will be reviewed from a scientific perspective and their compatibility with the selected HPC system will be checked.
+Well known scalable software/code
+At some NHR Centers, simulation programs which are well known don't require a scaling analysis in the detailed project description. Click on the link and see which codes are accepted as well known good scaling codes by the center.
+NHR@FAU: List of accepted codes
+NHR@TUD: List of accepted codes
+NHR4CES: List of accepted codes
+PC2: List of accepted codes
+NHR@KIT: List of accepted codes (To see list open “Step 1: Apply for resources via NHR-JARDS".)

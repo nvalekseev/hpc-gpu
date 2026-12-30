@@ -1,0 +1,66 @@
+Get access to Berzelius ¶
+Last edited: 2026-12-16
+Berzelius is available to eligible Swedish academic research projects connected to a Wallenberg Foundation. Applications and project membership are managed in SUPR .
+In this application process, the main applicant is called the principal investigator (PI). We use PI throughout this page.
+Choose the route that applies to you:
+Join an existing project if your research group already has a Berzelius allocation.
+Apply for a new project if you are an eligible PI and need a new allocation.
+Join an existing project ¶
+If your research group already has a Berzelius project, you can join it in either of these ways:
+Request membership from the SUPR Projects page .
+Ask the project's PI or a proxy for the PI to add you as a member from the project's page in SUPR .
+The project must have an allocation on the Berzelius system you need to use. Access to Ampere does not automatically include Hopper, and vice versa.
+Apply for a new project ¶
+Submit project proposals in SUPR under:
+Rounds → Local and Special Rounds → KAW → LiU Berzelius 2026
+One project per PI ¶
+Each PI should normally have one active Berzelius project. If you plan to use Berzelius for several research activities, describe them together in a single proposal rather than submitting a separate proposal for each activity.
+PI eligibility ¶
+The PI must normally be at least an assistant professor or at an equivalent academic level. A docent with independent funding from a Wallenberg Foundation or an eligible strategic programme may also be eligible.
+The PI must have active funding or hold a current affiliation through at least one of the following routes:
+be the recipient of a grant from a Wallenberg Foundation;
+be the recipient of a grant from a SciLifeLab/DDLS project or be a SciLifeLab Group Leader; or
+be a current faculty member of a Wallenberg-funded strategic programme, such as WASP, WISE, or WACQT:
+WASP: you must have ongoing funding from WASP, as specified in a decision letter;
+WCMM: you must hold an active WCMM fellowship; and
+eligibility requirements for other Wallenberg-funded strategic programmes are established in consultation with the relevant Wallenberg Foundation.
+Attach evidence of PI eligibility
+To help us verify eligibility, we strongly recommend attaching a grant decision letter from a Wallenberg Foundation or a strategic program, or other official documentation identifying the PI and confirming the funding period, including its start and end dates. If the grant has been extended, please also attach documentation confirming the revised end date.
+PhD students and postdoctoral researchers should ask an eligible supervisor or collaborator to submit the proposal. They may be added as proxy PIs.
+Project eligibility ¶
+The proposed work must be within the PI's qualifying affiliation and meet at least one of these criteria:
+primarily develop AI or machine-learning methods;
+use AI or machine learning as the primary research tool; or
+determine structures from cryo-electron microscopy data.
+The work must be intended for publication and must not process sensitive data.
+Request compute and storage ¶
+The default project allocation is:
+Compute: 240 GPU-hours per month
+Storage: 2,000 GiB and two million files
+Applications requesting the default allocation are considered small projects and receive fast-track review.
+You may request additional compute or storage when justified in the proposal. The maximum monthly compute requests are:
+System Maximum monthly request
+Berzelius Ampere 28,800 GPU-hours/month
+Berzelius Hopper 11,520 GPU-hours/month
+Access to one system does not automatically include the other. If an existing project needs access to an additional system, submit a continuation proposal requesting both systems. You can clone the current proposal before it expires.
+Hopper has less capacity than Ampere and shares the same project storage. Consequently, fewer project proposals can be approved for Hopper.
+Project duration ¶
+The normal maximum project period is six months .
+When your allocation approaches its end date, plan for continuation, reporting, and data transfer. See Project completion .
+Prepare the proposal ¶
+Decide whether your project needs Ampere, Hopper, or both.
+Estimate the monthly GPU-hours required by the project. See resource charging for how different resources consume the allocation.
+Request more than the default 2,000 GiB or two million files only when justified.
+Write a public abstract without confidential information.
+Describe the requested compute resources under Resource Usage and justify the requested storage under Data Management Plan.
+Submit the application.
+Review schedule ¶
+Applications are normally reviewed monthly. Reviews may be delayed in July and December due to holiday breaks. We strongly recommend submitting proposals before the 15 th of the month . Proposals submitted later may be reviewed the following month.
+December 2026: Application reviews are scheduled to proceed as usual.
+Applications requesting the default allocation are considered small projects and receive fast-track review.
+Remote access and export controls ¶
+Remote access from outside the EU, EEA, or Switzerland may constitute an export under EU Regulation 2021/821 . This includes indirect access through a VPN. Restrictions are based on the country from which Berzelius is accessed, not the user's citizenship or affiliation. The PI must ensure compliance for all project members. Before connecting from abroad, review the NAISS export restrictions and sanctions and consult the EU Sanctions Map .
+Important constraints ¶
+The project must not process sensitive data. If your work involves sensitive data, consider other suitable NAISS resources .
+The public abstract must not contain confidential information.
+Compute allocations determine fair-share priority rather than imposing an immediate usage limit.

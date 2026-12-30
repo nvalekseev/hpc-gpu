@@ -1,0 +1,67 @@
+Computing grant
+Applying for the access service in the PLGrid Portal
+This service is required to ensure proper synchronization with the Puhuri Portal. Please apply for the Access to Supercomputer LUMI service once you have an active grant on the LUMI supercomputer.
+Registration to the PUHURI portal
+Complete PUHURI application in English
+Puhuri AAI uses MyAccessID platform as an integration point for all IdPs. MyAccessID is published in eduGAIN as a Service Provider and will consume IdPs available in eduGAIN through the metadata exchange mechanism. MyAccessID can on request integrate IdPs in the case they are not available in eduGAIN.
+The user should register with PUHURI portal .
+[image: Puhuri login /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/puhuri_login.en.png]
+Select the option Sign in with MyAccessID
+[image: MyAccessID /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/myaccessid_login.en.png]
+Then enter plgrid in the login field and select PLGrid IdP
+[image: PLGrid IdP /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/myaccessid_plgrid.en.png]
+Enter your PLGrid login details on the next page
+[image: PLGrid login /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/plgrid_sso.en.png]
+Make sure that the correct data is entered and check the required fields
+[image: MyAccessID registration /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/myaccessid_register.en.png]
+If registration is successful, you will receive confirmation.
+[image: MyAccessID registration - success /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/successful.en.png]
+LUMI Regular Access
+Duration: 1 year
+Applications must be submitted in English only
+Maximum available resources:
+20,000,000 CPU
+1,000,000 GPU
+10,000,000 TBh
+Grant applications for the LUMI supercomputer are conducted according to the schedule available on the ACC Cyfronet website . Only individuals with active accounts on the PLGrid portal and affiliation with a Supervisor's affiliation are eligible to apply for grants.
+How to apply? Hints & additional information
+Timeline of Application Review
+[image: LUMI acceptance timeline /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/timeline_acceptance.en.png]
+Applying for Resources on the LUMI Supercomputer
+To apply for a grant on the LUMI supercomputer, you can find the application form in the PLGrid portal under the Grants section. Please note that the application is only active during specific competition periods.
+[image: Apply /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/types_tiles.en.png]
+Next, please fill in the required fields in the application form.
+Basic Information
+[image: Basic information /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/basic_information.en.png]
+Resources
+Use the buttons to apply for the necessary resources
+[image: Resources /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/allocations_create.en.png]
+Application Details
+Complete the details
+[image: Details /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/details.en.png]
+Research Projects
+If the use of resources is directly related to the implementation of programs or projects, you can add them in this section.
+[image: Related projects /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/related_projects.en.png]
+Publication Declarations
+[image: Publication declarations /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/lumi_publications_declaration_en_pl.png]
+Please remember to include acknowledgments in all publications created with the support of LUMI infrastructure.
+We acknowledge Polish high-performance computing infrastructure PLGrid for awarding this project access to the LUMI supercomputer, owned by the EuroHPC Joint Undertaking, hosted by CSC (Finland) and the LUMI consortium through [grant No].
+Statements
+In the final step, check the required fields in the statement and Send the application.
+[image: Statements /user/pages/02.portal-for-science/05.grants/02.lumi/01.computing/consents.en.png]
+Reporting after the end of the test grant
+You are expected to submit the final grant settlement within one month of the project's completion. The settlement must include all publications resulting from the grant, or a formal declaration that they will be submitted within the following year. How to settle the LUMI grant?
+Last update: December 14, 2026
+Table of contents
+Applying for the access service in the PLGrid Portal
+Registration to the PUHURI portal
+LUMI Regular Access
+Timeline of Application Review
+Applying for Resources on the LUMI Supercomputer
+Basic Information
+Resources
+Application Details
+Research Projects
+Publication Declarations
+Statements
+Reporting after the end of the test grant

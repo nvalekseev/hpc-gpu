@@ -1,0 +1,78 @@
+If you wish to submit a production project you need to provide the following documents (in PDF format):
+Your production project proposal, including all the mandatory items listed below
+Your curriculum vitae
+Your list of publications (publications must be limited to the last 5 years)
+The portal for the proposal submission is: projectoffice.cscs.ch
+The next deadline for submission of production proposals is Wednesday May 19, 2027 at 17 CEST , for the allocation starting on October 1, 2027!
+*** Please note that the submission portal closes at 17:00 CEST . After this time, it will no longer be possible to submit a proposal.***
+Eligibility Criteria
+Proposers must hold at least a postdoctoral position at an academic institution . Only professors are eligible to apply for multi-year projects.
+PhD students cannot apply independently and must submit proposals in consultation with and under the auspices of their supervisor. In such cases, the supervisor must be designated as the Principal Investigator (PI) of the project and must submit the proposal.
+International applications and collaborations will be considered only if the proposers and their teams are affiliated with academic institutions and the need for GPU resources is clearly demonstrated and substantiated by appropriate technical data.
+Each proposer may submit a maximum of two proposals per call.
+Double-awarding is not permitted. Proposals must neither be under simultaneous consideration by other HPC or AI programs nor cover research activities for which computational resources have already been allocated through another program.
+Successful proposers must retain an academic position throughout the entire duration of the project. CSCS reserves the right to terminate the project should this eligibility requirement no longer be met.
+Resources
+Principal Investigators must apply for resources on the HPC & ML vClusters on Alps . Production project proposals requiring 250,000 node hours or more must be submitted under the CHRONOS call .
+All applicants must request preparatory access to Alps, unless they have already successfully benchmarked their codes on the target system and can provide the relevant performance and scaling data in support of their production project proposal . Further information is available on our Preparatory Projects webpage .
+Proposals relying exclusively on multicore (MC) codes , i.e. codes that cannot run on GPUs, will be granted preparatory access to Eiger@Alps (AMD EPYC 7742 Rome CPUs, 2 × 64 cores, 256/512 GB DDR RAM). Production projects relying on multicore codes may be awarded fewer than 250,000 node hours , primarily on LUMI-C.
+Swiss applicants may also request resources on the LUMI-C system in Kajaani, Finland. Applicants seeking benchmark access to LUMI-C in preparation for a production project proposal should submit a preparatory project proposal to projectoffice@cscs.ch , explicitly indicating LUMI-C as the target system. LUMI-C is equipped with t wo 64-core AMD EPYC 7763 processors (2.45 GHz) . Access to LUMI-C should only be requested for codes that cannot run on GPUs.
+The ML Platform is available exclusively to proposals that are not covered by the Swiss AI Initiative .
+Please note that the availability of multicore resources at CSCS remains relatively limited compared with GPU-accelerated resources. Applicants are therefore strongly encouraged to migrate their applications to GPU-accelerated architectures.
+Project Proposal Requirements
+Formatting requirements
+The project proposal must comply with the following formatting requirements:
+Length: A maximum of 10 A4 pages, including figures, graphs and references.
+Font: Arial or Times New Roman, font size 11, with single line spacing.
+Margins: At least 2.54 cm on all sides.
+These formatting requirements apply to all sections of the proposal.
+Proposal content
+The project proposal must include the following information:
+Abstract
+Scientific background and significance
+Scientific goals and objectives
+Description of the research methods, algorithms and code parallelisation approach, including memory requirements
+Technical report including:
+Representative benchmarks
+Justification of the requested computational and storage resources ( annual node hours and disk space )
+Project plan, including tasks and milestones
+Visualisation, pre-processing and post-processing requirements
+Previous results, where applicable. Applicants must also provide details of the resources requested, granted and utilised in their previous project
+Scientific publications resulting from previous allocations and acknowledging the use of CSCS resources (recommended)
+A reference list is mandatory and must include relevant scientific literature beyond the applicants’ own publications
+Development and debugging requirements (optional)
+The project proposal must strictly adhere to the template and guidelines provided below:
+Production Project Template »
+Multi-year proposals
+Multi-year project proposals must include a research plan that justifies the requested project duration and specifies three clearly defined milestones for each year requested . Progress against these milestones will be assessed at each annual renewal
+Only professors are eligible to submit multi-year proposals, for a maximum duration of three years
+At the time of renewal, applicants may request an increase of no more than 20% relative to the resources originally granted
+Failure to include any of the mandatory components may result in the rejection of the proposal.
+Resource allocation
+The requested resource allocation must be specified on an annual basis . Applicants must indicate the total number of node hours required for each year of the project
+Required documents
+The following documents must be submitted in PDF format:
+Project proposal
+Curriculum vitae
+Publication list (publications must be limited to the last 5 years)
+Preparatory access
+All applicants must apply for a Preparatory Project unless they have already successfully benchmarked their codes on the target system and can provide the relevant performance and scaling data in support of their production project proposal.
+Preparatory access enables applicants to port and test their codes, assess their performance and collect the technical information required to prepare a production project proposal.
+All benchmark and performance data must be obtained on the target vCluster on Alps.
+Submission restrictions
+A separate proposal must be submitted for each individual research project, even if the projects are related or rely on the same code or suite of codes. The submission of a single proposal covering multiple research projects is not permitted.
+Each Principal Investigator (PI) may submit a maximum of two proposals per call.
+Proposals rejected in previous calls may only be reconsidered if they have been substantially revised and adequately address the concerns and recommendations raised during the previous review process. Applicants must clearly describe the changes made in response to the reviewers’ feedback in a separate document.
+Review Process
+Large production proposals (more than 8'000 and fewer than 250'000 node hours)
+The review process is structured as follows:
+All complete proposals undergo a technical feasibility assessment conducted by CSCS experts
+Each proposal undergoes a scientific peer review conducted by experts drawn from an international pool of reviewers
+Based on the technical and scientific assessments, an independent committee of scientific experts evaluates and rates the proposals and formulates final resource allocation recommendations
+Applicants will not receive feedback during the review process. The outcome of the evaluation will be communicated to applicants within two to three weeks following the Scientific Advisory Committee (SAC) meeting.
+Deadlines
+There are two allocation periods for Production Projects and Large Development Projects on CSCS HPC systems starting on: April 1st and October 1st .
+Deadlines »
+Renewal Reports
+Please click here » for information on the renewal report.
+Back to the page Allocation Schemes »

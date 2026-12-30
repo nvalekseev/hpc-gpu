@@ -1,0 +1,25 @@
+Dostop te vrste je namenjen izključno podjetjem za pilotna testiranja , z računskimi kapacitetami v obsegu do 2000 CPU ali 400 GPU vozliščnih ur .
+[image: image/svg+xml,%3Csvg%20width%3D%224%22%20height%3D%223%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%204%203%22%3E%3C/svg%3E]
+Podrobnosti
+Obseg dodeljenih virov
+Računske kapacitete za PD so do 2000 CPU ali 400 GPU vozliščnih ur.
+Pogoji za uporabnike
+PD se dodeli dostop za največ 3 mesece, šteto od datuma dodelitve virov. Računske vire se dodeli v skladu s standardi razporejanja nalog SLING. Na določenih sistemih je lahko v uporabi poseben sistem pravil za izkoriščanje virov. Razpis je stalno odprt.
+Upravičenci, recenzijski postopek in dodelitev
+Za PD lahko lahko zaprosijo zaposleni v gospodarstvu in podjetniki za pilotna testiranja. Prijavitelji so o ustreznosti prijave obveščeni v roku 1 tedna od oddaje vloge.
+Možnost razširitve
+Za PD dostop dodeljenih virov ni mogoče povečati.
+Podpora
+SLING vsakemu PD zagotavlja tehnično podporo na visoki ravni v organizaciji skupine za podporo uporabnikom. V specifičnih primerih lahko prijavitelj ob prijavi zahteva podporo izvedencev za reševanje posebnih problemov ali zagotavljanje optimizacije, ki jo zahteva dostop. Takšno podporo mora prijavitelj zahtevati in upravičiti v prijavi.
+Omejitve
+Vsak prijavitelj ima v vlogi vodje projekta na leto lahko največ 1 odobren PD projekt.
+Prijava
+Prijava je mogoča preko prijavnega obrazca .
+[image: image/svg+xml,%3Csvg%20width%3D%224%22%20height%3D%223%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%204%203%22%3E%3C/svg%3E]
+Navodila za prijavo
+PRIJAVNI OBRAZEC PD
+Prijave so podvržene oceni ustreznosti in izvedljivosti . Prijavnemu obrazcu PD morate pripeti tudi izpolnjen obrazec: Sporazum o obdelavi osebnih podatkov (GDPR) in izjava o uporabi virov .
+Sporazum o obdelavi osebnih podatkov (GDPR) in izjava o uporabi virov
+predloga
+[image: image/svg+xml,%3Csvg%20width%3D%224%22%20height%3D%223%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%204%203%22%3E%3C/svg%3E]
+Za več informacij smo vam na voljo na e-naslovu: podpora@sling.si .

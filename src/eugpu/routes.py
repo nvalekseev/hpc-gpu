@@ -1,4 +1,4 @@
-"""The routes data: every way to get public GPU compute in Europe."""
+"""The routes data: ways to get public GPU compute in Europe."""
 
 from __future__ import annotations
 

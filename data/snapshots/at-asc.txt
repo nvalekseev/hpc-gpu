@@ -1,0 +1,45 @@
+Access
+Project application
+Account management
+Acknowledgments
+Publications database
+Operating regulations and access control
+Software and services
+AURELEO: Austrian users at LEONARDO supercomputer
+ASC access
+The ASC supercomputing infrastructure is open to users from academic, research, public, and private institutions.
+Access for partner institutions
+Scientific personnel of the following full partner institutions can apply for a project on the Austrian Scientific Computing (ASC) systems for free:
+TU Wien (Technische Universität Wien)
+University of Vienna (Universität Wien)
+University of Natural Resources and Life Sciences Vienna (BOKU University)
+University of Innsbruck (Universität Innsbruck)
+Graz University of Technology (TU Graz)
+University of Graz (Universität Graz)
+Johannes Kepler University of Linz (Johannes Kepler Universität Linz)
+The following institutions maintain large scale collective projects at ASC, allowing their scientific personnel to apply for a project on the ASC systems – please contact your respective institution about the details:
+Medical University of Vienna (Medizinische Universität Wien)
+Medical University of Innsbruck (Medizinische Universität Innsbruck)
+Montanuniversität Leoben
+The University of Veterinary Medicine, Vienna (Vetmeduni)
+Paris Lodron University Salzburg
+Institute of Science and Technology Austria (ISTA)
+Austrian Academy of Sciences (Österreichische Akademie der Wissenschaften, ÖAW)
+Austrian Institute of Technology (AIT)
+Central European University
+Materials Center Leoben
+AC 2 T research GmbH (AC 2 T)
+Earth Observation Data Center (EODC)
+Complexity Science Hub
+Software Competence Center Hagenberg
+Access for other institutions
+ASC is open to users from other academic, research, and public institutions as well as companies on
+pay-per-use basis. Download the price list in German or in English . For conditions of use please inquire at: support@asc.ac.at .
+Non-academic access
+We collaborate with initiatives supporting adoption of High-Performance Computing (HPC) among startups, SMEs, and public administration. If you are interested in exploring opportunities of supercomputing and getting a free test access for a Proof of Concept, contact info@advanced-computing.at .
+Access to the ASC systems is granted on the basis of peer-reviewed projects which, beside scientific excellence, can demonstrate the need for extremely large computational resources.
+Before applying:
+See the Operational Regulations and Access Control
+Follow the guidelines outlines in Project application
+Acknowledgment
+Please use the following wording to acknowledge ASC in your publications: "The computational results have been achieved using the Austrian Scientific Computing (ASC) infrastructure."

@@ -1,0 +1,107 @@
+[image: /fileadmin/_processed_/0/d/csm_Allocation_Flow_Chart_27bad3b3fe.jpg]
+Your Portal to Scientific Discovery
+GCS systems are available to national scientists and researchers from academia and industry through several different allocation programs. Researchers at German Universities and publicly funded research institutions are eligible to apply. Below, current and prospective users can find information on how to access GCS resources, including guidelines, important dates, and user obligations after receiving time on GCS resources.
+Quick Guide for HPC Access
+GCS Large-Scale Projects
+GCS Regular Projects
+Criteria for Decision
+Dates for Project Applications
+Guidelines for Project Applications
+Application Link
+Reporting Obligations
+GCS Governance
+Address of the GCS Coordination Office
+Quick Guide for HPC Access
+The allocation of computing time at the Gauss Centre for Supercomputing (GCS) is based on a competitive review process, taking into account scientific excellence and technical suitability. Information of how to submit an application and the links for the application forms can be found in the section ' Guidelines for Project Applications ' (see below). An overview can be found in the quick guide. For details please see the GCS Governance.
+Download PDF-File here
+GCS Large-Scale Projects
+Large-scale projects are characterised by projects that require a large amount of computing time over longer periods of time. In detail, projects are classified as "Large-Scale" if they require at least 2% of a system's estimated annual computing capacity available for allocation through GCS.
+For Large Scale projects' on the supercomputer SuperMUC-NG Phase 2 , the following minimal requirements are given:
+• >= 140,000 GPU hours on SuperMUC-NG Phase 2
+For Hunter at HLRS, the accounting unit is Hunter-node-hours. As a node contains four MI300A APUs, the lower limit for large scale projects is:
+• >= 25,000 Hunter-node-hours on Hunter
+For JUPITER Booster the minimal requirements for GCS Large-Scale projects are specified in FLOP per year:
+• >= 441,250x10 18 FLOP on JUPITER Booster
+FLOP refers to the peak performance. However, resources will be allocated and accounted in core-hours only.
+It is possible to request computing time on both JUPITER Booster and JUPITER Cluster within the same application. However, the classification of an application as Large-scale is determined exclusively by the amount of compute time requested on JUPITER Booster.
+Large-scale projects go through a competitive review and resource allocation process established by the GCS. A "Call for Large-Scale Projects" is published by the Gauss Centre twice a year. Deadlines for calls are usually at the end of winter and at the end of summer of each year. An overview of the approved GCS large-scale projects is available here .
+To top
+GCS Regular Projects
+Projects which do not fall into the category “Large Scale” are called GCS regular projects. The peer-review process is implemented at the national level, carried out by the steering committees or allocation committees of the three GCS centres HLRS, JSC, and LRZ, respectively.
+Applications for GCS regular projects on Hunter and SuperMUC-NG Phase 2 may be submitted at any time (so-called rolling calls), applications for GCS regular projects on JUPITER may be submitted twice a year at the same time as GCS large-scale projects.
+To top
+Criteria for Decision
+Applications for compute resources are evaluated only according to their scientific excellence.
+The project must be scientifically challenging as well as in the societal interest.
+Applicants need to specify clear scientific goals and verifiable milestones in their proposals.
+Project implementation must be technically feasible on the available systems, and be in reasonable proportion to the performance of these systems.
+The principal investigator must have a proven scientific track record, and he or she must be able to successfully accomplish the proposed tasks. Applicants must possess the specialized understanding for using high-end computing systems. Specifically, researchers need to prove that their application has thorough documentation of application performance on smaller computing systems or scaling studies.
+Users should take advantage of the features unique to high-performance computing as they implement their respective programs. This will be checked regularly during the course of the project.
+To top
+Dates for Project Applications
+Dates for GCS Large-Scale Calls
+The next call for GCS large-scale computing time proposals on Hunter, JUPITER and SuperMUC-NG will cover the period May 1, 2027, to April 30, 2028 .
+The call will open on 11 January 2027 and closes on 15 Febraury 2027, 17:00 CET ​​​​​
+36. Call (2026/2) for GCS Large-Scale Projects (will be updated in due time)
+Dates for GCS Regular Calls
+(A) Hunter and SuperMUC-NG Phase 2:
+Applications for GCS regular projects on the HLRS and LRZ HPC systems can be submitted at any time (so-called rolling calls ).
+(B) JUPITER:
+Applications for GCS regular projects on the JSC HPC system can be submitted twice a year at the same time as GCS large-scale projects (so-called cut-off calls – see dates above).
+To top
+Guidelines for Project Applications
+The application and reporting procedures slightly differ for the three supercomputers and location sites. Therefore, please carefully read the following additional information on “How to Apply” for the individual GCS HPC systems:
+Important Notice on How to Apply for Computing Time on Hunter
+Important Notice on How to Apply for Computing Time on JUPITER
+Important Notice on How to Apply for Computing Time on SuperMUC-NG
+General Requirements for project applications:
+Applications should be submitted in English.
+Please structure the project application in the following way:
+Outline of the scientific challenge and your approach towards its solution (with references)
+Description of previous work in this field, exploratory studies including the experience and results obtained (with references)
+Statement of the scientific goals of the research project
+Description of the physical and mathematical methods employed in the project, including numerical algorithms
+Detailed schedule of the project, in the case of an extension of the project, please give details about any changes of your plans.
+Preliminary studies that show good scaling behaviour of the programs under production conditions (i.e. typical parameter sets and problem sizes of the planned project, including I/O).
+A detailed description of the I/O behaviour of the application (amount and size of files generated during typical runs, I/O strategy used (MPI I/O, netCDF, HDF5, SIONlib, etc.) and an estimate of the storage requirements during the project (scratch diskspace needed, amount of data which needs to be transferred during the project to and from the system).
+If the project is an extension of a previous project, please primarily describe how this project differs from the previous year's application. Please upload the previous application document as supplementary material.
+Please follow the form “Project Proposal” (link below) for a project description with respect to form, content and size.
+Template: Project Proposal for Tier 0/Tier1 HPC Access at GCS (PDF, 300 kB)
+Template: Project Proposal for Tier 0/Tier1 HPC Access at GCS (docx, 239 kB)
+Template: Project Proposal for Tier 0/Tier1 HPC Access at GCS as a TeX file (FileTypex-tar, 408 kB)
+Please make sure that all data is complete and double check it.
+The project description has to be uploaded via the application form as PDF file. Please do not include any supporting material in the project description. → If you wish to add supplemental material to the project description, please submit this information in the application form with a separate PDF file.
+To top
+Application Link
+THE APPLICATION FORM CAN BE FOUND HERE
+Reporting Obligations
+As the HPC technologies provided by GCS are openly accessible to all scientists and researchers, all research conducted by using the publicly funded HPC systems is aimed at servicing the “public interest”. As a consequence, results and findings achieved in the realm of these simulation projects need to be made publicly available, and certain reporting obligations do apply:
+Status report
+The status report is needed if a project applies for an extension and must cover the results of the last allocation period of the project. This report should not exceed a maximum of 10 pages and must be uploaded together with the application for a project extension/continuation as a separate file and should cover the last twelve months of the project.
+Final report
+The final report is due three months after the end of the GCS large-scale project and one month after the end of the GCS regular project, respectively. The report must not exceed a maximum of 18 pages. It should focus on the scientific and technical outcome. Moreover, it should explain, how the granted computing time was spent within the project.
+Both reports should include the following:
+The precise results which were obtained during the last computing period.
+Statements about the use of the computer in your project with respect to performance, scaling behaviour, main storage requirements and disk storage requirements.
+Publications that were published in peer reviewed journals during this period (no conference contributions or posters).
+Ph.D. theses which were completed in the realm of the project (please give name of the author and the title of the thesis).
+Attractive colour pictures which were created in your project to present your results, which can be interesting for a general public. We would ask your permission to use these pictures in GCS or JSC publications.
+Please follow the template for the status/final report with respect to form, content and size.
+Template for the Status/Final Report (PDF, 55 kB)
+Template for the Status/Final Report (docx, 25 kB)
+Template for the Status/Final Report as a Tex file (FileTypex-tar, 26 kB)
+The final report has to be uploaded here .
+Report for publication on the GCS website
+For all GCS computing time projects, a report for publication on the GCS website has to be submitted within three months of conclusion of the project. For on-going projects running more than two years an interim project report needs to be submitted within three months after the second project year. It should describe briefly the scientific and technical goals/challenges and results of the project achieved so far. This report for the GCS website aims at introducing the science and research activities to the general audience without a scientific background. For details about form and content see our “instructions for authors” page.
+To top
+GCS Governance
+The allocation of computing time at the Gauss Centre for Supercomputing (GCS) is based on a competitive review process. Details can be found in the GCS governance.
+Download PDF-File here
+Address of the GCS Coordination Office
+GCS Coordination Office
+c/o Jülich Supercomputing Centre
+Forschungszentrum Jülich
+52425 Jülich
+Germany
+E-mail: coordination-office@ gauss-centre.eu
+To top

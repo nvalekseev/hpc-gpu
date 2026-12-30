@@ -1,0 +1,45 @@
+[image: /modules/custom/gutenberg/gb_sigma/icons/services/small-scale-exploratory-work-blue.svg]
+Small Scale Exploratory Work (SSEW)
+Testing our storage services and/or high-performance computing with limited resources offers researchers a risk-free environment to evaluate the e-infrastructure's suitability for their research needs. It allows them to optimise workflows, gain valuable experience, and build confidence in using advanced computing tools. This preliminary phase enables researchers to make informed decisions and set the foundation for successful and impactful projects on a larger scale.
+We are happy to offer a pool of computing time available for smaller projects that require immediate access to computing or storage resources. Researchers can apply for small-scale HPC or storage access to explore the feasibility of our e-infrastructure resources.
+Who
+Students and researchers at Norwegian universities and research institutions.
+More info
+How
+Please see information on how to apply for SSEW below.
+Price
+The SSEW service is free of charge.
+[image: apply /modules/custom/gutenberg/gb_sigma/icons/round/apply.svg]
+Apply by email
+[image: evaluate /modules/custom/gutenberg/gb_sigma/icons/round/evaluate.svg]
+Describe purpose, needs and duration
+[image: keys /modules/custom/gutenberg/gb_sigma/icons/round/keys.svg]
+Get access
+What is SSEW?
+The SSEW (Small Scale Exploratory Work) service offers researchers limited access to national supercomputers and storage resources for a specific period.
+The maximum allocations for compute resources are 20,000 CPU hours, and 5 TB for storage resources. On LUMI the maximum allocations are 150 GPU-hours, 20 000 CPU hours and 5000 TB-hours.
+Please note that SSEW is intended solely for testing purposes. The SSEW area is shared with other projects, and as a result, it should not be used for production data.
+Duration
+Access to SSEW is granted for a duration of 3 months.
+If your needs extend beyond this period, you will need to apply for additional resources through a regular project.
+Availability
+The service is currently available on the NIRD Service Platform, LUMI and the national supercomputer Saga. Each user receives 500 GB of storage space on the HPC systems.
+How to get access
+You can apply for SSEW at any time of the year by using the application form .
+Industrial, SME or public administration users are advised to contact the National Competence Centre for HPC .
+In your email, please include:
+Purpose
+Anticipated resource needs
+If HPC, average core count, memory requirements and if you need GPU
+Software needs
+Expected duration
+Please refer to our Data Policy for information on data classification.
+More information about the national systems
+You might also need
+We offer many services that you may need in addition to the SSEW service. Below, you can see a few selected ones, and if you visit our services overview , you will fin all we have on offer.
+[image: /modules/custom/gutenberg/gb_sigma/icons/services/hpc-orange.svg]
+High-Performance Computing
+[image: /modules/custom/gutenberg/gb_sigma/icons/services/nird-data-peak-orange.svg]
+NIRD Data Peak
+[image: /modules/custom/gutenberg/gb_sigma/icons/services/research-data-archive-orange.svg]
+NIRD Research Data Archive

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "eugpu"
 version = "0.1.0"
-description = "Every route to public GPU compute in Europe: table, cut-off calendar, page checker."
+description = "Routes to public GPU compute in Europe: table, cut-off calendar, page checker."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"

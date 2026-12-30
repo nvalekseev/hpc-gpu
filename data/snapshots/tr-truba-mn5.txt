@@ -1,0 +1,36 @@
+EuroHPC Ortak Girişimi'nin eksaflop öncesi (pre-exascale) süper bilgisayar sistemlerinden birisi olan MareNostrum 5 , İspanya’daki ulusal süper bilgisayar merkezi Barcelona Süper Bilgisayar Merkezi-Centro Nacional de Supercomputación (BSC-CNS)’nin bünyesinde yer almaktadır. MareNostrum 5 konsorsiyumu; İspanya, Portekiz ve Türkiye olmak üzere üç ülkeden oluşmaktadır. MareNostrum 5, EuroHPC Ortak Girişimi ve konsorsiyumda yer alan katılımcı ülkeler tarafından ortaklaşa finanse edilmektedir.
+MareNostrum 5 süper bilgisayarı, öncelikli olarak ulusal ( İTÜ UHeM ve/veya TRUBA ) ve/veya uluslararası hesaplama merkezlerinin kullanımına hâkim , Ar-Ge faaliyetleri yürüten üniversiteler, kamu kurumları ve sanayi kuruluşlarına bağlı araştırma gruplarının erişimine açılmaktadır.
+Başvuru formları aracılığıyla “Ulusal Erişim Başvurusu” kapsamında, en fazla 12 aya kadar hesaplama kaynağı talebinde bulunulabilmektedir. "Başvuru Hakkında Genel Bilgiler" dokumanında belirtildiği gibi başvuru formunda istenilen bilgiler doğrultusunda idari ve teknik kapsamda değerlendirmeler yapılacaktır. Başvuruların düzenli olarak değerlendirilebilmesi için her ayın 6'sı ve 20'si olmak üzere iki kesim tarihi (başvuru son tarihi) belirlenmiştir.
+Gerçekleştirilen erişim başvuru taleplerinin yüksek olması durumunda, mevcut hesaplama kaynağının doluluk oranına göre başvurular idari ve teknik değerlendirmelerin yanı sıra "bilimsel hakem değerlendirmesi" sürecine tâbi tutulacaktır. Bu kapsamda ilgili başvuru sahiplerinin yeni bir form doldurması talep edilebilecektir.
+Proje değerlendirilmesinde dikkate alınacak "bilimsel değerlendirme kriterleri", puanlaması ve ağırlıklandırması TÜBİTAK bünyesinde yer alan ARDEB ve TEYDEB’in proje değerlendirilmelerinde göz önünde bulundurulan kriterler yanında EuroHPC JU tarafından uygulanmakta olan erişim başvurusu prensipleri doğrultusunda belirlenmiştir. İdari ve teknik değerlendirmesinde başarılı olan projeler daha sonrasında bilimsel değerlendirme için hakemlere iletilerek aşağıdaki kriterler doğrultusunda puanlanacaktır.
+1. Mükemmeliyet
+2. İnovasyon ve Etki
+3. Uygulamanın Kalitesi ve Verimliliği
+Değerledirme kriterleri ile ilgili ayrıntılı bilgilere aşağıdaki dokumanlar arasından erişim sağlayabilirsiniz (BilimselDegerlendirme_Kilavuzu.pdf).
+MareNostrum 5 (MN5) , one of the EuroHPC Joint Undertaking (EuroHPC JU) supercomputing systems at the pre-exascale, is located within the Barcelona Supercomputing Centre-Centro Nacional de Supercomputación (BSC-CNS), the national supercomputing centre in Spain. The MN5 consortium comprises three countries: Spain, Portugal, and Turkey. MareNostrum 5 is co-funded by the EuroHPC Joint Undertaking and the participating countries in the consortium (EuroHPC JU funded 50% of the costs, and the MN5 consortium funded the remaining 50%).
+Access to the MareNostrum 5 supercomputer is primarily available to research groups from universities, public institutions, and industry that are actively engaged in R&D activities and have prior experience in using national ( ITU UHeM and/or TRUBA ) and/or international computing centers .
+Updated application forms have been introduced under the “National Access Application” scheme, through which computing resource requests can be submitted for a duration of up to 12 months .
+Administrative and technical evaluations will be conducted based on the information provided in the form, as outlined in the "General Information About Application" document. To ensure regular assessment, two cut-off dates have been established for submissions each month: the 6th and 20th .
+If there is a high volume of access requests, applications may also undergo a "scientific peer review" in addition to the administrative and technical evaluations, depending on the utilization rate of the available computing resources. In such cases, applicants may be required to complete a new form.
+The scientific evaluation criteria, scoring, and weighting for project assessments are established based on TÜBİTAK's ARDEB and TEYDEB project evaluation standards, as well as the long-standing access application principles used by EuroHPC JU . Projects that successfully pass the administrative and technical evaluation stages will proceed to scientific evaluation by referees and will be assessed according to the following criteria:
+Excellence
+Innovation and Impact
+Quality and Efficiency of Implementation
+For detailed information on the evaluation criteria, please check the document ScientificEvaluationGuideline.pdf provided below.
+Conference information
+Tarih/Zaman
+Başlar 18 Kas 2024 07:00
+Sona erer 31 Ara 2027 23:59
+All times are in Europe/Istanbul Europe/Istanbul
+Materyaller
+1_EN_GeneralInformationAboutTheApplication_PilotAccess.pdf
+1_TR_BasvuruHakkindaGenelBilgiler_PilotErisim.pdf
+2_EN_ApplicationGuideline_PilotAccess.pdf
+2_TR_BasvuruRehberi_PilotErisim.pdf
+3_EN_ScientificEvaluationGuideline.pdf
+3_TR_BilimselDegerlendirme_Kilavuzu.pdf
+GanttChart-ResourceManagement_ProjectAcronym.docx
+Is-Zaman_Cizelgesi-KaynakYonetimi_ProjeAdiKisaltmasi.docx
+Registration
+Bu etkinliğe kayıt şu an açıktır.
+Şimdi kaydol

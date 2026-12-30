@@ -1,0 +1,38 @@
+Registration form
+An account in three steps
+Membership is free for employees and students of academic and research institutions in the Czech Republic. One account gives you access to computing and storage capacity, application software and all other services for all your research activities.
+1
+Read the terms of use
+Read the MetaCentrum rules before you fill in the application. By submitting it, you confirm that you will follow them.
+Terms of use
+2
+Prove your institutional affiliation
+We verify your affiliation with an academic institution through eduID.cz, the Czech academic identity federation. If your university or institute is a member, you sign in with the same username and password you already use there, and the verification happens online.
+Check whether your institution is in eduID.cz
+Your institution is not in eduID.cz? If you collaborate with a research group in the Czech Republic on a joint non-commercial research project, you can get a sponsored account. Write to us at meta@cesnet.cz and we will guide you through the process.
+3
+Fill in the application
+In the form, you enter your personal details and choose a username (login) and a password. You can then follow the status of your application online.
+Open the application form Check the status of your application
+What we ask in return
+Follow the rules They keep the shared resources fairly available to everyone.
+Acknowledge MetaCentrum Mention MetaCentrum in the papers, applications, technical reports and other outputs created with the help of our resources. How to word the acknowledgement
+Send an annual report We will ask you for one once a year.
+That is all. There are no fees.
+One password for all of e-INFRA CZ
+The username and password you choose in the application become your single central password for every e-INFRA CZ service. MetaCentrum is one of them.
+Make it strong Choose a strong password, do not write it down and do not share it with anyone.
+Forgot your password? You can set a new one yourself. Reset your password
+Once your account is active
+Three good places to begin.
+Run your first job
+The getting started guide takes you from logging in to a frontend to a finished batch job.
+Getting started guide
+Webinars
+A new webinar series introduces MetaCentrum from the very beginning.
+Watch the recording
+Pick your service
+Grid, cloud, containers or language models. See which one fits the way you work.
+Service overview
+Questions about registration? Write to us at meta@cesnet.cz .
+Last changed:2026-12-20 18:56:06

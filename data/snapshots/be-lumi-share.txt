@@ -1,0 +1,18 @@
+Getting access
+Getting compute time on LUMI
+50% of the compute time on LUMI will be distributed via EuroHPC calls. The other 50% is distributed among the participating countries according to their contributions to the consortium. Belgium as the second largest participant will get 7.4% of the total compute time on LUMI for its own allocation programs.
+Both the EuroHPC and Belgian national track to get access to LUMI will have different access modes, including tracks for academic research, open industrial research, commercial access or preparatory access to prepare a larger proposal or develop exascale software.
+Date for the last cut-off for the Belgian track: 15th of February 2027 at 23.59 h CET.
+We have separate application forms for the preparatory/development projects and regular projects. Make sure you use the most recent version available on this website. Detailed instructions can be found in a separate document. Please submit your application to lumi-be-support [ati] enccb [dota] be (lumi-be-support[at]enccb[dot]be) .
+Download the application form for preparatory/development projects
+Download the application form for regular projects
+Download the detailed instructions for application (updated for 2027!)
+In 2026, preparatory/development projects can be submitted continuously and will be reviewed once a month. Final submission for preparatory project: December 7th, 2026. There will not be any preparatory project awarded past this deadline.
+In 2027, only development projects can be submitted continuously and will be reviewed once a month. Final submission: April 5th.
+The calls in the EuroHPC program for compute time on LUMI (and other machines) are announced on https://eurohpc-ju. europa.eu/access-our- supercomputers_en .
+Want to know more about LUMI and how it can boost your research?
+Researchers Tim Lebailly's quest to revolutionise AI training methods led him to embrace the power of the LUMI supercomputer.
+Read all about it in this EuroCC user story: https://www.enccb.be/uslumitlebailly
+Acknowledgements
+In case you got access to LUMI (via the Belgian share) to conduct your research, please add the following acknowledgment to your publications:
+"We acknowledge LUMI-BE for awarding this project access to the LUMI supercomputer, owned by the EuroHPC Joint Undertaking, hosted by CSC (Finland) and the LUMI consortium through a LUMI-BE Regular Access call. LUMI-BE is joint effort from BELSPO (federal), SPW Économie, Emploi, Recherche (Wallonia), Department of Economy, Science & Innovation (Flanders) and Innoviris (Brussels)."
