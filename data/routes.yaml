@@ -17,10 +17,10 @@ routes:
     time_to_access: "within 2 working days"
     cost: free
     status: open
-    status_note: "MareNostrum 5 ACC, MeluXina GPU, Discoverer GPU and JUPITER Booster unavailable due to demand"
+    status_note: "MeluXina GPU, Discoverer GPU, JUPITER Booster, Leonardo Booster and Arrhenius GPU unavailable due to demand; MareNostrum 5 ACC and Vega GPU limited"
     machines: [single system per application]
     url: https://eurohpc-ju.europa.eu/playground-access-ai-factories_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: eurohpc-aif-fast-lane
     name: AI Factories Fast Lane
@@ -33,9 +33,9 @@ routes:
     time_to_access: "within 4 working days"
     cost: free
     status: open
-    status_note: "MareNostrum 5 ACC, JUPITER Booster, Arrhenius GPU, MeluXina GPU and Discoverer GPU unavailable due to demand"
+    status_note: "JUPITER Booster, Arrhenius GPU, MeluXina GPU, Discoverer GPU and Leonardo Booster unavailable due to demand; MareNostrum 5 ACC limited"
     url: https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: eurohpc-aif-large-scale
     name: AI Factories Large Scale
@@ -47,14 +47,14 @@ routes:
     duration: "3, 6 or 12 months"
     time_to_access: "within 10 working days of the cut-off"
     cost: free
-    status: open
-    status_note: "Leonardo Booster and LUMI-G unavailable for new allocations"
+    status: closed
+    status_note: "all systems unavailable for new allocations due to demand"
     cutoffs: [2026-01-30, 2026-02-16, 2026-02-27, 2026-03-16, 2026-03-31, 2026-04-15, 2026-04-30,
               2026-05-13, 2026-05-29, 2026-06-15, 2026-06-30, 2026-07-15, 2026-07-31, 2026-09-15,
-              2026-09-30, 2026-10-15, 2026-10-30, 2026-11-13, 2026-11-30, 2026-12-15, 2027-01-04]
+              2026-09-30, 2026-10-15, 2026-10-30, 2026-11-13, 2026-11-30, 2026-12-15]
     cutoff_time: "10:00 CET"
     url: https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   # --- EuroHPC: science, public sector and EU-funded projects --------------------------------
   - id: eurohpc-ai-for-science
@@ -163,7 +163,7 @@ routes:
     # machines named on the IT4LIA home page, https://it4lia-aifactory.eu/
     machines: [Leonardo, LISA, GAIA, MEGARIDE]
     url: https://it4lia-aifactory.eu/call-for-access-to-it4lia-ai-factory-services/
-    verified: 2026-12-10
+    verified: 2026-12-30
 
   - id: it-iscra
     name: ISCRA Class B and D calls
@@ -208,16 +208,15 @@ routes:
     scope: PT
     audience: [startup, sme, industry, public]
     eligibility: "Startups, SMEs and public or private entities in Portugal; pre-commercial innovation projects, non-profit purposes only; at least 50% of vouchers for startups and SMEs"
-    gpu_hours: "1,000 (plus 50,000 CPU core hours and 1 TB storage)"
-    duration: "6 months, can be extended after evaluation"
+    gpu_hours: "250 (plus 50,000 CPU hours and 10 TB storage)"
+    duration: "3 months; resources can be increased after evaluation"
     time_to_access: "validation within 5 business days; start within 3 months of approval"
     cost: free
     status: open
-    status_note: "first come, first served"
-    call_closes: 2026-12-31
+    status_note: "first come, first served, until capacity is reached"
     machines: [Deucalion, MareNostrum 5]
     url: https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/
-    verified: 2026-12-09
+    verified: 2026-12-30
 
   # ---- AI Factories with their own way in (checked 2026-12-10 on the factory pages) ----
 

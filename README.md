@@ -13,15 +13,15 @@ publish no hours or prices; "Upcoming" rows are AI Factories you cannot apply to
 EU-wide AI Factories calls.
 
 <!-- routes:start -->
-<!-- built: 2026-12-16 -->
+<!-- built: 2026-12-30 -->
 
 ### EU-wide
 
 | Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
 |---|---|---|---|---|---|---|
-| [AI Factories Playground](https://eurohpc-ju.europa.eu/playground-access-ai-factories_en) | Industry users, new or entry level; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | small allocations (per-system limits on the call page) | 1, 2 or 3 months | within 2 working days | Open (MareNostrum 5 ACC, MeluXina GPU, Discoverer GPU and JUPITER Booster unavailable due to demand) | Any time |
-| [AI Factories Fast Lane](https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en) | Industry users familiar with HPC; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | up to 50,000 | 1, 2 or 3 months | within 4 working days | Open (MareNostrum 5 ACC, JUPITER Booster, Arrhenius GPU, MeluXina GPU and Discoverer GPU unavailable due to demand) | Any time |
-| [AI Factories Large Scale](https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en) | Industry users with high-impact AI work; peer reviewed; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | over 50,000 | 3, 6 or 12 months | within 10 working days of the cut-off | Open (Leonardo Booster and LUMI-G unavailable for new allocations) | 2027-01-04 10:00 CET |
+| [AI Factories Playground](https://eurohpc-ju.europa.eu/playground-access-ai-factories_en) | Industry users, new or entry level; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | small allocations (per-system limits on the call page) | 1, 2 or 3 months | within 2 working days | Open (MeluXina GPU, Discoverer GPU, JUPITER Booster, Leonardo Booster and Arrhenius GPU unavailable due to demand; MareNostrum 5 ACC and Vega GPU limited) | Any time |
+| [AI Factories Fast Lane](https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en) | Industry users familiar with HPC; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | up to 50,000 | 1, 2 or 3 months | within 4 working days | Open (JUPITER Booster, Arrhenius GPU, MeluXina GPU, Discoverer GPU and Leonardo Booster unavailable due to demand; MareNostrum 5 ACC limited) | Any time |
+| [AI Factories Large Scale](https://eurohpc-ju.europa.eu/large-scale-access-ai-factories_en) | Industry users with high-impact AI work; peer reviewed; free for companies in the EU or associated countries; only SMEs and startups may use the results commercially | over 50,000 | 3, 6 or 12 months | within 10 working days of the cut-off | Closed (all systems unavailable for new allocations due to demand) | Not yet published |
 | [AI for Science and Collaborative EU Projects](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-ai-science-and-collaborative-eu-projects_en) | Scientific and public-sector users; industry only within EU-funded R&I projects (e.g. Horizon Europe, Digital Europe) | node hours, per-system limits on the call page | 6 months | within 1 month of the cut-off | Open | Not yet published |
 | [EuroHPC Development Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-development-access_en) | Code, algorithm and AI-method development before applying for Regular or Extreme Scale | small number of node hours | 1 year | up to 2-3 weeks after submission | Open (monthly cut-offs; first come, first served within the monthly quota) | Not yet published |
 | [EuroHPC Benchmark Access](https://eurohpc-ju.europa.eu/eurohpc-ju-call-proposals-benchmark-access_en) | Scalability tests and AI application tests ahead of a Regular or Extreme Scale proposal | limited number of node hours | up to 3 months | up to 2-3 weeks after submission | Open (monthly cut-offs; first come, first served within the monthly quota) | Not yet published |
@@ -109,7 +109,7 @@ EU-wide AI Factories calls.
 
 | Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
 |---|---|---|---|---|---|---|
-| [InovIA vouchers](https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/) | Startups, SMEs and public or private entities in Portugal; pre-commercial innovation projects, non-profit purposes only; at least 50% of vouchers for startups and SMEs | 1,000 (plus 50,000 CPU core hours and 1 TB storage) | 6 months, can be extended after evaluation | validation within 5 business days; start within 3 months of approval | Open (first come, first served) | 2026-12-31 (call closes) |
+| [InovIA vouchers](https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/) | Startups, SMEs and public or private entities in Portugal; pre-commercial innovation projects, non-profit purposes only; at least 50% of vouchers for startups and SMEs | 250 (plus 50,000 CPU hours and 10 TB storage) | 3 months; resources can be increased after evaluation | validation within 5 business days; start within 3 months of approval | Open (first come, first served, until capacity is reached) | Any time |
 
 ### Romania
 
