@@ -155,7 +155,7 @@ routes:
     time_to_access: "TRY and MEDIUM first come, first served"
     cost: free
     status: open
-    status_note: "applications since 16 Nov 2026, no closing date; LARGE evaluated monthly"
+    status_note: "applications since 16 Nov 2026, no closing date; the monthly dates are for LARGE only, TRY and MEDIUM are processed as they arrive"
     # LARGE cut-off: "submitted by 12:00 noon on the first Thursday of the month" (the page gives the rule)
     cutoffs: [2027-01-07, 2027-02-04, 2027-03-04, 2027-04-01, 2027-05-06, 2027-06-03, 2027-07-01,
               2027-08-05, 2027-09-02, 2027-10-07, 2027-11-04, 2027-12-02]
@@ -380,7 +380,7 @@ routes:
     url: https://swedenaifactory.se/all-services/access-to-compute-resources/
     verified: 2026-12-30
 
-  # ---- AI Factories without a way to apply yet (EuroHPC pages, 2026-12-10) ----
+  # ---- AI Factories listed as upcoming on their EuroHPC pages, plus gr-pharos, which now takes requests ----
 
   - id: bg-brain
     name: BRAIN++ AI Factory
@@ -846,7 +846,7 @@ routes:
     time_to_access: "3-5 days for a first contingent; full award at the quarterly meeting"
     cost: free
     status: open
-    status_note: "quarterly; projects start on the first day of the next quarter"
+    status_note: "quarterly deadlines; a project starts one quarter after its deadline (apply by 1 Jan 2027 to start on 1 Apr 2027)"
     cutoffs: [2027-01-01, 2027-04-01, 2027-07-01, 2027-10-01]
     machines: ["NHR centre clusters (e.g. NHR@FAU: NVIDIA A100, H100)"]
     url: https://www.nhr-verein.de/access-support/hpc-access
@@ -951,7 +951,7 @@ routes:
     status_note: "quarterly deadlines; apply on the HPC Portal with an eduID login"
     cutoffs: [2027-02-28, 2027-05-31, 2027-08-31]
     machines: [Komondor]
-    url: https://docs.hpc.kifu.hu/calls/index.html
+    url: https://docs.hpc.dkf.hu/calls/index.html
     verified: 2026-12-30
 
   - id: hu-komondor-preparatory
@@ -967,7 +967,7 @@ routes:
     status: continuous
     status_note: "three fixed packages; apply on the HPC Portal with an eduID login"
     machines: [Komondor]
-    url: https://docs.hpc.kifu.hu/calls/index.html
+    url: https://docs.hpc.dkf.hu/calls/index.html
     verified: 2026-12-30
 
   - id: hu-komondor-test-before-invest
@@ -981,9 +981,9 @@ routes:
     time_to_access: "by agreement"
     cost: not-stated
     status: continuous
-    status_note: "on demand through the HPC Portal; described as a free trial, but listed at EUR 3600 for users without enough de minimis aid; larger production projects by agreement at EUR 1,115 per GPU-hour"
+    status_note: "on demand through the HPC Portal; described as a free trial, but listed at EUR 3600 for users without enough de minimis aid; larger production projects by agreement at EUR 1.115 per GPU-hour"
     machines: [Komondor]
-    url: https://docs.hpc.kifu.hu/calls/index.html
+    url: https://docs.hpc.dkf.hu/calls/index.html
     verified: 2026-12-30
 
   - id: hu-hun-ren-cloud

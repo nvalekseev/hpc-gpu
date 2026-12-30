@@ -272,7 +272,7 @@ sources:
     routes: [gr-aris-preparatory]
 
   - id: hu-komondor
-    url: https://docs.hpc.kifu.hu/calls/index.html
+    url: https://docs.hpc.dkf.hu/calls/index.html
     selector: "[role=main]"
     routes: [hu-komondor-research, hu-komondor-preparatory, hu-komondor-test-before-invest]
 

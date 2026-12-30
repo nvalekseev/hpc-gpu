@@ -60,6 +60,12 @@ def test_build_writes_calendar(repo):
     assert b"\r\r\n" not in ics
 
 
+def test_build_writes_subscribe_page(repo):
+    assert build(repo) == 0
+    raw = (repo / "public" / "index.html").read_bytes()
+    assert b"webcal://" in raw and b"\r" not in raw
+
+
 def test_check_does_not_write_calendar(repo):
     build(repo)
     (repo / "public" / "cutoffs.ics").unlink()
@@ -75,7 +81,7 @@ def test_build_writes_calendar_links(repo):
 def test_check_fails_when_calendar_links_edited(repo):
     build(repo)
     readme = repo / "README.md"
-    readme.write_text(readme.read_text(encoding="utf-8").replace("webcal://", "webcal://x"), encoding="utf-8")
+    readme.write_text(readme.read_text(encoding="utf-8").replace("calendar.google.com", "calendar.example.com"), encoding="utf-8")
     assert build(repo, "--check") == 1
 
 

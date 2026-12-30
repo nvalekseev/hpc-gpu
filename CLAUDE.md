@@ -25,7 +25,7 @@ checker, a dataset of EuroHPC awarded projects, and the `eu-gpu-access` skill.
 ```sh
 pip install -e ".[dev]"
 pytest --cov=eugpu
-python -m eugpu build            # README table + calendar links + public/cutoffs.ics
+python -m eugpu build            # README table + calendar links + public/ (feed, subscribe page)
 python -m eugpu build --check    # CI: README in sync with data
 python -m eugpu check --report report.json   # compare watched pages with data/snapshots/
 python -m eugpu awards           # add new EuroHPC awarded projects to data/awards.csv

@@ -1,6 +1,7 @@
 name: Publish calendar
 
-# Builds public/cutoffs.ics and serves it on GitHub Pages: https://nvalekseev.github.io/hpc-gpu/cutoffs.ics
+# Builds public/ and serves it on GitHub Pages: the feed https://nvalekseev.github.io/hpc-gpu/cutoffs.ics
+# and index.html, the page with the subscribe buttons.
 # GitHub Pages needs a public repository on the free plan; the job is skipped if the repo is made private.
 
 on:

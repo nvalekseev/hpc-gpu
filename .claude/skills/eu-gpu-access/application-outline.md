@@ -117,3 +117,6 @@ Check the scheme's own page; the steps differ.
   one-page brief for the first meeting: organisation and size, country, the AI use case, data and its
   sensitivity, the run shape and a GPU-hour estimate (see above), when you need to start, and whether you
   will use the results commercially. Ask about costs and State-aid rules before you rely on free access.
+- Any other national scheme: there is no ready outline here. For a peer-reviewed call use the Regular and
+  Extreme Scale headings above, for a small or test project the Development and Benchmark ones, and take the
+  form, page limits and language from the scheme's page (`url`).

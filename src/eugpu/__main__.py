@@ -11,7 +11,7 @@ from pathlib import Path
 from eugpu import check as checker
 from eugpu import issues as issuer
 from eugpu.calendar import build_calendar
-from eugpu.links import CAL_END, CAL_START, FEED_URL, calendar_block
+from eugpu.links import CAL_END, CAL_START, FEED_URL, calendar_block, subscribe_page
 from eugpu.render import MarkerError, check_readme, current_block, replace_between_markers, update_readme
 from eugpu.routes import RoutesError, load_routes, route_warnings
 from eugpu.awards.orgs import OrgTypesError
@@ -93,6 +93,8 @@ def cmd_build(root: Path, today: date, check: bool) -> int:
     public.mkdir(exist_ok=True)
     (public / "cutoffs.ics").write_bytes(build_calendar(rf))
     print("public/cutoffs.ics written")
+    write_text(public / "index.html", subscribe_page(FEED_URL))
+    print("public/index.html written")
     return 0
 
 

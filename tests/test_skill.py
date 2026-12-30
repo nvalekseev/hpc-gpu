@@ -2,10 +2,11 @@
 
 import re
 from pathlib import Path
+from typing import get_args
 
 import yaml
 
-from eugpu.routes import load_routes
+from eugpu.routes import Cost, Status, load_routes
 
 ROOT = Path(__file__).parent.parent
 SKILL_DIR = ROOT / ".claude" / "skills" / "eu-gpu-access"
@@ -33,7 +34,7 @@ def test_mentioned_paths_exist():
 def test_mentioned_route_ids_exist():
     ids = load_routes(ROOT / "data" / "routes.yaml").ids()
     for f in FILES:
-        for rid in re.findall(r"`((?:eurohpc|it|pt)-[a-z0-9-]+)`", f.read_text(encoding="utf-8")):
+        for rid in re.findall(r"`((?:eurohpc|[a-z]{2})-[a-z0-9-]+)`", f.read_text(encoding="utf-8")):
             assert rid in ids, f"{f.name} mentions unknown route id {rid}"
 
 
@@ -49,3 +50,15 @@ def test_every_route_is_mentioned():
     text = "".join(f.read_text(encoding="utf-8") for f in FILES)
     missing = sorted(i for i in load_routes(ROOT / "data" / "routes.yaml").ids() if f"`{i}`" not in text)
     assert not missing, f"skill does not mention {missing}"
+
+
+def test_every_status_and_cost_is_explained():
+    text = (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
+    missing = [v for v in get_args(Status) + get_args(Cost) if f"`{v}`" not in text]
+    assert not missing, f"SKILL.md does not explain {missing}"
+
+
+def test_route_ids_start_with_their_scope():
+    """The skill finds the rows for a country by the id prefix."""
+    for r in load_routes(ROOT / "data" / "routes.yaml").routes:
+        assert r.id.split("-")[0] == ("eurohpc" if r.scope == "EU" else r.scope.lower()), r.id
