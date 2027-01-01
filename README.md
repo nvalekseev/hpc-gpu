@@ -20,7 +20,7 @@ Factory opens, use the EU-wide AI Factories calls. National schemes mostly serve
 country.
 
 <!-- routes:start -->
-<!-- built: 2026-12-30 -->
+<!-- built: 2027-01-01 -->
 
 ### EU-wide
 
@@ -249,10 +249,10 @@ country.
 | Route | Who can apply | GPU hours | Duration | Speed | Status | Next cut-off |
 |---|---|---|---|---|---|---|
 | [Sweden AI Factory application support](https://swedenaifactory.se/all-services/access-to-compute-resources/) | Organisations that need national or European compute; the factory helps choose the call and prepare the application | through the EuroHPC AI Factories calls (Playground to Large Scale) or national calls | depends on the call | depends on the call | Open (advice and onboarding through the contact form; no own allocation) | Any time |
-| [NAISS Small Compute](https://user.naiss.se/allocations/small/) | PhD students and above with at least a 20 percent appointment at a Swedish university or research institution. | up to 500 GPU-h/month on Arrhenius GPU | not stated | within a week | Open (Apply in SUPR; processed weekly. The 2026 round takes proposals until midnight on 31 Dec 2026; the 2027 round opens in the first days of 2027.) | 2026-12-31 24:00 (time zone not stated) |
-| [NAISS Medium Compute](https://user.naiss.se/allocations/medium/) | Assistant professors and above with at least a 60 percent appointment at a Swedish university or research institution. | up to 5,000 GPU-h/month on Arrhenius GPU | not stated | monthly decisions; proposals sent by 2026-12-31 are decided before 2027-02-01 | Open (Apply in SUPR; processed monthly. The 2026 round closes at New Year; the 2027 round opens in the first days of 2027.) | 2026-12-31 |
+| [NAISS Small Compute](https://user.naiss.se/allocations/small/) | PhD students and above with at least a 20 percent appointment at a Swedish university or research institution. | up to 500 GPU-h/month on Arrhenius GPU | not stated | within a week | Open (Apply in SUPR; processed weekly. The 2026 round takes proposals until midnight on 31 Dec 2026; the 2027 round opens in the first days of 2027.) | Not yet published |
+| [NAISS Medium Compute](https://user.naiss.se/allocations/medium/) | Assistant professors and above with at least a 60 percent appointment at a Swedish university or research institution. | up to 5,000 GPU-h/month on Arrhenius GPU | not stated | monthly decisions; proposals sent by 2026-12-31 are decided before 2027-02-01 | Open (Apply in SUPR; processed monthly. The 2026 round closes at New Year; the 2027 round opens in the first days of 2027.) | Not yet published |
 | [NAISS Large Compute](https://supr.naiss.se/round/spring2027large/) | Assistant professors and above at an eligible Swedish institution who have already led a NAISS Medium project or similar. | not stated | not stated | — | Upcoming (Two rounds a year. The Spring 2027 round opens in March 2027 in SUPR; no deadline published yet.) | — |
-| [Berzelius](https://hpc.pages.naiss.se/user-documentation/berzelius-docs/access/) | Swedish academic research projects connected to a Wallenberg Foundation. | default 240 GPU-hours/month; up to 28,800 (A100) or 11,520 (H200) GPU-hours/month | not stated | about a week for default size; larger requests reviewed monthly | Open (Apply in SUPR. The 2026 round takes proposals until midnight on 31 Dec 2026; the 2027 round opens in the first days of 2027. The machine is a donation from the Knut and Alice Wallenberg Foundation.) | 2026-12-31 24:00 (time zone not stated) |
+| [Berzelius](https://hpc.pages.naiss.se/user-documentation/berzelius-docs/access/) | Swedish academic research projects connected to a Wallenberg Foundation. | default 240 GPU-hours/month; up to 28,800 (A100) or 11,520 (H200) GPU-hours/month | not stated | about a week for default size; larger requests reviewed monthly | Open (Apply in SUPR. The 2026 round takes proposals until midnight on 31 Dec 2026; the 2027 round opens in the first days of 2027. The machine is a donation from the Knut and Alice Wallenberg Foundation.) | Not yet published |
 
 ### Switzerland
 
